@@ -43,7 +43,7 @@ This page is for collecting translations for proper names and other words and ph
 | STEVEN STONE    | SILEXER SAXIUS / AURELION MARMOROUS |
 | SCOTT           | SCOTUS                              |
 | MR. BRINEY      | DOM. SALSUGENEUS                    |
-| PEEKO           | VALENTINUS                          |
+| PEEKO           | PEEKA                               |
 | MR. STONE       | DOM. PETRAEUS                       |
 | GABBY & TY      | SAVIA & VIDUS                       |
 | LANETTE         | IANETTA                             |
