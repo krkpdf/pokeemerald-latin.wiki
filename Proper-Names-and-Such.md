@@ -15,7 +15,7 @@ This page is for collecting translations for proper names and other words and ph
 | ODALE TOWN       | (OPPIDUM) ODALE                  |
 | PETALBURG CITY   | (URBS) PETALIBURGUS              |
 | RUSTBORO CITY    | (URBS) FERRIBORUS                |
-| DEWFORD TOWN     | CASTRA AQUAE                     |
+| DEWFORD TOWN     | CASTRA AQUARUM                   |
 | SLATEPORT CITY   | PORTUS SAXEUS                    |
 | MAUVILLE CITY    | VILLAE MALVARUM                  |
 | VERDANTURF TOWN  | (OPPIDUM) VIRIDINEMUS            |
