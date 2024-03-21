@@ -1,91 +1,113 @@
 Translation progress of the game. TODO: use script to calculate progress automatically
 
-# TOWNS
-## LITTLEROOT TOWN
-#### SCRIPTS
-#### BRENDANSHOUSE_1F
-#### BRENDANSHOUSE_2F
-#### MAYSHOUSE_1F
-#### MAYSHOUSE_2F
-#### PROFESSORBIRCHSLAB
 
-## OLDALE TOWN
+<details>
+<summary>TOWNS</summary>
 
-## PETALBURG CITY
+<details>
+<summary>LITTLEROOT TOWN</summary>
 
-## RUSTBORO CITY
+* SCRIPTS
 
-## DEWFORD TOWN
+* BRENDANSHOUSE_1F
 
-## SLATEPORT CITY
+* BRENDANSHOUSE_2F
 
-## MAUVILLE CITY
+* MAYSHOUSE_1F
 
-## VERDANTUFT TOWN
+* MAYSHOUSE_2F
 
-## FALLARBOR TOWN
+* PROFESSORBIRCHSLAB
 
-## LAVARIDGE TOWN
+</details>
 
-## FORTREE CITY
-
-## LILYCOVE CITY
-
-## MOSSDEEP CITY
-
-## SOOTOPOLIS CITY
-
-## PACIFIDLOG TOWN
-
-## EVER GRANDE CITY
+<details>
+<summary>OLDALE TOWN</summary>
 
 
+</details>
 
-# LANDMARKS
-## PETALBURG WOODS
-## RUSTURF TUNNEL
-## GRANITE CAVE
-## NEW MAUVILLE
-## MT. CHIMNEY 
-## CAVE OF ORIGIN
-## SCORCHED SLAB
-## SAFARI ZONE
-## SEAFLOOR CAVERN
-## SEALED CAVERN
-## SEALED CHAMBER
-## SOUTHERN ISLAND
-## METEOR FALLS
-## SHOAL CAVE
-## MT. PYRE
-## JAGGED PASS
-## SKY PILLAR
-## ISLAND CAVE
-## DESERT RUINS
-## ANCIENT TOMB
-## ABANDONED SHIP
-## MIRAGE TOWER
-## MAGMA HIDEOUT
-## DESERT UNDERPASS
-## TRAINER HILL
-## BATTLE FRONTIER
-## ARTISAN CAVE
-## ALTERING CAVE
-## MARINE CAVE
-## TERRA CAVE
+<details>
+<summary>PETALBURG TOWN</summary>
 
 
-# ROUTES
-## ROUTE 101
-## ROUTE 102
-## ROUTE 103
-## ROUTE 104
-## ROUTE 105
-## ROUTE 106
-## ROUTE 107
-## ROUTE 108
-## ROUTE 109
-## ROUTE 110
-## ROUTE 111
-## ROUTE 112
-## ROUTE 113
-## ROUTE 114
+</details>
+
+<details>
+<summary>RUSTBORO CITY</summary>
+
+
+</details>
+
+<details>
+<summary>DEWFORD TOWN</summary>
+
+
+</details>
+
+<details>
+<summary>SLATEPORT CITY</summary>
+
+
+</details>
+
+<details>
+<summary>MAUVILLE CITY</summary>
+
+
+</details>
+
+<details>
+<summary>VERDANTUFT TOWN</summary>
+
+
+</details>
+
+<details>
+<summary>FALLARBOR TOWN</summary>
+
+
+</details>
+
+<details>
+<summary>LAVARIDGE TOWN</summary>
+
+
+</details>
+
+<details>
+<summary>FORTREE CITY</summary>
+
+
+</details>
+
+<details>
+<summary>LILYCOVE CITY</summary>
+
+
+</details>
+
+<details>
+<summary>MOSSDEEP CITY</summary>
+
+
+</details>
+
+<details>
+<summary>SOOTPOLIS CITY</summary>
+
+
+</details>
+
+<details>
+<summary>PACIFIDLOG TOWN</summary>
+
+
+</details>
+
+<details>
+<summary>EVER GRANDE CITY</summary>
+
+
+</details>
+</details>
