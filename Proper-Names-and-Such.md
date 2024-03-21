@@ -9,6 +9,7 @@ This page is for collecting translations for proper names and other words and ph
 
 ## PLACE NAMES
 
+### SETTLEMENTS
 | English          | Latin                            |
 | :--------------- | -------------------------------: |
 | LITTLEROOT TOWN  | (OPPIDUM) PARVA ALBA             |
@@ -30,6 +31,23 @@ This page is for collecting translations for proper names and other words and ph
 | BATTLE FRONTIER  | MARGO MARTIS                     |
 | BATTLE RESORT    | REFUGIARUM MARTIS                |
 
+### LANDMARKS
+| English          | Latin                            |
+| :--------------- | -------------------------------: |
+| LITTLEROOT TOWN  | (OPPIDUM) PARVA ALBA             |
+| LITTLEROOT TOWN  | (OPPIDUM) PARVA ALBA             |
+| LITTLEROOT TOWN  | (OPPIDUM) PARVA ALBA             |
+| LITTLEROOT TOWN  | (OPPIDUM) PARVA ALBA             |
+| LITTLEROOT TOWN  | (OPPIDUM) PARVA ALBA             |
+| LITTLEROOT TOWN  | (OPPIDUM) PARVA ALBA             |
+| LITTLEROOT TOWN  | (OPPIDUM) PARVA ALBA             |
+| LITTLEROOT TOWN  | (OPPIDUM) PARVA ALBA             |
+| LITTLEROOT TOWN  | (OPPIDUM) PARVA ALBA             |
+| LITTLEROOT TOWN  | (OPPIDUM) PARVA ALBA             |
+| LITTLEROOT TOWN  | (OPPIDUM) PARVA ALBA             |
+| LITTLEROOT TOWN  | (OPPIDUM) PARVA ALBA             |
+| LITTLEROOT TOWN  | (OPPIDUM) PARVA ALBA             |
+| LITTLEROOT TOWN  | (OPPIDUM) PARVA ALBA             |
 
 ## CHARACTER NAMES
 
