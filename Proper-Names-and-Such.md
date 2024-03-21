@@ -1,13 +1,41 @@
-This page is for collecting translations for proper names and other words and phrases, including how to conjugate the words when necessary.
+This page is for collecting translations for proper names and other words and phrases, including how to conjugate the words when necessary. I am undecided on translating the english names, the japanese names into latin, or latinising them.
 
-## PROPER NAMES
+## TERMS
 
 | English         | Latin                            |
 | :-------------- | -------------------------------: |
-| LITTLEROOT TOWN | URBS PARVAE RADICIS              |
 | BAG             | SACCUS                           |
 | TRAINER         | TRAHATOR<sup>[1](#trahere)</sup> | 
 
+## PLACE NAMES
+
+| English          | Latin                            |
+| :--------------- | -------------------------------: |
+| LITTLEROOT TOWN  | (OPPIDUM) PARVA ALBA             |
+| ODALE TOWN       | (OPPIDUM) ODALE                  |
+| PETALBURG CITY   | (URBS) PETALIBURGUS              |
+| RUSTBORO CITY    | (URBS) FERRIBORUS                |
+| DEWFORD TOWN     | CASTRA AQUAE                     |
+| SLATEPORT CITY   | PORTUS SAXEUS                    |
+| MAUVILLE CITY    | VILLAE MALVARUM                  |
+| VERDANTURF TOWN  | (OPPIDUM) VIRIDINEMUS            |
+| FALLARBOR TOWN   | (OPPIDUM) FALLARBOR              |
+| LAVARIDGE TOWN   | (OPPIDUM) LAVAERIGIUM            |
+| FORTREE CITY     | (URBS) ARBOREBRIGA               |
+| LILYCOVE CITY    | PORTUS ALGAEPOLIS                |
+| MOSSDEEP CITY    | (URBS) Agger Gramineus           |
+| SOOTOPOLIS CITY  | (URBS) Ceneridum                 |
+| PACIFIDLOG TOWN  | (OPPIDUM) OROCEA PACIFICA        |
+| EVER GRANDE CITY | AUGUSTA EXALTATA                 |
+| BATTLE FRONTIER  | MARGO MARTIS                     |
+| BATTLE RESORT    | REFUGIARUM MARTIS                |
+
+
+## CHARACTER NAMES
+
+| English         | Latin                            |
+| :-------------- | -------------------------------: |
+| 
 
 
 ## WORDS AND PHRASES
