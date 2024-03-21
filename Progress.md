@@ -1,23 +1,23 @@
 Translation progress of the game. TODO: use script to calculate progress automatically
 
+## TEXTS
+BIRCH_SPEECH - 100%
 
-<details>
-<summary>TOWNS</summary>
-
+## TOWNS
 <details>
 <summary>LITTLEROOT TOWN</summary>
 
-* SCRIPTS
+OUTSIDE - 100%
 
-* BRENDANSHOUSE_1F
+BRENDANSHOUSE_1F - ~ 30%
 
-* BRENDANSHOUSE_2F
+BRENDANSHOUSE_2F - 0%
 
-* MAYSHOUSE_1F
+MAYSHOUSE_1F - 0%
 
-* MAYSHOUSE_2F
+MAYSHOUSE_2F - 0%
 
-* PROFESSORBIRCHSLAB
+PROFESSORBIRCHSLAB - ~ 70%
 
 </details>
 
@@ -109,5 +109,4 @@ Translation progress of the game. TODO: use script to calculate progress automat
 <summary>EVER GRANDE CITY</summary>
 
 
-</details>
 </details>
