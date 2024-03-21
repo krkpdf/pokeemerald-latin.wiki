@@ -51,7 +51,7 @@ This page is for collecting translations for proper names and other words and ph
 | ROXANNE         | ROXANNA                             |
 | BRAWLY          | IURGANUS                            |
 | WATTSON         | VATESIUS                            |
-| FLANNERY        | FLAMMIFERA                          |
+| FLANNERY        | FLAMMINERA                          |
 | NORMAN          | NORMANUS                            |
 | WINONA          | ALAURA                              |
 | TATE & LIZA     | TELLUS & ATHICA                     |
