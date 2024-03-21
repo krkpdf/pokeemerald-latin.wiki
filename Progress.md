@@ -2,6 +2,12 @@ Translation progress of the game. TODO: use script to calculate progress automat
 
 # TOWNS
 ## LITTLEROOT TOWN
+### SCRIPTS
+### BRENDANSHOUSE_1F
+### BRENDANSHOUSE_2F
+### MAYSHOUSE_1F
+### MAYSHOUSE_2F
+### PROFESSORBIRCHSLAB
 
 ## OLDALE TOWN
 
@@ -70,9 +76,16 @@ Translation progress of the game. TODO: use script to calculate progress automat
 
 # ROUTES
 ## ROUTE 101
-## ROUTE 101
-## ROUTE 101
-## ROUTE 101
-## ROUTE 101
-## ROUTE 101
-## ROUTE 101
+## ROUTE 102
+## ROUTE 103
+## ROUTE 104
+## ROUTE 105
+## ROUTE 106
+## ROUTE 107
+## ROUTE 108
+## ROUTE 109
+## ROUTE 110
+## ROUTE 111
+## ROUTE 112
+## ROUTE 113
+## ROUTE 114
