@@ -23,8 +23,8 @@ This page is for collecting translations for proper names and other words and ph
 | LAVARIDGE TOWN   | (OPPIDUM) LAVAERIGIUM            |
 | FORTREE CITY     | (URBS) ARBOREBRIGA               |
 | LILYCOVE CITY    | PORTUS ALGAEPOLIS                |
-| MOSSDEEP CITY    | (URBS) Agger Gramineus           |
-| SOOTOPOLIS CITY  | (URBS) Ceneridum                 |
+| MOSSDEEP CITY    | (URBS) AGGER GRAMINEUS           |
+| SOOTOPOLIS CITY  | (URBS) CENERIDUM                 |
 | PACIFIDLOG TOWN  | (OPPIDUM) OROCEA PACIFICA        |
 | EVER GRANDE CITY | AUGUSTA EXALTATA                 |
 | BATTLE FRONTIER  | MARGO MARTIS                     |
