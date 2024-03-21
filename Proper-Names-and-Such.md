@@ -1,4 +1,4 @@
-This page is for collecting translations for proper names and other words and phrases, including how to conjugate the words when necessary. I am undecided on translating the english names, the japanese names into latin, or latinising them.
+This page is for collecting translations for proper names and other words and phrases, including how to conjugate the words when necessary. I am undecided on translating the english names, the japanese names into latin, or latinising them. The italian names are good starting points.
 
 ## TERMS
 
