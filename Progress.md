@@ -72,3 +72,7 @@ Translation progress of the game. TODO: use script to calculate progress automat
 ## ROUTE 101
 ## ROUTE 101
 ## ROUTE 101
+## ROUTE 101
+## ROUTE 101
+## ROUTE 101
+## ROUTE 101
