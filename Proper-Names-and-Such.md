@@ -35,8 +35,20 @@ This page is for collecting translations for proper names and other words and ph
 
 | English         | Latin                            |
 | :-------------- | -------------------------------: |
-| 
-
+| PROF. BIRCH     | PROF. BIRCUS/BETULUS             |
+| BRENDAN         | BERENIUS/BERENDUS                |
+| MAY             | MAIA                             |
+| WALLY           | VALIUS                           |
+| WANDA           | VALIA                            |
+| STEVEN STONE    | VALIUS                           |
+| WALLACE         | VALENTINA                        |
+| SCOTT           | SCOTUS                           |
+| MR. BRINEY      | DOM. SALSUGENES                  |
+| MR. STONE       | DOM. PETRUS                      |
+| GABBY & TY      | SAVIA & VIDUS                    |
+| LANETTE         | IANETTA                          |
+| BRIGETTE        | BRIGIDA                          |
+| PROF. COZMO     | PROF. COZMUS                     |
 
 ## WORDS AND PHRASES
 | English         | Latin                                   |
