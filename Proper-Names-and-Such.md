@@ -41,14 +41,30 @@ This page is for collecting translations for proper names and other words and ph
 | WALLY           | VALIUS                           |
 | WANDA           | VALIA                            |
 | STEVEN STONE    | STEPHANUS SAXIUS                 |
-| WALLACE         | VALENTINUS                       |
 | SCOTT           | SCOTUS                           |
 | MR. BRINEY      | DOM. SALSUGENEUS                 |
+| PEEKO           | VALENTINUS                       |
 | MR. STONE       | DOM. PETRAEUS                    |
 | GABBY & TY      | SAVIA & VIDUS                    |
 | LANETTE         | IANETTA                          |
 | BRIGETTE        | BRIGIDA                          |
-| PROF. COZMO     | PROF. COZMEIUS                   |
+| ROXANNE         | ROXANNA                          |
+| BRAWLY          | IURGANUS                         |
+| WATTSON         | VATESIUS                         |
+| FLANNERY        | FLAMMIFERA                       |
+| NORMAN          | NORMANUS                         |
+| WINONA          | ALAURA                           |
+| TATE & LIZA     | TELLUS & ATHICA                  |
+| WALLACE         | VALENTINUS                       |
+| JUAN            | RICHARDUS                        |
+| ANABEL          | ANABELLA                         |
+| SPENSER         | IOSEPHUS                         |
+| NOLAND          | SIMON                            |
+| BRANDON         | BRUTUS                           |
+| TUCKER          | TOLEMAEUS                        |
+| GRETA           | CORA                             |
+| LUCY            | LUCIA                            |
+
 
 ## WORDS AND PHRASES
 | English         | Latin                                   |
