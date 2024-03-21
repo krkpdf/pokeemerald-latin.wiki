@@ -2,12 +2,12 @@ Translation progress of the game. TODO: use script to calculate progress automat
 
 # TOWNS
 ## LITTLEROOT TOWN
-### SCRIPTS
-### BRENDANSHOUSE_1F
-### BRENDANSHOUSE_2F
-### MAYSHOUSE_1F
-### MAYSHOUSE_2F
-### PROFESSORBIRCHSLAB
+#### SCRIPTS
+#### BRENDANSHOUSE_1F
+#### BRENDANSHOUSE_2F
+#### MAYSHOUSE_1F
+#### MAYSHOUSE_2F
+#### PROFESSORBIRCHSLAB
 
 ## OLDALE TOWN
 
