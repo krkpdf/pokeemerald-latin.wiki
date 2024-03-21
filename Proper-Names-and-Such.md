@@ -33,37 +33,37 @@ This page is for collecting translations for proper names and other words and ph
 
 ## CHARACTER NAMES
 
-| English         | Latin                            |
-| :-------------- | -------------------------------: |
-| PROF. BIRCH     | PROF. BIRCAIUS/BETULIUS          |
-| BRENDAN         | BERENIUS/BERENDUS                |
-| MAY             | MAIA                             |
-| WALLY           | VALIUS                           |
-| WANDA           | VALIA                            |
-| STEVEN STONE    | STEPHANUS SAXIUS                 |
-| SCOTT           | SCOTUS                           |
-| MR. BRINEY      | DOM. SALSUGENEUS                 |
-| PEEKO           | VALENTINUS                       |
-| MR. STONE       | DOM. PETRAEUS                    |
-| GABBY & TY      | SAVIA & VIDUS                    |
-| LANETTE         | IANETTA                          |
-| BRIGETTE        | BRIGIDA                          |
-| ROXANNE         | ROXANNA                          |
-| BRAWLY          | IURGANUS                         |
-| WATTSON         | VATESIUS                         |
-| FLANNERY        | FLAMMIFERA                       |
-| NORMAN          | NORMANUS                         |
-| WINONA          | ALAURA                           |
-| TATE & LIZA     | TELLUS & ATHICA                  |
-| WALLACE         | VALENTINUS                       |
-| JUAN            | RICHARDUS                        |
-| ANABEL          | ANABELLA                         |
-| SPENSER         | IOSEPHUS                         |
-| NOLAND          | SIMON                            |
-| BRANDON         | BRUTUS                           |
-| TUCKER          | TOLEMAEUS                        |
-| GRETA           | CORA                             |
-| LUCY            | LUCIA                            |
+| English         | Latin                               |
+| :-------------- | ----------------------------------: |
+| PROF. BIRCH     | PROF. BIRCAIUS/BETULIUS             |
+| BRENDAN         | BERENIUS/BERENDUS                   |
+| MAY             | MAIA                                |
+| WALLY           | VALIUS                              |
+| WANDA           | VALIA                               |
+| STEVEN STONE    | SILEXER SAXIUS / AURELION MARMOROUS |
+| SCOTT           | SCOTUS                              |
+| MR. BRINEY      | DOM. SALSUGENEUS                    |
+| PEEKO           | VALENTINUS                          |
+| MR. STONE       | DOM. PETRAEUS                       |
+| GABBY & TY      | SAVIA & VIDUS                       |
+| LANETTE         | IANETTA                             |
+| BRIGETTE        | BRIGIDA                             |
+| ROXANNE         | ROXANNA                             |
+| BRAWLY          | IURGANUS                            |
+| WATTSON         | VATESIUS                            |
+| FLANNERY        | FLAMMIFERA                          |
+| NORMAN          | NORMANUS                            |
+| WINONA          | ALAURA                              |
+| TATE & LIZA     | TELLUS & ATHICA                     |
+| WALLACE         | VALENTINUS                          |
+| JUAN            | RICHARDUS                           |
+| ANABEL          | ANABELLA                            |
+| SPENSER         | IOSEPHUS                            |
+| NOLAND          | SIMON                               |
+| BRANDON         | BRUTUS                              |
+| TUCKER          | TOLEMAEUS                           |
+| GRETA           | CORA                                |
+| LUCY            | LUCIA                               | 
 
 
 ## WORDS AND PHRASES
