@@ -127,13 +127,14 @@ This page is for collecting translations for proper names and other words and ph
 
 
 ## WORDS AND PHRASES
-| English         | Latin                                   |
-| :-------------- | --------------------------------------: |
-| fieldwork       | labor ruribus, laborare in ruri         |
-| wild POKéMON    | POKéMON silvestris                      |
-| catch POKéMON   | POKéMON capere                          |
-| train POKéMON   | POKéMON trahere<sup>[1](#trahere)</sup> | 
-| upgrade, update | progrediare, renovare                   |
+| English              | Latin                                   |
+| :------------------- | --------------------------------------: |
+| fieldwork            | labor ruribus, laborare in ruri         |
+| wild POKéMON         | POKéMON silvestris                      |
+| catch POKéMON        | POKéMON capere                          |
+| train POKéMON        | POKéMON trahere<sup>[1](#trahere)</sup> | 
+| upgrade, update      | progrediare, renovare                   |
+| to evolve, evolution | evolvi, evolutio                        |
 
 
 
