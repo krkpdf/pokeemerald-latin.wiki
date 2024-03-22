@@ -16,7 +16,13 @@ This page is for collecting translations for proper names and other words and ph
 | MOVE                 | MOTUS / ARS                             |
 | fieldwork            | labor ruribus, laborare in ruri         |
 | RUNNING SHOES        | CALCEULEI                               |
+
+
 ## PLACE NAMES
+| English          | Latin                            |
+| :--------------- | -------------------------------: |
+| HOENN            | HOENN                            |
+
 
 ### SETTLEMENTS
 | English          | Latin                            |
@@ -153,6 +159,16 @@ This page is for collecting translations for proper names and other words and ph
 | LUCY            | LUCIA                               | 
 | FOSSIL MANIAC   | DELIRUS FOSSILIUM                   |
 | BERRY MASTER    | MAGISTER BACCARUM                   |
+
+
+## ELEMENTS
+| English              | Latin                                   |
+| :------------------- | --------------------------------------: |
+| FIRE                 | IGNIS                                   |
+| WATER                | AQUA                                    |
+| GRASS                | GRAMEN                                  |
+
+
 
 
 ***
