@@ -119,7 +119,7 @@ This page is for collecting translations for proper names and other words and ph
 | DRAKE           | DRACUNCULUS                         | 
 | ANABEL          | ANABELLA                            |
 | SPENSER         | IOSEPHUS                            |
-| NOLAND          | SIMON                               |
+| NOLAND          | SIMON / RODLANUS                    |
 | BRANDON         | BRUTUS                              |
 | TUCKER          | TOLEMAEUS                           |
 | GRETA           | CORA                                |
