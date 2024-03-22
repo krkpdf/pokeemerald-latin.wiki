@@ -32,7 +32,7 @@ This page is for collecting translations for proper names and other words and ph
 | FALLARBOR TOWN   | (OPPIDUM) FALLARBOR              |
 | LAVARIDGE TOWN   | (OPPIDUM) LAVAERIGIUM            |
 | FORTREE CITY     | (URBS) ARBOREBRIGA               |
-| LILYCOVE CITY    | PORTUS ALGAEPOLIS                |
+| LILYCOVE CITY    | PORTUS ALGAEPOLIS / LILIAEPOLIS  |
 | MOSSDEEP CITY    | (URBS) AGGER GRAMINEUS           |
 | SOOTOPOLIS CITY  | (URBS) CENERIDUM                 |
 | PACIFIDLOG TOWN  | (OPPIDUM) OROCEA PACIFICA        |
@@ -71,7 +71,7 @@ This page is for collecting translations for proper names and other words and ph
 | JAGGED PASS           | CALLIS SCRUPOSA                  |
 | MT. CHIMNEY           | MONS CAMINATAE                   |
 | DESERT UNDERPASS      | CRYPTA DESERTI                   |
-| METEOR FALLS          | CATARACTA COMETARUM              |
+| METEOR FALLS          | CATARACTA METEORUM               |
 | WEATHER INSTITUTE     | INSTITUTUM TEMPESTARUM           |
 | TUNNELER'S RESTHOUSE  | HOSPITIUM FOSSORORUM             |
 | SCORCHED SLAB         | CAVERNA ADUSTA                   |
@@ -98,7 +98,7 @@ This page is for collecting translations for proper names and other words and ph
 | SEALED CHAMBER        | CONCLAVE CLUSUM                  |
 | ARTISAN CAVE          | CAVERNA ARTIFICUM                |
 | ALTERING CAVE         | CAVERNA ALTERATIONUM             |
-| SOUTHERN ISLAND       | INSULA AUSTRALIS                 |
+| SOUTHERN ISLAND       | INSULA AUSTRALIS / AUSTRALIA     |
 | MARINE CAVE           | CAVERNA MARINA                   |
 | TERRA CAVE            | CAVERNA TERRARUM                 |
 | CONTEST HILL          | COLLIS CERTAMINUM                |
@@ -107,7 +107,7 @@ This page is for collecting translations for proper names and other words and ph
 | BATTLE TENT           | TABERNACULUM MARTIS              |
 | SECRET ISLET          | INSULETTA SECRETA                |
 | SECRET MEADOW         | PRATUM SECRETUM                  |
-| SECRET SHORE          | ORA SECRETA                      |
+| SECRET SHORE          | LITUS SECRETUS                   |
 | BIRTH ISLAND          | INSULA NAVITATIS                 |
 | FARAWAY ISLAND        | INSULA REMOTA                    |
 | NAVEL ROCK            | ROCCA UMBILICI                   |
@@ -123,7 +123,7 @@ This page is for collecting translations for proper names and other words and ph
 | MAY             | MAIA                                |
 | WALLY           | VALIUS                              |
 | WANDA           | VALIA                               |
-| STEVEN STONE    | SILEXER SAXIUS / AURELION MARMOROUS |
+| STEVEN STONE    | SILEXER SAXIUS / AURELION MARMORIUS |
 | SCOTT           | SCOTUS                              |
 | MR. BRINEY      | DOM. SALSUGENEUS                    |
 | PEEKO           | PEECA                               |
@@ -149,11 +149,11 @@ This page is for collecting translations for proper names and other words and ph
 | NOLAND          | SIMON / RODLANUS                    |
 | BRANDON         | BRUTUS                              |
 | TUCKER          | TOLEMAEUS                           |
-| GRETA           | CORA                                |
+| GRETA           | GRETA / CORA                        |
 | LUCY            | LUCIA                               | 
 | FOSSIL MANIAC   | DELIRUS FOSSILIUM                   |
 | BERRY MASTER    | MAGISTER BACCARUM                   |
 
 
 ***
-<a name="trahere">1</a>: "to train" descends from "trahere" (https://en.wiktionary.org/wiki/train#English). A trainer is someone who drags along trainees and carries them to victory. Trahitor is perhaps too similar to traditor. Maybe trainare would be ok? Italian uses allenare - From [a-](https://en.wiktionary.org/wiki/a-#Italian) (“to, towards”) +‎ [lena](https://en.wiktionary.org/wiki/lena#Italian) (“energy, vigour”) +‎ [-are](https://en.wiktionary.org/wiki/-are#Italian) (1st conjugation verbal suffix) (https://en.wiktionary.org/wiki/allenare#Italian). Maybe allenare, or a similar avissare (too similar to avis - bird, sign, omen), or acrorare (acuere?)?
+<a name="trahere">1</a>: "to train" descends from "trahere" (https://en.wiktionary.org/wiki/train#English). A trainer is someone who drags along trainees and carries them to victory. Trahitor is perhaps too similar to traditor. Maybe trainare would be ok? Italian uses allenare - From [a-](“to, towards”) +‎ [lena](“energy, vigour”) +‎ [-are]. Maybe allenare, or a similar avissare (too similar to avis - bird, sign, omen?), or acrorare (acuere?)?
