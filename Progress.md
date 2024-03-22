@@ -2,9 +2,13 @@ Translation progress of the game. TODO: use script to calculate progress automat
 
 ## NAMING
 POKéMON - 0%
+
 ITEMS - 0%
+
 MOVES - 0%
+
 PLACE NAMES - ?%
+
 PERSONAL NAMES - ?%
 
 ## TEXTS
