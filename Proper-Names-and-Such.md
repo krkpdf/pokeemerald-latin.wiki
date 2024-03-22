@@ -78,7 +78,7 @@ This page is for collecting translations for proper names and other words and ph
 | BATTLE MAISON         | MANSIO MARTIS                    |
 | BATTLE TOWER          | TURRIS MARTIS                    |
 | BATTLE TENT           | TABERNACULUM MARTIS              |
-| SECRET ISLET          | INSELLA SECRETA                  |
+| SECRET ISLET          | INSULETTA SECRETA                |
 | SECRET MEADOW         | PRATUM SECRETUM                  |
 | SECRET SHORE          | ORA SECRETA                      |
 | BIRTH ISLAND          | INSULA NAVITATIS                 |
