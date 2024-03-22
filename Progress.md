@@ -1,11 +1,18 @@
 Translation progress of the game. TODO: use script to calculate progress automatically
 
+## NAMING
+POKéMON - 0%
+ITEMS - 0%
+MOVES - 0%
+PLACE NAMES - ?%
+PERSONAL NAMES - ?%
+
 ## TEXTS
 BIRCH_SPEECH - 100%
 
 ## TOWNS
 <details>
-<summary>LITTLEROOT TOWN</summary>
+<summary>LITTLEROOT TOWN - ?%</summary>
 
 OUTSIDE - 100%
 
