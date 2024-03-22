@@ -10,6 +10,7 @@ This page is for collecting translations for proper names and other words and ph
 | catch POKéMON        | POKéMON capere / captare                |
 | train POKéMON        | POKéMON trahere<sup>[1](#trahere)</sup> | 
 | TRAINER              | TRAHITOR<sup>[1](#trahere)</sup>        | 
+| CHAMPION             | CAMPIO                                  |
 | upgrade, update      | progrediare, renovare                   |
 | to evolve, evolution | evolvi, evolutio                        |
 | MOVE                 | MOTUS / ARS                             |
