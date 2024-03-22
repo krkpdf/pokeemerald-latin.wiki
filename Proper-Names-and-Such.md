@@ -5,8 +5,8 @@ This page is for collecting translations for proper names and other words and ph
 | English         | Latin                            |
 | :-------------- | -------------------------------: |
 | BAG             | SACCUS                           |
-| TRAINER         | TRAHATOR<sup>[1](#trahere)</sup> | 
-
+| TRAINER         | TRAHITOR<sup>[1](#trahere)</sup> | 
+| TEAM AQUA/MAGMA | ORDO AQUAE/MAGMAE                |
 ## PLACE NAMES
 
 ### SETTLEMENTS
@@ -32,25 +32,63 @@ This page is for collecting translations for proper names and other words and ph
 | BATTLE RESORT    | REFUGIARUM MARTIS                |
 
 ### LANDMARKS
-| English          | Latin                            |
-| :--------------- | -------------------------------: |
-| LITTLEROOT TOWN  | (OPPIDUM) PARVA ALBA             |
-| LITTLEROOT TOWN  | (OPPIDUM) PARVA ALBA             |
-| LITTLEROOT TOWN  | (OPPIDUM) PARVA ALBA             |
-| LITTLEROOT TOWN  | (OPPIDUM) PARVA ALBA             |
-| LITTLEROOT TOWN  | (OPPIDUM) PARVA ALBA             |
-| LITTLEROOT TOWN  | (OPPIDUM) PARVA ALBA             |
-| LITTLEROOT TOWN  | (OPPIDUM) PARVA ALBA             |
-| LITTLEROOT TOWN  | (OPPIDUM) PARVA ALBA             |
-| LITTLEROOT TOWN  | (OPPIDUM) PARVA ALBA             |
-| LITTLEROOT TOWN  | (OPPIDUM) PARVA ALBA             |
-| LITTLEROOT TOWN  | (OPPIDUM) PARVA ALBA             |
-| LITTLEROOT TOWN  | (OPPIDUM) PARVA ALBA             |
-| LITTLEROOT TOWN  | (OPPIDUM) PARVA ALBA             |
-| LITTLEROOT TOWN  | (OPPIDUM) PARVA ALBA             |
+| English               | Latin                            |
+| :-------------------- | -------------------------------: |
+| PETALBURG WOODS       | SILVA PETALIBURGI                |
+| RUSTURF TUNNEL        | CUNICULUS FERRIBORI              |
+| ISLAND CAVE           | CAVERNA INSULAE                  |
+| GRANITE CAVE          | CAVERNA GRANITORUM               |
+| ABANDONED SHIP        | NAVIS PERDITA                    |
+| OCEANIC MUSEUM        | MUSEUM OCEANI                    |
+| SEASIDE CYCLING ROAD  | VIA BIROTIS SUPER FLUMINE        |
+| TRICK HOUSE           | CASA DOLORUM                     |
+| MAUVILLE GAME CORNER  | ALEATORIUM MALVARUM              |
+| NEW MAUVILLE          | NOVA MALVARUM                    |
+| TRAINER HILL          | COLLIS TRAHITORUM                |
+| DESERT RUINS          | RUINAE DESERTI                   |
+| MIRAGE TOWER          | TURRIS MIRABILIUM                |
+| FIERY PATH            | SEMITA ARDENS                    |
+| JAGGED PASS           | CALLIS SCRUPOSA                  |
+| MT. CHIMNEY           | MONS CAMINATAE                   |
+| DESERT UNDERPASS      | CRYPTA DESERTI                   |
+| METEOR FALLS          | CATARACTA COMETARUM              |
+| WEATHER INSTITUTE     | INSTITUTUM TEMPESTARUM           |
+| SCORCHED SLAB         | CAVERNA ADUSTA                   |
+| ANCIENT TOMB          | SEPULCHRUM ANTIQUUM              |
+| SAFARI ZONE           | ZONA SAFARIS                     |
+| MT. PYRE              | MONS PYRAE                       |
+| LILYCOVE MUSEUM       | MUSEUM ALGAEPOLIS                |
+| SHOAL CAVE            | SPELUNCA VADI                    |
+| TEAM AQUA HIDEOUT     | REFUGIUM ORDINIS AQUAE           |
+| TEAM MAGMA HIDEOUT    | REFUGIUM ORDINIS MAGMAE          |
+| MOSSDEEP SPACE CENTER | CENTRUM SPATIO AGGERIS GRAMINEI  |
+| SEAFLOOR CAVERN       | CAVERNA ABYSSALIS                |
+| CAVE OF ORIGIN        | SPELUNCA ORIGINIS                |
+| MIRAGE ISLAND         | INSULA MIRABILIUM                |
+| SKY PILLAR            | COLUMNA CAELORUM                 |
+| VICTORY ROAD          | VIA VICTOREM                     |
+| POKéMON LEAGUE        | LIGA POKéMON                     |
+| SEALED CHAMBER        | CONCLAVE CLUSUM                  |
+| ARTISAN CAVE          | CAVERNA ARTIFICUM                |
+| ALTERING CAVE         | CAVERNA ALTERATIONUM             |
+| SOUTHERN ISLAND       | INSULA AUSTRALIS                 |
+| MARINE CAVE           | CAVERNA MARINA                   |
+| TERRA CAVE            | CAVERNA TERRARUM                 |
+| CONTEST HILL          | COLLIS CERTAMINUM                |
+| BATTLE MAISON         | MANSIO MARTIS                    |
+| BATTLE TOWER          | TURRIS MARTIS                    |
+| BATTLE TENT           | TABERNACULUM MARTIS              |
+| SECRET ISLET          | INSELLA SECRETA                  |
+| SECRET MEADOW         | PRATUM SECRETUM                  |
+| SECRET SHORE          | ORA SECRETA                      |
+| BIRTH ISLAND          | INSULA NAVITATIS                 |
+| FARAWAY ISLAND        | INSULA REMOTA                    |
+| NAVEL ROCK            | ROCCA UMBILICI                   |
+
+
+
 
 ## CHARACTER NAMES
-
 | English         | Latin                               |
 | :-------------- | ----------------------------------: |
 | PROF. BIRCH     | PROF. BIRCAIUS/BETULIUS             |
@@ -61,7 +99,7 @@ This page is for collecting translations for proper names and other words and ph
 | STEVEN STONE    | SILEXER SAXIUS / AURELION MARMOROUS |
 | SCOTT           | SCOTUS                              |
 | MR. BRINEY      | DOM. SALSUGENEUS                    |
-| PEEKO           | PEEKA                               |
+| PEEKO           | PEECA                               |
 | MR. STONE       | DOM. PETRAEUS                       |
 | GABBY & TY      | SAVIA & VIDUS                       |
 | LANETTE         | IANETTA                             |
@@ -75,6 +113,10 @@ This page is for collecting translations for proper names and other words and ph
 | TATE & LIZA     | TELLUS & ATHICA                     |
 | WALLACE         | VALENTINUS                          |
 | JUAN            | RICHARDUS                           |
+| SIDNEY          | PLUTIUS                             | 
+| PHOEBE          | HIBISCA                             | 
+| GLACIA          | FRIGA                               | 
+| DRAKE           | DRACUNCULUS                         | 
 | ANABEL          | ANABELLA                            |
 | SPENSER         | IOSEPHUS                            |
 | NOLAND          | SIMON                               |
