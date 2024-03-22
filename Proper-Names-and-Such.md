@@ -22,7 +22,7 @@ This page is for collecting translations for proper names and other words and ph
 | English          | Latin                            |
 | :--------------- | -------------------------------: |
 | HOENN            | HOENN                            |
-
+| S.S. TIDAL       | S.S. TIDAL                       | 
 
 ### SETTLEMENTS
 | English          | Latin                            |
