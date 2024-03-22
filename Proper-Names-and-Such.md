@@ -1,12 +1,20 @@
-This page is for collecting translations for proper names and other words and phrases, including how to conjugate the words when necessary. The italian names are usually good starting points.
+This page is for collecting translations for proper names and other words and phrases, including how to conjugate the words when necessary. The Italian names are usually good starting points.
 
 ## TERMS
 
-| English         | Latin                            |
-| :-------------- | -------------------------------: |
-| BAG             | SACCUS                           |
-| TRAINER         | TRAHITOR<sup>[1](#trahere)</sup> | 
-| TEAM AQUA/MAGMA | ORDO AQUAE/MAGMAE                |
+| English              | Latin                                   |
+| :------------------- | --------------------------------------: |
+| BAG                  | SACCUS                                  |
+| TEAM AQUA/MAGMA      | ORDO AQUAE/MAGMAE                       |
+| wild POKéMON         | POKéMON silvestris                      |
+| catch POKéMON        | POKéMON capere                          |
+| train POKéMON        | POKéMON trahere<sup>[1](#trahere)</sup> | 
+| TRAINER              | TRAHITOR<sup>[1](#trahere)</sup>        | 
+| upgrade, update      | progrediare, renovare                   |
+| to evolve, evolution | evolvi, evolutio                        |
+| MOVE                 | MOTUS / ARS                             |
+| fieldwork            | labor ruribus, laborare in ruri         |
+
 ## PLACE NAMES
 
 ### SETTLEMENTS
@@ -34,18 +42,29 @@ This page is for collecting translations for proper names and other words and ph
 ### LANDMARKS
 | English               | Latin                            |
 | :-------------------- | -------------------------------: |
+| FLOWER SHOP           | TABERNA FLOSCULORUM / FLORUM     |
 | PETALBURG WOODS       | SILVA PETALIBURGI                |
+| MR. BRINEY'S COTTAGE  | PRAETORIOLUM DOM. SALSUGENEI     |
 | RUSTURF TUNNEL        | CUNICULUS FERRIBORI              |
+| POKéMON DAY CARE      | HOSPITACULUM POKéMON             |
 | ISLAND CAVE           | CAVERNA INSULAE                  |
 | GRANITE CAVE          | CAVERNA GRANITORUM               |
 | ABANDONED SHIP        | NAVIS PERDITA                    |
 | OCEANIC MUSEUM        | MUSEUM OCEANI                    |
+| SEASHORE HOUSE        | DOMUNCULA LITORALIS              |
+| SLATEPORT BEACH       | LITUS PORTI SAXEI                |
+| CYCLING ROAD          | VIA BIROTIS                      |
 | SEASIDE CYCLING ROAD  | VIA BIROTIS SUPER FLUMINE        |
 | TRICK HOUSE           | CASA DOLORUM                     |
 | MAUVILLE GAME CORNER  | ALEATORIUM MALVARUM              |
 | NEW MAUVILLE          | NOVA MALVARUM                    |
+| OLD LADY'S REST SHOP  | TABERNA ANUS CRUSTULORUM         |
 | TRAINER HILL          | COLLIS TRAHITORUM                |
+| DESERT                | DESERTUS                         |
 | DESERT RUINS          | RUINAE DESERTI                   |
+| THE WINSTRATE FAMILY  | DOMUS VICTORII                   |
+| CABLE CAR             | TELEFERRICUM / TELEFERTOR        |
+| GLASS WORKSHOP        | OFFICINA VITRI                   |
 | MIRAGE TOWER          | TURRIS MIRABILIUM                |
 | FIERY PATH            | SEMITA ARDENS                    |
 | JAGGED PASS           | CALLIS SCRUPOSA                  |
@@ -53,12 +72,18 @@ This page is for collecting translations for proper names and other words and ph
 | DESERT UNDERPASS      | CRYPTA DESERTI                   |
 | METEOR FALLS          | CATARACTA COMETARUM              |
 | WEATHER INSTITUTE     | INSTITUTUM TEMPESTARUM           |
+| TUNNELER'S RESTHOUSE  | HOSPITIUM FOSSORORUM             |
 | SCORCHED SLAB         | CAVERNA ADUSTA                   |
 | ANCIENT TOMB          | SEPULCHRUM ANTIQUUM              |
+| FOSSIL MANIAC'S HOUSE | DOMUS DELIRI FOSSILIUM           |
+| HUNTER'S HOUSE        | CASA VENATORIS                   |
 | SAFARI ZONE           | ZONA SAFARIS                     |
+| SAFARI ZONE ENTRANCE  | IANUA ZONAE SAFARIS              |
 | MT. PYRE              | MONS PYRAE                       |
 | LILYCOVE MUSEUM       | MUSEUM ALGAEPOLIS                |
 | SHOAL CAVE            | SPELUNCA VADI                    |
+| OCEAN CURRENT         | AMNIS OCEANI                     |
+| LANETTE'S HOUSE       | DOMUS IANETTAE                   |
 | TEAM AQUA HIDEOUT     | REFUGIUM ORDINIS AQUAE           |
 | TEAM MAGMA HIDEOUT    | REFUGIUM ORDINIS MAGMAE          |
 | MOSSDEEP SPACE CENTER | CENTRUM SPATIO AGGERIS GRAMINEI  |
@@ -66,6 +91,7 @@ This page is for collecting translations for proper names and other words and ph
 | CAVE OF ORIGIN        | SPELUNCA ORIGINIS                |
 | MIRAGE ISLAND         | INSULA MIRABILIUM                |
 | SKY PILLAR            | COLUMNA CAELORUM                 |
+| BERRY MASTER'S HOUSE  | DOMUS MAGISTRI BACCARUM          |
 | VICTORY ROAD          | VIA VICTOREM                     |
 | POKéMON LEAGUE        | LIGA POKéMON                     |
 | SEALED CHAMBER        | CONCLAVE CLUSUM                  |
@@ -115,7 +141,7 @@ This page is for collecting translations for proper names and other words and ph
 | JUAN            | RICHARDUS                           |
 | SIDNEY          | PLUTIUS                             | 
 | PHOEBE          | HIBISCA                             | 
-| GLACIA          | FRIGA                               | 
+| GLACIA          | FRIGA / FRIGG / FREYIA / IDA        | 
 | DRAKE           | DRACUNCULUS                         | 
 | ANABEL          | ANABELLA                            |
 | SPENSER         | IOSEPHUS                            |
@@ -124,24 +150,8 @@ This page is for collecting translations for proper names and other words and ph
 | TUCKER          | TOLEMAEUS                           |
 | GRETA           | CORA                                |
 | LUCY            | LUCIA                               | 
-
-
-## WORDS AND PHRASES
-| English              | Latin                                   |
-| :------------------- | --------------------------------------: |
-| fieldwork            | labor ruribus, laborare in ruri         |
-| wild POKéMON         | POKéMON silvestris                      |
-| catch POKéMON        | POKéMON capere                          |
-| train POKéMON        | POKéMON trahere<sup>[1](#trahere)</sup> | 
-| upgrade, update      | progrediare, renovare                   |
-| to evolve, evolution | evolvi, evolutio                        |
-
-
-
-
-
-
-
+| FOSSIL MANIAC   | DELIRUS FOSSILIUM                   |
+| BERRY MASTER    | MAGISTER BACCARUM                   |
 
 
 ***
