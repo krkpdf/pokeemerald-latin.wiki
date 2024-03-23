@@ -17,6 +17,7 @@ This page is for collecting translations for proper names and other words and ph
 | fieldwork            | labor ruribus, laborare in ruri         |
 | RUNNING SHOES, laces | ATHLETICI, corrigiae                    |
 | BADGE                | INSIGNE                                 |
+| BUTTON               | BULLA                                   |
 
 ## PLACE NAMES
 | English           | Latin                            |
