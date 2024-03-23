@@ -1,4 +1,4 @@
-This page is for collecting translations for proper names and other words and phrases, including how to conjugate the words when necessary. The Italian names are usually good starting points.
+This page is for collecting translations for proper names and other words and phrases, including how to conjugate the words when necessary. The Italian names are usually good starting points. There are many many occurrences of the English names and obsolete translations in the text.
 
 ## TERMS
 
@@ -15,14 +15,17 @@ This page is for collecting translations for proper names and other words and ph
 | to evolve, evolution | evolvi, evolutio                        |
 | MOVE                 | MOTUS / ARS                             |
 | fieldwork            | labor ruribus, laborare in ruri         |
-| RUNNING SHOES        | CALCEULEI                               |
-
+| RUNNING SHOES        | ATHLETICI                               |
+| BADGE                | INSIGNE                                 |
 
 ## PLACE NAMES
-| English          | Latin                            |
-| :--------------- | -------------------------------: |
-| HOENN            | HOENN                            |
-| S.S. TIDAL       | S.S. TIDAL                       | 
+| English           | Latin                            |
+| :---------------- | -------------------------------: |
+| HOENN             | HOENN                            |
+| S.S. TIDAL        | S.S. TIDAL                       | 
+| DEVON CORPORATION | CORPORATIO DEVON                 |
+| GYM               | GYM                              |
+
 
 ### SETTLEMENTS
 | English          | Latin                            |
