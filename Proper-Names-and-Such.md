@@ -55,7 +55,7 @@ This page is for collecting translations for proper names and other words and ph
 | FLOWER SHOP           | TABERNA FLOSCULORUM / FLORUM     |
 | PETALBURG WOODS       | SILVA PETALIBURGI                |
 | MR. BRINEY'S COTTAGE  | PRAETORIOLUM DOM. SALSUGENEI     |
-| RUSTURF TUNNEL        | CUNICULUS FERRIBORI              |
+| RUSTURF TUNNEL        | CUNICULUS FERRINEMI              |
 | POKéMON DAY CARE      | HOSPITACULUM POKéMON             |
 | ISLAND CAVE           | CAVERNA INSULAE                  |
 | GRANITE CAVE          | CAVERNA GRANITORUM               |
