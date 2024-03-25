@@ -1,4 +1,4 @@
-This page is for collecting translations for proper names and other words and phrases, including how to conjugate the words when necessary. The Italian names are usually good starting points. This is a also a good page https://youtu.be/evxJl5Y1YVQ?feature=shared. There are many many occurrences of the English names and obsolete translations in the text. 
+This page is for collecting translations for proper names and other words and phrases, including how to conjugate the words when necessary. The Italian names are usually good starting points. This is a also a good page https://neolatinlexicon.org/adumbratio-old/. There are many many occurrences of the English names and obsolete translations in the text. 
 
 ## TERMS
 
