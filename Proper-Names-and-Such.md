@@ -177,7 +177,7 @@ This page is for collecting translations for proper names and other words and ph
 | GRASS                | GRAMEN                                  |
 
 
-##POKéMON
+## POKéMON
 [POKéMON Names](Text/src/data/text/species_names "POKéMON Names")
 
 ***
