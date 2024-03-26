@@ -20,6 +20,7 @@ This page is for collecting translations for proper names and other words and ph
 | RUNNING SHOES, laces | ATHLETICI, corrigiae                    |
 | BADGE                | INSIGNE                                 |
 | BUTTON               | BULLA                                   |
+| POKéDEX              | POKéDEX(, POKéDICIS?)                   |
 
 ## PLACE NAMES
 | English           | Latin                            |
