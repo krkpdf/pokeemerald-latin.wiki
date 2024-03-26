@@ -26,7 +26,7 @@ This page is for collecting translations for proper names and other words and ph
 | S.S. TIDAL        | S.S. TIDAL                       | 
 | DEVON CORPORATION | CORPORATIO DEVON                 |
 | GYM               | GYM                              |
-
+| ROUTE             | VIA                              |
 
 ### SETTLEMENTS
 | English          | Latin                            |
