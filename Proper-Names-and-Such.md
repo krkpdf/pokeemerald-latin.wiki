@@ -12,6 +12,7 @@ Most other names are found in this folder: [src/data/](../blob/master/Text/src/d
 | catch POKéMON        | POKéMON capere / captare                |
 | restore POKéMON      | POKéMON restaurare                      |
 | train POKéMON        | POKéMON trahere<sup>[1](#trahere)</sup> | 
+| POKéMON jumps out    | POKéMON assalit                         | 
 | TRAINER              | TRAHITOR<sup>[1](#trahere)</sup>        | 
 | CHAMPION             | CAMPIO                                  |
 | upgrade, update      | progrediare, renovare                   |
