@@ -1,5 +1,1600 @@
 Translation progress of the game. Only the data/ files are correctly counted right now.
 
+<details><summary>data</summary>
+	<details><summary>event</summary>
+		scripts.txt
+
+	</details>
+
+	<details><summary>maps</summary>
+		<details><summary>AbandonedShip</summary>
+			CaptainsOffice.txt
+
+			<details><summary>Corridors</summary>
+				1F.txt
+
+				B1F.txt
+
+			</details>
+
+			HiddenFloorCorridors.txt
+
+			HiddenFloorRooms.txt
+
+			<details><summary>Rooms</summary>
+				1F.txt
+
+				B1F.txt
+
+			</details>
+
+			<details><summary>Rooms2</summary>
+				1F.txt
+
+				B1F.txt
+
+			</details>
+
+		</details>
+
+		<details><summary>AquaHideout</summary>
+			1F.txt
+
+			B1F.txt
+
+			B2F.txt
+
+		</details>
+
+		<details><summary>BattleFrontier</summary>
+			BattleArenaBattleRoom.txt
+
+			BattleArenaCorridor.txt
+
+			BattleArenaLobby.txt
+
+			BattleDomeBattleRoom.txt
+
+			BattleDomeLobby.txt
+
+			BattleDomePreBattleRoom.txt
+
+			BattleFactoryBattleRoom.txt
+
+			BattleFactoryLobby.txt
+
+			BattleFactoryPreBattleRoom.txt
+
+			BattlePalaceBattleRoom.txt
+
+			BattlePalaceCorridor.txt
+
+			BattlePalaceLobby.txt
+
+			BattlePikeCorridor.txt
+
+			BattlePikeLobby.txt
+
+			BattlePikeRoomFinal.txt
+
+			BattlePikeRoomNormal.txt
+
+			BattlePikeThreePathRoom.txt
+
+			BattlePyramidFloor.txt
+
+			BattlePyramidLobby.txt
+
+			BattlePyramidTop.txt
+
+			BattleTowerBattleRoom.txt
+
+			BattleTowerLobby.txt
+
+			BattleTowerMultiBattleRoom.txt
+
+			BattleTowerMultiPartnerRoom.txt
+
+			ExchangeServiceCorner.txt
+
+			Lounge1.txt
+
+			Lounge2.txt
+
+			Lounge3.txt
+
+			Lounge4.txt
+
+			Lounge5.txt
+
+			Lounge6.txt
+
+			Lounge7.txt
+
+			Lounge8.txt
+
+			Mart.txt
+
+			OutsideEast.txt
+
+			OutsideWest.txt
+
+			<details><summary>PokemonCenter</summary>
+				1F.txt
+
+			</details>
+
+			RankingHall.txt
+
+			ReceptionGate.txt
+
+			ScottsHouse.txt
+
+		</details>
+
+		<details><summary>CaveOfOrigin</summary>
+			B1F.txt
+
+		</details>
+
+		DesertUnderpass.txt
+
+		<details><summary>DewfordTown</summary>
+			DewfordTown.txt
+
+			Gym.txt
+
+			Hall.txt
+
+			House1.txt
+
+			House2.txt
+
+			<details><summary>PokemonCenter</summary>
+				1F.txt
+
+			</details>
+
+		</details>
+
+		<details><summary>EverGrandeCity</summary>
+			EverGrandeCity.txt
+
+			ChampionsRoom.txt
+
+			DrakesRoom.txt
+
+			GlaciasRoom.txt
+
+			HallOfFame.txt
+
+			PhoebesRoom.txt
+
+			<details><summary>PokemonCenter</summary>
+				1F.txt
+
+			</details>
+
+			<details><summary>PokemonLeague</summary>
+				1F.txt
+
+			</details>
+
+			SidneysRoom.txt
+
+		</details>
+
+		<details><summary>FallarborTown</summary>
+			FallarborTown.txt
+
+			BattleTentCorridor.txt
+
+			BattleTentLobby.txt
+
+			CozmosHouse.txt
+
+			Mart.txt
+
+			MoveRelearnersHouse.txt
+
+			<details><summary>PokemonCenter</summary>
+				1F.txt
+
+			</details>
+
+		</details>
+
+		<details><summary>FarawayIsland</summary>
+			Interior.txt
+
+		</details>
+
+		<details><summary>FortreeCity</summary>
+			FortreeCity.txt
+
+			DecorationShop.txt
+
+			Gym.txt
+
+			House1.txt
+
+			House2.txt
+
+			House3.txt
+
+			House4.txt
+
+			House5.txt
+
+			Mart.txt
+
+			<details><summary>PokemonCenter</summary>
+				1F.txt
+
+			</details>
+
+		</details>
+
+		<details><summary>GraniteCave</summary>
+			1F.txt
+
+			StevensRoom.txt
+
+		</details>
+
+		InsideOfTruck.txt
+
+		JaggedPass.txt
+
+		<details><summary>LavaridgeTown</summary>
+			LavaridgeTown.txt
+
+			<details><summary>Gym</summary>
+				1F.txt
+
+			</details>
+
+			HerbShop.txt
+
+			House.txt
+
+			Mart.txt
+
+			<details><summary>PokemonCenter</summary>
+				1F.txt
+
+			</details>
+
+		</details>
+
+		<details><summary>LilycoveCity</summary>
+			LilycoveCity.txt
+
+			ContestHall.txt
+
+			ContestLobby.txt
+
+			<details><summary>CoveLilyMotel</summary>
+				1F.txt
+
+				2F.txt
+
+			</details>
+
+			<details><summary>DepartmentStore</summary>
+				1F.txt
+
+				2F.txt
+
+				3F.txt
+
+				4F.txt
+
+				5F.txt
+
+			</details>
+
+			DepartmentStoreRooftop.txt
+
+			Harbor.txt
+
+			House1.txt
+
+			House2.txt
+
+			House3.txt
+
+			House4.txt
+
+			<details><summary>LilycoveMuseum</summary>
+				1F.txt
+
+				2F.txt
+
+			</details>
+
+			MoveDeletersHouse.txt
+
+			<details><summary>PokemonCenter</summary>
+				1F.txt
+
+			</details>
+
+			PokemonTrainerFanClub.txt
+
+		</details>
+
+		<details><summary>LittlerootTown</summary>
+			LittlerootTown.txt
+
+			<details><summary>BrendansHouse</summary>
+				1F.txt
+
+				2F.txt
+
+			</details>
+
+			<details><summary>MaysHouse</summary>
+				1F.txt
+
+				2F.txt
+
+			</details>
+
+			ProfessorBirchsLab.txt
+
+		</details>
+
+		<details><summary>MagmaHideout</summary>
+			1F.txt
+
+			<details><summary>2F</summary>
+				1R.txt
+
+				2R.txt
+
+			</details>
+
+			<details><summary>3F</summary>
+				1R.txt
+
+				2R.txt
+
+			</details>
+
+			4F.txt
+
+		</details>
+
+		<details><summary>MauvilleCity</summary>
+			MauvilleCity.txt
+
+			BikeShop.txt
+
+			GameCorner.txt
+
+			Gym.txt
+
+			House1.txt
+
+			House2.txt
+
+			Mart.txt
+
+			<details><summary>PokemonCenter</summary>
+				1F.txt
+
+				2F.txt
+
+			</details>
+
+		</details>
+
+		<details><summary>MeteorFalls</summary>
+			<details><summary>1F</summary>
+				1R.txt
+
+				2R.txt
+
+			</details>
+
+			StevensCave.txt
+
+		</details>
+
+		<details><summary>MirageTower</summary>
+			4F.txt
+
+		</details>
+
+		<details><summary>MossdeepCity</summary>
+			MossdeepCity.txt
+
+			<details><summary>GameCorner</summary>
+				1F.txt
+
+			</details>
+
+			Gym.txt
+
+			House1.txt
+
+			House2.txt
+
+			House3.txt
+
+			House4.txt
+
+			Mart.txt
+
+			<details><summary>PokemonCenter</summary>
+				1F.txt
+
+				2F.txt
+
+			</details>
+
+			<details><summary>SpaceCenter</summary>
+				1F.txt
+
+				2F.txt
+
+			</details>
+
+			StevensHouse.txt
+
+		</details>
+
+		<details><summary>MtChimney</summary>
+			MtChimney.txt
+
+			CableCarStation.txt
+
+		</details>
+
+		<details><summary>MtPyre</summary>
+			1F.txt
+
+			2F.txt
+
+			3F.txt
+
+			4F.txt
+
+			5F.txt
+
+			6F.txt
+
+			Summit.txt
+
+		</details>
+
+		<details><summary>NewMauville</summary>
+			Entrance.txt
+
+			Inside.txt
+
+		</details>
+
+		<details><summary>OldaleTown</summary>
+			OldaleTown.txt
+
+			House1.txt
+
+			House2.txt
+
+			Mart.txt
+
+			<details><summary>PokemonCenter</summary>
+				1F.txt
+
+			</details>
+
+		</details>
+
+		<details><summary>PacifidlogTown</summary>
+			PacifidlogTown.txt
+
+			House1.txt
+
+			House2.txt
+
+			House3.txt
+
+			House4.txt
+
+			House5.txt
+
+			<details><summary>PokemonCenter</summary>
+				1F.txt
+
+			</details>
+
+		</details>
+
+		<details><summary>PetalburgCity</summary>
+			PetalburgCity.txt
+
+			Gym.txt
+
+			House1.txt
+
+			House2.txt
+
+			Mart.txt
+
+			<details><summary>PokemonCenter</summary>
+				1F.txt
+
+			</details>
+
+			WallysHouse.txt
+
+		</details>
+
+		PetalburgWoods.txt
+
+		Route101.txt
+
+		Route102.txt
+
+		Route103.txt
+
+		<details><summary>Route104</summary>
+			Route104.txt
+
+			MrBrineysHouse.txt
+
+		</details>
+
+		Route105.txt
+
+		Route106.txt
+
+		<details><summary>Route109</summary>
+			Route109.txt
+
+			SeashoreHouse.txt
+
+		</details>
+
+		<details><summary>Route110</summary>
+			Route110.txt
+
+			SeasideCyclingRoadNorthEntrance.txt
+
+			SeasideCyclingRoadSouthEntrance.txt
+
+			TrickHouseEnd.txt
+
+			TrickHouseEntrance.txt
+
+			TrickHousePuzzle1.txt
+
+			TrickHousePuzzle2.txt
+
+			TrickHousePuzzle3.txt
+
+			TrickHousePuzzle4.txt
+
+			TrickHousePuzzle5.txt
+
+			TrickHousePuzzle6.txt
+
+			TrickHousePuzzle7.txt
+
+			TrickHousePuzzle8.txt
+
+		</details>
+
+		<details><summary>Route111</summary>
+			Route111.txt
+
+			OldLadysRestStop.txt
+
+			WinstrateFamilysHouse.txt
+
+		</details>
+
+		<details><summary>Route112</summary>
+			Route112.txt
+
+			CableCarStation.txt
+
+		</details>
+
+		<details><summary>Route113</summary>
+			Route113.txt
+
+			GlassWorkshop.txt
+
+		</details>
+
+		<details><summary>Route114</summary>
+			Route114.txt
+
+			FossilManiacsHouse.txt
+
+			FossilManiacsTunnel.txt
+
+			LanettesHouse.txt
+
+		</details>
+
+		Route115.txt
+
+		<details><summary>Route116</summary>
+			Route116.txt
+
+			TunnelersRestHouse.txt
+
+		</details>
+
+		Route117.txt
+
+		Route118.txt
+
+		<details><summary>Route119</summary>
+			Route119.txt
+
+			House.txt
+
+			<details><summary>WeatherInstitute</summary>
+				1F.txt
+
+				2F.txt
+
+			</details>
+
+		</details>
+
+		Route120.txt
+
+		Route121.txt
+
+		Route123.txt
+
+		<details><summary>Route124</summary>
+			Route124.txt
+
+			DivingTreasureHuntersHouse.txt
+
+		</details>
+
+		Route128.txt
+
+		<details><summary>RustboroCity</summary>
+			RustboroCity.txt
+
+			CuttersHouse.txt
+
+			<details><summary>DevonCorp</summary>
+				1F.txt
+
+				2F.txt
+
+				3F.txt
+
+			</details>
+
+			<details><summary>Flat1</summary>
+				1F.txt
+
+				2F.txt
+
+			</details>
+
+			<details><summary>Flat2</summary>
+				1F.txt
+
+				2F.txt
+
+				3F.txt
+
+			</details>
+
+			Gym.txt
+
+			House1.txt
+
+			House2.txt
+
+			House3.txt
+
+			Mart.txt
+
+			<details><summary>PokemonCenter</summary>
+				1F.txt
+
+			</details>
+
+			PokemonSchool.txt
+
+		</details>
+
+		RusturfTunnel.txt
+
+		SSTidalCorridor.txt
+
+		SSTidalLowerDeck.txt
+
+		SSTidalRooms.txt
+
+		<details><summary>SeafloorCavern</summary>
+			Entrance.txt
+
+			Room1.txt
+
+			Room3.txt
+
+			Room4.txt
+
+			Room9.txt
+
+		</details>
+
+		<details><summary>ShoalCave</summary>
+			LowTideLowerRoom.txt
+
+		</details>
+
+		<details><summary>SkyPillar</summary>
+			Outside.txt
+
+			Top.txt
+
+		</details>
+
+		<details><summary>SlateportCity</summary>
+			SlateportCity.txt
+
+			BattleTentCorridor.txt
+
+			BattleTentLobby.txt
+
+			Harbor.txt
+
+			House.txt
+
+			Mart.txt
+
+			NameRatersHouse.txt
+
+			<details><summary>OceanicMuseum</summary>
+				1F.txt
+
+				2F.txt
+
+			</details>
+
+			<details><summary>PokemonCenter</summary>
+				1F.txt
+
+			</details>
+
+			PokemonFanClub.txt
+
+			<details><summary>SternsShipyard</summary>
+				1F.txt
+
+				2F.txt
+
+			</details>
+
+		</details>
+
+		<details><summary>SootopolisCity</summary>
+			SootopolisCity.txt
+
+			<details><summary>Gym</summary>
+				1F.txt
+
+				B1F.txt
+
+			</details>
+
+			House1.txt
+
+			House2.txt
+
+			House3.txt
+
+			House4.txt
+
+			House5.txt
+
+			House6.txt
+
+			House7.txt
+
+			LotadAndSeedotHouse.txt
+
+			Mart.txt
+
+			<details><summary>MysteryEventsHouse</summary>
+				1F.txt
+
+			</details>
+
+			<details><summary>PokemonCenter</summary>
+				1F.txt
+
+			</details>
+
+		</details>
+
+		<details><summary>TrainerHill</summary>
+			Entrance.txt
+
+		</details>
+
+		<details><summary>Underwater</summary>
+			SeafloorCavern.txt
+
+		</details>
+
+		<details><summary>VerdanturfTown</summary>
+			VerdanturfTown.txt
+
+			BattleTentCorridor.txt
+
+			BattleTentLobby.txt
+
+			FriendshipRatersHouse.txt
+
+			House.txt
+
+			Mart.txt
+
+			<details><summary>PokemonCenter</summary>
+				1F.txt
+
+			</details>
+
+			WandasHouse.txt
+
+		</details>
+
+		<details><summary>VictoryRoad</summary>
+			1F.txt
+
+			B1F.txt
+
+			B2F.txt
+
+		</details>
+
+	</details>
+
+	<details><summary>scripts</summary>
+		<details><summary>berry</summary>
+			blender.txt
+
+			tree.txt
+
+		</details>
+
+		<details><summary>contest</summary>
+			hall.txt
+
+		</details>
+
+		<details><summary>day</summary>
+			care.txt
+
+		</details>
+
+		<details><summary>field</summary>
+			<details><summary>move</summary>
+				scripts.txt
+
+			</details>
+
+		</details>
+
+		<details><summary>gift</summary>
+			<details><summary>altering</summary>
+				cave.txt
+
+			</details>
+
+			<details><summary>aurora</summary>
+				ticket.txt
+
+			</details>
+
+			<details><summary>battle</summary>
+				card.txt
+
+			</details>
+
+			<details><summary>mystic</summary>
+				ticket.txt
+
+			</details>
+
+			<details><summary>old</summary>
+				<details><summary>sea</summary>
+					map.txt
+
+				</details>
+
+			</details>
+
+			pichu.txt
+
+			<details><summary>stamp</summary>
+				card.txt
+
+			</details>
+
+			trainer.txt
+
+		</details>
+
+		<details><summary>lilycove</summary>
+			lady.txt
+
+		</details>
+
+		<details><summary>mauville</summary>
+			man.txt
+
+		</details>
+
+		<details><summary>profile</summary>
+			man.txt
+
+		</details>
+
+		repel.txt
+
+		roulette.txt
+
+		<details><summary>safari</summary>
+			zone.txt
+
+		</details>
+
+		<details><summary>secret</summary>
+			base.txt
+
+			<details><summary>power</summary>
+				tm.txt
+
+			</details>
+
+		</details>
+
+		<details><summary>shared</summary>
+			<details><summary>secret</summary>
+				base.txt
+
+			</details>
+
+		</details>
+
+		<details><summary>test</summary>
+			signpost.txt
+
+		</details>
+
+	</details>
+
+	<details><summary>text</summary>
+		<details><summary>abnormal</summary>
+			weather.txt
+
+		</details>
+
+		apprentice.txt
+
+		<details><summary>battle</summary>
+			dome.txt
+
+			tent.txt
+
+		</details>
+
+		berries.txt
+
+		<details><summary>birch</summary>
+			speech.txt
+
+		</details>
+
+		<details><summary>blend</summary>
+			master.txt
+
+		</details>
+
+		braille.txt
+
+		<details><summary>cable</summary>
+			club.txt
+
+		</details>
+
+		<details><summary>check</summary>
+			furniture.txt
+
+		</details>
+
+		<details><summary>contest</summary>
+			link.txt
+
+			painting.txt
+
+			strings.txt
+
+		</details>
+
+		<details><summary>event</summary>
+			<details><summary>ticket</summary>
+				1.txt
+
+				2.txt
+
+			</details>
+
+		</details>
+
+		<details><summary>frontier</summary>
+			brain.txt
+
+		</details>
+
+		<details><summary>lottery</summary>
+			corner.txt
+
+		</details>
+
+		<details><summary>mart</summary>
+			clerk.txt
+
+		</details>
+
+		<details><summary>match</summary>
+			call.txt
+
+		</details>
+
+		<details><summary>mauville</summary>
+			man.txt
+
+		</details>
+
+		<details><summary>move</summary>
+			tutors.txt
+
+		</details>
+
+		<details><summary>obtain</summary>
+			item.txt
+
+		</details>
+
+		<details><summary>pc</summary>
+			pc.txt
+
+			transfer.txt
+
+		</details>
+
+		<details><summary>pkmn</summary>
+			<details><summary>center</summary>
+				nurse.txt
+
+			</details>
+
+		</details>
+
+		<details><summary>pokedex</summary>
+			rating.txt
+
+		</details>
+
+		<details><summary>pokemon</summary>
+			news.txt
+
+		</details>
+
+		questionnaire.txt
+
+		<details><summary>record</summary>
+			mix.txt
+
+		</details>
+
+		save.txt
+
+		<details><summary>secret</summary>
+			<details><summary>base</summary>
+				trainers.txt
+
+			</details>
+
+		</details>
+
+		<details><summary>shoal</summary>
+			cave.txt
+
+		</details>
+
+		surf.txt
+
+		trainers.txt
+
+		<details><summary>trick</summary>
+			<details><summary>house</summary>
+				mechadolls.txt
+
+			</details>
+
+		</details>
+
+		tv.txt
+
+	</details>
+
+</details>
+
+<details><summary>src</summary>
+	<details><summary>agb</summary>
+		<details><summary>flash</summary>
+			1m.txt
+
+		</details>
+
+	</details>
+
+	<details><summary>battle</summary>
+		<details><summary>ai</summary>
+			<details><summary>switch</summary>
+				items.txt
+
+			</details>
+
+		</details>
+
+		interface.txt
+
+		main.txt
+
+		message.txt
+
+		records.txt
+
+		<details><summary>transition</summary>
+			frontier.txt
+
+		</details>
+
+	</details>
+
+	<details><summary>berry</summary>
+		berry.txt
+
+		blender.txt
+
+		crush.txt
+
+		<details><summary>fix</summary>
+			program.txt
+
+		</details>
+
+	</details>
+
+	contest.txt
+
+	credits.txt
+
+	<details><summary>data</summary>
+		<details><summary>battle</summary>
+			<details><summary>frontier</summary>
+				apprentice.txt
+
+				<details><summary>battle</summary>
+					<details><summary>frontier</summary>
+						trainers.txt
+
+					</details>
+
+					tent.txt
+
+				</details>
+
+				<details><summary>trainer</summary>
+					hill.txt
+
+				</details>
+
+			</details>
+
+		</details>
+
+		<details><summary>contest</summary>
+			opponents.txt
+
+		</details>
+
+		credits.txt
+
+		<details><summary>decoration</summary>
+			description.txt
+
+			header.txt
+
+		</details>
+
+		<details><summary>easy</summary>
+			<details><summary>chat</summary>
+				<details><summary>easy</summary>
+					<details><summary>chat</summary>
+						<details><summary>group</summary>
+							actions.txt
+
+							adjectives.txt
+
+							battle.txt
+
+							conditions.txt
+
+							endings.txt
+
+							events.txt
+
+							feelings.txt
+
+							greetings.txt
+
+							hobbies.txt
+
+							lifestyle.txt
+
+							misc.txt
+
+							people.txt
+
+							speech.txt
+
+							status.txt
+
+							time.txt
+
+							trainer.txt
+
+							<details><summary>trendy</summary>
+								saying.txt
+
+							</details>
+
+							voices.txt
+
+						</details>
+
+					</details>
+
+				</details>
+
+			</details>
+
+		</details>
+
+		items.txt
+
+		<details><summary>pokemon</summary>
+			<details><summary>pokedex</summary>
+				entries.txt
+
+				text.txt
+
+			</details>
+
+		</details>
+
+		<details><summary>text</summary>
+			abilities.txt
+
+			<details><summary>gift</summary>
+				<details><summary>ribbon</summary>
+					descriptions.txt
+
+				</details>
+
+			</details>
+
+			<details><summary>item</summary>
+				descriptions.txt
+
+			</details>
+
+			<details><summary>match</summary>
+				<details><summary>call</summary>
+					messages.txt
+
+				</details>
+
+			</details>
+
+			<details><summary>move</summary>
+				descriptions.txt
+
+				names.txt
+
+			</details>
+
+			<details><summary>nature</summary>
+				names.txt
+
+			</details>
+
+			<details><summary>ribbon</summary>
+				descriptions.txt
+
+			</details>
+
+			<details><summary>species</summary>
+				names.txt
+
+			</details>
+
+			<details><summary>trainer</summary>
+				<details><summary>class</summary>
+					names.txt
+
+				</details>
+
+			</details>
+
+		</details>
+
+		trade.txt
+
+		trainers.txt
+
+		<details><summary>union</summary>
+			room.txt
+
+		</details>
+
+	</details>
+
+	daycare.txt
+
+	decompress.txt
+
+	<details><summary>dewford</summary>
+		trend.txt
+
+	</details>
+
+	<details><summary>dodrio</summary>
+		<details><summary>berry</summary>
+			picking.txt
+
+		</details>
+
+	</details>
+
+	<details><summary>easy</summary>
+		chat.txt
+
+	</details>
+
+	<details><summary>ereader</summary>
+		helpers.txt
+
+	</details>
+
+	<details><summary>evolution</summary>
+		scene.txt
+
+	</details>
+
+	<details><summary>field</summary>
+		effect.txt
+
+		<details><summary>player</summary>
+			avatar.txt
+
+		</details>
+
+		tasks.txt
+
+	</details>
+
+	<details><summary>frontier</summary>
+		pass.txt
+
+	</details>
+
+	graphics.txt
+
+	intro.txt
+
+	<details><summary>item</summary>
+		icon.txt
+
+	</details>
+
+	landmark.txt
+
+	libgcnmultiboot.txt
+
+	libisagbprn.txt
+
+	<details><summary>librfu</summary>
+		intr.txt
+
+		rfu.txt
+
+		sio32id.txt
+
+	</details>
+
+	<details><summary>link</summary>
+		link.txt
+
+		<details><summary>rfu</summary>
+			2.txt
+
+		</details>
+
+	</details>
+
+	m4a.txt
+
+	mail.txt
+
+	<details><summary>main</summary>
+		main.txt
+
+		menu.txt
+
+	</details>
+
+	<details><summary>map</summary>
+		<details><summary>name</summary>
+			popup.txt
+
+		</details>
+
+	</details>
+
+	<details><summary>match</summary>
+		call.txt
+
+	</details>
+
+	<details><summary>menu</summary>
+		specialized.txt
+
+	</details>
+
+	<details><summary>mini</summary>
+		printf.txt
+
+	</details>
+
+	multiboot.txt
+
+	<details><summary>mystery</summary>
+		<details><summary>event</summary>
+			msg.txt
+
+		</details>
+
+		<details><summary>gift</summary>
+			menu.txt
+
+			scripts.txt
+
+		</details>
+
+	</details>
+
+	<details><summary>naming</summary>
+		screen.txt
+
+	</details>
+
+	<details><summary>new</summary>
+		game.txt
+
+	</details>
+
+	pokedex.txt
+
+	<details><summary>pokemon</summary>
+		pokemon.txt
+
+		<details><summary>storage</summary>
+			system.txt
+
+		</details>
+
+		<details><summary>summary</summary>
+			screen.txt
+
+		</details>
+
+	</details>
+
+	<details><summary>pokenav</summary>
+		<details><summary>conditions</summary>
+			<details><summary>search</summary>
+				results.txt
+
+			</details>
+
+		</details>
+
+		<details><summary>match</summary>
+			<details><summary>call</summary>
+				gfx.txt
+
+			</details>
+
+		</details>
+
+		<details><summary>ribbons</summary>
+			list.txt
+
+			summary.txt
+
+		</details>
+
+	</details>
+
+	<details><summary>rayquaza</summary>
+		scene.txt
+
+	</details>
+
+	<details><summary>rom</summary>
+		<details><summary>header</summary>
+			gf.txt
+
+		</details>
+
+	</details>
+
+	script.txt
+
+	siirtc.txt
+
+	strings.txt
+
+	<details><summary>text</summary>
+		<details><summary>input</summary>
+			strings.txt
+
+		</details>
+
+	</details>
+
+	<details><summary>trainer</summary>
+		card.txt
+
+	</details>
+
+	<details><summary>union</summary>
+		<details><summary>room</summary>
+			chat.txt
+
+		</details>
+
+	</details>
+
+	<details><summary>use</summary>
+		pokeblock.txt
+
+	</details>
+
+</details>
+
 
 ``` 
  (total lines, translated lines)
