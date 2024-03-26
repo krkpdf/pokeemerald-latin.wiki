@@ -8,6 +8,7 @@ This page is for collecting translations for proper names and other words and ph
 | TEAM AQUA/MAGMA      | ORDO AQUAE/MAGMAE                       |
 | wild POKéMON         | POKéMON silvestris                      |
 | catch POKéMON        | POKéMON capere / captare                |
+| restore POKéMON      | POKéMON restaurare                      |
 | train POKéMON        | POKéMON trahere<sup>[1](#trahere)</sup> | 
 | TRAINER              | TRAHITOR<sup>[1](#trahere)</sup>        | 
 | CHAMPION             | CAMPIO                                  |
