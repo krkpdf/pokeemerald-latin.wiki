@@ -15,6 +15,7 @@ This page is for collecting translations for proper names and other words and ph
 | to evolve, evolution | evolvi, evolutio                        |
 | MOVE                 | MOTUS / ARS                             |
 | fieldwork            | labor ruribus, laborare in ruri         |
+| desk work            | opus scriptorio                         |
 | RUNNING SHOES, laces | ATHLETICI, corrigiae                    |
 | BADGE                | INSIGNE                                 |
 | BUTTON               | BULLA                                   |
@@ -26,6 +27,7 @@ This page is for collecting translations for proper names and other words and ph
 | S.S. TIDAL        | S.S. TIDAL                       | 
 | DEVON CORPORATION | CORPORATIO DEVON                 |
 | GYM               | GYM                              |
+| GYM LEADER        | GYM LEADER                       |
 | ROUTE             | VIA                              |
 
 ### SETTLEMENTS
