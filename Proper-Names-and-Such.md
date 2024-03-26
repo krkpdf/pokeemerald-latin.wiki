@@ -1,5 +1,7 @@
 This page is for collecting translations for proper names and other words and phrases, including how to conjugate the words when necessary. The Italian names are usually good starting points. This is a also a good page https://neolatinlexicon.org/adumbratio-old/. There are many many occurrences of the English names and obsolete translations in the text. 
 
+Most other names are found in this folder: [src/data/](../blob/master/Text/src/data/ "src/data/")
+
 ## TERMS
 
 | English              | Latin                                   |
@@ -176,9 +178,6 @@ This page is for collecting translations for proper names and other words and ph
 | WATER                | AQUA                                    |
 | GRASS                | GRAMEN                                  |
 
-
-## POKéMON
-[POKéMON Names](../blob/master/Text/src/data/text/species_names.txt "POKéMON Names")
 
 ***
 <a name="trahere">1</a>: "to train" descends from "trahere" (https://en.wiktionary.org/wiki/train#English). Trahitor is perhaps too similar to traditor. Maybe trainare would be ok? Italian uses allenare - From [a-](“to, towards”) +‎ [lena](“energy, vigour”) +‎ [-are] (https://en.wiktionary.org/wiki/allenare). Maybe allenare, or a similar avissare (too similar to avis - bird, sign, omen?), or acrorare (acuere?)? I have found alipta/aliptes - trainer of wrestlers or gymnasts -, magister palaestricus, progymnastes, and campidoctor in (https://neolatinlexicon.org/adumbratio-old/).
