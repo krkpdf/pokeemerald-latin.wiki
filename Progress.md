@@ -125,20 +125,8 @@ PROFESSORBIRCHSLAB - 100%
 ## LANDMARKS
 
 ## ROADS
-<details>
-<summary>ROUTE 101</summary>
+ROUTE 101
 
+ROUTE 102
 
-</details>
-
-<details>
-<summary>ROUTE 102</summary>
-
-
-</details>
-
-<details>
-<summary>ROUTE 103</summary>
-
-
-</details>
+ROUTE 103
