@@ -1,9 +1,10 @@
-Translation progress of the game. 
+Translation progress of the game. Only the data/ files are correctly counted right now.
 
 
-(total lines, translated lines)
+``` 
+ (total lines, translated lines)
 
- ```'.': (40857, 1063),
+ '.': (40857, 1063),
  '.\\data': (29057, 1063),
  '.\\data\\event': (64, 0),
  '.\\data\\event\\scripts.txt': (64, 0),
