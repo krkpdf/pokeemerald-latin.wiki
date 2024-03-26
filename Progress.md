@@ -3,7 +3,7 @@ Translation progress of the game.
 
 (total lines, translated lines)
 
- '.': (40857, 1063),
+ ```'.': (40857, 1063),
  '.\\data': (29057, 1063),
  '.\\data\\event': (64, 0),
  '.\\data\\event\\scripts.txt': (64, 0),
@@ -692,4 +692,4 @@ Translation progress of the game.
  '.\\src\\union\\room': (1, 0),
  '.\\src\\union\\room\\chat.txt': (1, 0),
  '.\\src\\use': (1, 0),
- '.\\src\\use\\pokeblock.txt': (1, 0)
+ '.\\src\\use\\pokeblock.txt': (1, 0) ```
