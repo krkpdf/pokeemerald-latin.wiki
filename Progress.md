@@ -1,11 +1,14 @@
+As of now, only the progress from files under data/ is being correctly calculated.
+
 ```
 (total number of lines, number of translated lines)
 ```
 
-
 <details>
-<summary>[data](../blob/master/Text/data) (28722, 735)</summary>
+<summary>data (28722, 735)</summary>
 <blockquote>
+
+[data](../blob/master/Text/data)
 
 <details>
 <summary>event (64, 0)</summary>
@@ -17,8 +20,10 @@
 </details>
 
 <details>
-<summary>[maps](../blob/master/Text/data/maps) (15841, 691)</summary>
+<summary>maps (15841, 691)</summary>
 <blockquote>
+
+[maps](../blob/master/Text/data/maps)
 
 <details>
 <summary>AbandonedShip (132, 0)</summary>
@@ -1213,8 +1218,10 @@
 </details>
 
 <details>
-<summary>[scripts](../blob/master/Text/data/scripts) (1481, 0)</summary>
+<summary>scripts (1481, 0)</summary>
 <blockquote>
+
+[scripts](../blob/master/Text/data/scripts)
 
 <details>
 <summary>berry (169, 0)</summary>
@@ -1420,8 +1427,10 @@
 </details>
 
 <details>
-<summary>[text](../blob/master/Text/data/text) (11336, 44)</summary>
+<summary>text (11336, 44)</summary>
 <blockquote>
+
+[text](../blob/master/Text/data/text)
 
 <details>
 <summary>abnormal (4, 0)</summary>
@@ -1691,8 +1700,10 @@
 </details>
 
 <details>
-<summary>[src](../blob/master/Text/src) (11800, 0)</summary>
+<summary>src (11800, 0)</summary>
 <blockquote>
+
+[src](../blob/master/Text/src)
 
 <details>
 <summary>agb (1, 0)</summary>
@@ -1777,16 +1788,20 @@
 [credits.txt](../blob/master/Text/src/credits.txt) (1, 0)
 
 <details>
-<summary>[data](../blob/master/Text/src/data) (8934, 0)</summary>
+<summary>data (8934, 0)</summary>
 <blockquote>
+
+[data](../blob/master/Text/src/data)
 
 <details>
 <summary>battle (646, 0)</summary>
 <blockquote>
 
 <details>
-<summary>[frontier](../blob/master/Text/src/data/battle_frontier) (646, 0)</summary>
+<summary>frontier (646, 0)</summary>
 <blockquote>
+
+[frontier](../blob/master/Text/src/data/battle_frontier)
 
 [apprentice.txt](../blob/master/Text/src/data/battle_frontier/apprentice.txt) (16, 0)
 
@@ -1835,8 +1850,10 @@
 [credits.txt](../blob/master/Text/src/data/credits.txt) (159, 0)
 
 <details>
-<summary>[decoration](../blob/master/Text/src/data/decoration) (455, 0)</summary>
+<summary>decoration (455, 0)</summary>
 <blockquote>
+
+[decoration](../blob/master/Text/src/data/decoration)
 
 [description.txt](../blob/master/Text/src/data/decoration/description.txt) (334, 0)
 
@@ -1850,8 +1867,10 @@
 <blockquote>
 
 <details>
-<summary>[chat](../blob/master/Text/src/data/easy_chat) (1008, 0)</summary>
+<summary>chat (1008, 0)</summary>
 <blockquote>
+
+[chat](../blob/master/Text/src/data/easy_chat)
 
 <details>
 <summary>easy (1008, 0)</summary>
@@ -1926,8 +1945,10 @@
 [items.txt](../blob/master/Text/src/data/items.txt) (377, 0)
 
 <details>
-<summary>[pokemon](../blob/master/Text/src/data/pokemon) (1935, 0)</summary>
+<summary>pokemon (1935, 0)</summary>
 <blockquote>
+
+[pokemon](../blob/master/Text/src/data/pokemon)
 
 <details>
 <summary>pokedex (1935, 0)</summary>
@@ -1944,8 +1965,10 @@
 </details>
 
 <details>
-<summary>[text](../blob/master/Text/src/data/text) (3017, 0)</summary>
+<summary>text (3017, 0)</summary>
 <blockquote>
+
+[text](../blob/master/Text/src/data/text)
 
 [abilities.txt](../blob/master/Text/src/data/text/abilities.txt) (156, 0)
 
