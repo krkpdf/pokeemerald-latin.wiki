@@ -11,12 +11,14 @@ Most other names are found in this folder: [src/data/](../blob/master/Text/src/d
 | wild POKéMON         | POKéMON silvestris                      |
 | catch POKéMON        | POKéMON capere / captare                |
 | restore POKéMON      | POKéMON restaurare                      |
-| train POKéMON        | POKéMON trahere<sup>[1](#trahere)</sup> | 
+| trade POKéMON        | POKéMON commutare                       |
+| train POKéMON, TRAINER | POKéMON trahere<sup>[1](#trahere)</sup>, TRAHITOR | 
 | POKéMON jumps out    | POKéMON assalit                         | 
-| TRAINER              | TRAHITOR<sup>[1](#trahere)</sup>        | 
 | CHAMPION             | CAMPIO                                  |
 | upgrade, update      | progrediare, renovare                   |
 | to evolve, evolution | evolvi, evolutio                        |
+| level, to level up   | gradus, gradum mereri<sup>[2](#gradum)</sup> |
+| experience           | peritia                                 |
 | MOVE                 | MOTUS / ARS                             |
 | fieldwork            | labor ruribus, laborare in ruri         |
 | desk work            | opus scriptorio                         |
@@ -182,3 +184,5 @@ Most other names are found in this folder: [src/data/](../blob/master/Text/src/d
 
 ***
 <a name="trahere">1</a>: "to train" descends from "trahere" (https://en.wiktionary.org/wiki/train#English). Trahitor is perhaps too similar to traditor. Maybe trainare would be ok? Italian uses allenare - From [a-](“to, towards”) +‎ [lena](“energy, vigour”) +‎ [-are] (https://en.wiktionary.org/wiki/allenare). Maybe allenare, or a similar avissare (too similar to avis - bird, sign, omen?), or acrorare (acuere?)? I have found alipta/aliptes - trainer of wrestlers or gymnasts -, magister palaestricus, progymnastes, and campidoctor in (https://neolatinlexicon.org/adumbratio-old/).
+
+<a name="gradum">2</a>: Gradum meriri I found in the Final Fantasy III Latin Hack (https://www.romhacking.net/translations/1200/). Libella is also interesting, because level and niveau descend from it, but it just means a tenth of a denarius or a level (builder's tool) (https://en.wiktionary.org/wiki/libella#Latin). Instead of mereri, ascendere, adaugere, augmentare, or promovere, could be used. Maybe even vulgar Latin passare, to pass.
