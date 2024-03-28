@@ -19,6 +19,9 @@ Most other names are found in this folder: [src/data/](../blob/master/Text/src/d
 | to evolve, evolution | evolvi, evolutio                        |
 | level, to level up   | gradus, gradum mereri<sup>[2](#gradum)</sup> |
 | experience           | peritia                                 |
+| be hurt, lose health | laesus esse, perdere SL                 |
+| regain health        | SL recuperare                           |
+| faint                | concidere                               |
 | MOVE                 | MOTUS / ARS                             |
 | fieldwork            | labor ruribus, laborare in ruri         |
 | desk work            | opus scriptorio                         |
@@ -26,6 +29,8 @@ Most other names are found in this folder: [src/data/](../blob/master/Text/src/d
 | BADGE                | INSIGNE                                 |
 | BUTTON               | BULLA                                   |
 | POKéDEX              | POKéDEX(, POKéDICIS?)                   |
+| STORAGE BOX          | ARCA COACERVANDI                        |
+
 
 ## PLACE NAMES
 | English           | Latin                            |
@@ -33,7 +38,7 @@ Most other names are found in this folder: [src/data/](../blob/master/Text/src/d
 | HOENN             | HOENN                            |
 | S.S. TIDAL        | S.S. TIDAL                       | 
 | DEVON CORPORATION | CORPORATIO DEVON                 |
-| GYM               | GYM                              |
+| GYM               | GYM (, GYMNIS N)                 |
 | GYM LEADER        | GYM LEADER                       |
 | ROUTE             | VIA                              |
 
@@ -177,6 +182,7 @@ Most other names are found in this folder: [src/data/](../blob/master/Text/src/d
 ## ELEMENTS
 | English              | Latin                                   |
 | :------------------- | --------------------------------------: |
+| TYPE                 | TYPUS                                   |
 | FIRE                 | IGNIS                                   |
 | WATER                | AQUA                                    |
 | GRASS                | GRAMEN                                  |
