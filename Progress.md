@@ -1,11 +1,9 @@
-As of now, only the progress from files under data/ is being correctly calculated.
+As of now, only the progress from files under data/ is being correctly calculated. 
 
-```
-(total number of lines, number of translated lines)
-```
+ ```(total number of lines, number of translated lines)```
 
 <details>
-<summary>data (28722, 735)</summary>
+<summary>data (28722, 937)</summary>
 <blockquote>
 
 [data](../blob/master/Text/data)
@@ -20,7 +18,7 @@ As of now, only the progress from files under data/ is being correctly calculate
 </details>
 
 <details>
-<summary>maps (15841, 691)</summary>
+<summary>maps (15841, 893)</summary>
 <blockquote>
 
 [maps](../blob/master/Text/data/maps)
@@ -283,10 +281,10 @@ As of now, only the progress from files under data/ is being correctly calculate
 </details>
 
 <details>
-<summary>FarawayIsland (1, 0)</summary>
+<summary>FarawayIsland (1, 1)</summary>
 <blockquote>
 
-[Interior.txt](../blob/master/Text/data/maps/FarawayIsland_Interior.txt) (1, 0)
+[Interior.txt](../blob/master/Text/data/maps/FarawayIsland_Interior.txt) (1, 1)
 
 </blockquote>
 </details>
@@ -664,33 +662,33 @@ As of now, only the progress from files under data/ is being correctly calculate
 </details>
 
 <details>
-<summary>NewMauville (15, 0)</summary>
+<summary>NewMauville (15, 15)</summary>
 <blockquote>
 
-[Entrance.txt](../blob/master/Text/data/maps/NewMauville_Entrance.txt) (4, 0)
+[Entrance.txt](../blob/master/Text/data/maps/NewMauville_Entrance.txt) (4, 4)
 
-[Inside.txt](../blob/master/Text/data/maps/NewMauville_Inside.txt) (11, 0)
+[Inside.txt](../blob/master/Text/data/maps/NewMauville_Inside.txt) (11, 11)
 
 </blockquote>
 </details>
 
 <details>
-<summary>OldaleTown (70, 36)</summary>
+<summary>OldaleTown (70, 70)</summary>
 <blockquote>
 
 [OldaleTown.txt](../blob/master/Text/data/maps/OldaleTown.txt) (36, 36)
 
-[House1.txt](../blob/master/Text/data/maps/OldaleTown_House1.txt) (6, 0)
+[House1.txt](../blob/master/Text/data/maps/OldaleTown_House1.txt) (6, 6)
 
-[House2.txt](../blob/master/Text/data/maps/OldaleTown_House2.txt) (5, 0)
+[House2.txt](../blob/master/Text/data/maps/OldaleTown_House2.txt) (5, 5)
 
-[Mart.txt](../blob/master/Text/data/maps/OldaleTown_Mart.txt) (8, 0)
+[Mart.txt](../blob/master/Text/data/maps/OldaleTown_Mart.txt) (8, 8)
 
 <details>
-<summary>PokemonCenter (15, 0)</summary>
+<summary>PokemonCenter (15, 15)</summary>
 <blockquote>
 
-[1F.txt](../blob/master/Text/data/maps/OldaleTown_PokemonCenter_1F.txt) (15, 0)
+[1F.txt](../blob/master/Text/data/maps/OldaleTown_PokemonCenter_1F.txt) (15, 15)
 
 </blockquote>
 </details>
@@ -727,29 +725,29 @@ As of now, only the progress from files under data/ is being correctly calculate
 </details>
 
 <details>
-<summary>PetalburgCity (459, 0)</summary>
+<summary>PetalburgCity (459, 152)</summary>
 <blockquote>
 
-[PetalburgCity.txt](../blob/master/Text/data/maps/PetalburgCity.txt) (38, 0)
+[PetalburgCity.txt](../blob/master/Text/data/maps/PetalburgCity.txt) (38, 38)
 
 [Gym.txt](../blob/master/Text/data/maps/PetalburgCity_Gym.txt) (307, 0)
 
-[House1.txt](../blob/master/Text/data/maps/PetalburgCity_House1.txt) (13, 0)
+[House1.txt](../blob/master/Text/data/maps/PetalburgCity_House1.txt) (13, 13)
 
-[House2.txt](../blob/master/Text/data/maps/PetalburgCity_House2.txt) (9, 0)
+[House2.txt](../blob/master/Text/data/maps/PetalburgCity_House2.txt) (9, 9)
 
-[Mart.txt](../blob/master/Text/data/maps/PetalburgCity_Mart.txt) (12, 0)
+[Mart.txt](../blob/master/Text/data/maps/PetalburgCity_Mart.txt) (12, 12)
 
 <details>
-<summary>PokemonCenter (28, 0)</summary>
+<summary>PokemonCenter (28, 28)</summary>
 <blockquote>
 
-[1F.txt](../blob/master/Text/data/maps/PetalburgCity_PokemonCenter_1F.txt) (28, 0)
+[1F.txt](../blob/master/Text/data/maps/PetalburgCity_PokemonCenter_1F.txt) (28, 28)
 
 </blockquote>
 </details>
 
-[WallysHouse.txt](../blob/master/Text/data/maps/PetalburgCity_WallysHouse.txt) (52, 0)
+[WallysHouse.txt](../blob/master/Text/data/maps/PetalburgCity_WallysHouse.txt) (52, 52)
 
 </blockquote>
 </details>
@@ -2488,5 +2486,4 @@ As of now, only the progress from files under data/ is being correctly calculate
 
 </blockquote>
 </details>
-
 
