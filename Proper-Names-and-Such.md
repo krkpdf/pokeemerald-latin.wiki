@@ -186,7 +186,9 @@ Most other names are found in this folder: [src/data/](../blob/master/Text/src/d
 | FIRE                 | IGNIS                                   |
 | WATER                | AQUA                                    |
 | GRASS                | GRAMEN                                  |
-
+| GROUND               | TERRA                                   |
+| BUG                  | CIMEX                                   |
+| ELECTRIC             | ELECTRICUS / ELECTRIS                   |
 
 ***
 <a name="trahere">1</a>: "to train" descends from "trahere" (https://en.wiktionary.org/wiki/train#English). Trahitor is perhaps too similar to traditor. Maybe trainare would be ok? Italian uses allenare - From [a-](“to, towards”) +‎ [lena](“energy, vigour”) +‎ [-are] (https://en.wiktionary.org/wiki/allenare). Maybe allenare, or a similar avissare (too similar to avis - bird, sign, omen?), or acrorare (acuere?)? I have found alipta/aliptes - trainer of wrestlers or gymnasts -, magister palaestricus, progymnastes, and campidoctor in (https://neolatinlexicon.org/adumbratio-old/).
