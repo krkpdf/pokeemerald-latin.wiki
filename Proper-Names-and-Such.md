@@ -192,7 +192,7 @@ Most other names are found in this folder: [src/data/](../blob/master/Text/src/d
 | ELECTRIC             | ELECTRICUS / ELECTRIS                   |
 
 ***
-<a name="trahere">1</a>: "to train" descends from "trahere" (https://en.wiktionary.org/wiki/train#English). Trahitor is perhaps too similar to traditor. Maybe trainare would be ok? Italian uses allenare - From [a-](“to, towards”) +‎ [lena](“energy, vigour”) +‎ [-are] (https://en.wiktionary.org/wiki/allenare). Maybe allenare, or a similar avissare (too similar to avis - bird, sign, omen?), or acrorare (acuere?)? I have found alipta/aliptes - trainer of wrestlers or gymnasts -, magister palaestricus, progymnastes, and campidoctor in (https://neolatinlexicon.org/adumbratio-old/).
+<a name="trahere">1</a>: "to train" descends from "trahere" (https://en.wiktionary.org/wiki/train#English). Trahitor is perhaps too similar to traditor. Maybe trainare would be ok? Italian uses allenare - From [a-](“to, towards”) +‎ [lena](“energy, vigour”) +‎ [-are] (https://en.wiktionary.org/wiki/allenare). Maybe allenare, or a similar avissare (too similar to avis - bird, sign, omen?), or acrorare (acuere?)? I have found alipta/aliptes - trainer of wrestlers or gymnasts -, magister palaestricus, progymnastes, and campidoctor in (https://neolatinlexicon.org/adumbratio-old/). Maybe words words for taming (domare/domitare)?
 
 <a name="trahere">2</a>: Medieval word for fighter or champion (someone who fights on another's behalf, not an ongoing winner), but since it changed to winner in other languages I think it's fine
 
