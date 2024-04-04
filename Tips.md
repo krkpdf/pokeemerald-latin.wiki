@@ -69,7 +69,7 @@ p, .markdown-rendered p {
 
 ## CMD
 
-The command `findstr /s /i /c:"[text to be searched]" *.*` is incredibly useful for finding where in game text comes from. 
+The command `findstr /s /i /c:"[text to be searched]" *.*` is incredibly useful for finding where in-game text comes from. 
 
 ```
 /m ........... Prints only the file name if a file contains a match.
