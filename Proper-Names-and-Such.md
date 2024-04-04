@@ -30,6 +30,7 @@ Most other names are found in this folder: [src/data/](../blob/master/Text/src/d
 | BUTTON               | BULLA                                   |
 | POKéDEX              | POKéDEX(, POKéDICIS?)                   |
 | STORAGE BOX          | ARCA COACERVANDI                        |
+| party                | partes                                  |
 
 
 ## PLACE NAMES
