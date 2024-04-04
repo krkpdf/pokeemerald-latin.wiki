@@ -1,5 +1,8 @@
 Just some tips on tools and stuff.
 
+
+## Editor
+
 I use Obsidian (https://obsidian.md/) for organizing and finding the stuff. I can just open the progress.md file and jump to wherever really quickly. As for plugins, I am using Advanced Tables, Hover Editor (absolutely amazing), and Unitade (for reading txt and json files). I also made this style sheet to make the progress.md file a lot more legible and for adding guidelines to the text files. I just wish obsidian would allow me to have the sections be collapsible :/
 
 ``` css
@@ -61,4 +64,17 @@ p, .markdown-rendered p {
 	margin-bottom: 20px;
 	# border-left: 1px solid gray;
 }
+```
+
+
+## CMD
+
+The command `findstr /s /i /c:"[text to be searched]" *.*` is incredibly useful for finding where in game text comes from. 
+
+```
+/m ........... Prints only the file name if a file contains a match.
+/s ........... Searches the current directory and all subdirectories.
+/i ........... Ignores the case of the characters when searching for the string.
+/c:<string> .. Uses the specified text as a literal search string.
+
 ```
