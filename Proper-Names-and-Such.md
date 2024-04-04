@@ -1,4 +1,4 @@
-This page is for collecting translations for proper names and other words and phrases, including how to conjugate the words when necessary. The Italian names are usually good starting points. This is a also a good page https://neolatinlexicon.org/adumbratio-old/. There are many many occurrences of the English names and obsolete translations in the text. 
+This page is for collecting translations for proper names and other words and phrases, including how to conjugate the words when necessary. The Italian names are usually good starting points. This is a also a good page https://neolatinlexicon.org/adumbratio-old/. There are many many occurrences of the English names and obsolete translations in the text. I am also wondering if options, like fight, move, save, etc etc, should be rendered as commands pugna, move, nota, etc etc, or some other form? The good thing is that they are the shortest forms and maybe you can imagine yourself saying the commands to your character or so.
 
 Most other names are found in this folder: [src/data/](../blob/master/Text/src/data/ "src/data/")
 
