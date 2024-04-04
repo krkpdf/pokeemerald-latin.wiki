@@ -1,5 +1,6 @@
-As of now, not all the progress is being correctly calaculated. Stuff in data/maps/ works, but rest is a bit wrong (more or less alright though)
-
+As of now, not all the progress is being correctly calculated. Stuff in data/maps/ works, but rest is a bit wrong (more or less alright though)
+There are also a ton of english proper names that still need to be replaced (once I decide definitely on them), but the worst are names that were translated that I since then changed my mind on. 
+ 
 ```(total number of lines, number of translated lines)```
 
 
