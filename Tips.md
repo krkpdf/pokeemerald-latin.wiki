@@ -2,7 +2,7 @@ Just some tips on tools and stuff.
 
 ## Syntax
 
-Only lines in the form `[line number]: "..." ...` are considered, so you are free to write comments however you want. Also, only the part in the quotations is copied, so you can also write whatever after the quotations, even before, but then they are not counted by the calc_progress script. As long as you have the line number and a part in quotation, all is good (I think)
+Only lines in the form `[line number]: "..." ...` are considered, so you are free to write comments however you want. Also, only the part in the quotations is copied, so you can also write whatever after the quotations, even before, but then they are not counted by the calc_progress script. As long as you have the line number and a part in quotation, all is good (I think). The line numbers refer to the original line number from the decompilation. As of right now, text has to have the exact same amount of lines as the original, so be careful about that.
 
 
 ## Editor
