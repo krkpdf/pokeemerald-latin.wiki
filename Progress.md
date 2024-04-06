@@ -5,7 +5,7 @@ There are also a ton of english proper names that still need to be replaced (onc
 
 
 <details>
-<summary>data (28722, 1163)</summary>
+<summary>data (28729, 1386)</summary>
 <blockquote>
 
 [data](../blob/master/text/data)
@@ -20,7 +20,7 @@ There are also a ton of english proper names that still need to be replaced (onc
 </details>
 
 <details>
-<summary>maps (15841, 1046)</summary>
+<summary>maps (15848, 1243)</summary>
 <blockquote>
 
 [maps](../blob/master/text/data/maps)
@@ -283,10 +283,10 @@ There are also a ton of english proper names that still need to be replaced (onc
 </details>
 
 <details>
-<summary>FarawayIsland (1, 1)</summary>
+<summary>FarawayIsland (4, 1)</summary>
 <blockquote>
 
-[Interior.txt](../blob/master/text/data/maps/FarawayIsland_Interior.txt) (1, 1)
+[Interior.txt](../blob/master/text/data/maps/FarawayIsland_Interior.txt) (4, 1)
 
 </blockquote>
 </details>
@@ -727,12 +727,12 @@ There are also a ton of english proper names that still need to be replaced (onc
 </details>
 
 <details>
-<summary>PetalburgCity (459, 152)</summary>
+<summary>PetalburgCity (463, 252)</summary>
 <blockquote>
 
 [PetalburgCity.txt](../blob/master/text/data/maps/PetalburgCity.txt) (38, 38)
 
-[Gym.txt](../blob/master/text/data/maps/PetalburgCity_Gym.txt) (307, 0)
+[Gym.txt](../blob/master/text/data/maps/PetalburgCity_Gym.txt) (311, 100)
 
 [House1.txt](../blob/master/text/data/maps/PetalburgCity_House1.txt) (13, 13)
 
@@ -754,7 +754,7 @@ There are also a ton of english proper names that still need to be replaced (onc
 </blockquote>
 </details>
 
-[PetalburgWoods.txt](../blob/master/text/data/maps/PetalburgWoods.txt) (98, 0)
+[PetalburgWoods.txt](../blob/master/text/data/maps/PetalburgWoods.txt) (98, 97)
 
 [Route101.txt](../blob/master/text/data/maps/Route101.txt) (26, 26)
 
@@ -1427,7 +1427,7 @@ There are also a ton of english proper names that still need to be replaced (onc
 </details>
 
 <details>
-<summary>text (11336, 115)</summary>
+<summary>text (11336, 141)</summary>
 <blockquote>
 
 [text](../blob/master/text/data/text)
@@ -1544,10 +1544,10 @@ There are also a ton of english proper names that still need to be replaced (onc
 </details>
 
 <details>
-<summary>mart (5, 0)</summary>
+<summary>mart (5, 5)</summary>
 <blockquote>
 
-[clerk.txt](../blob/master/text/data/text/mart_clerk.txt) (5, 0)
+[clerk.txt](../blob/master/text/data/text/mart_clerk.txt) (5, 5)
 
 </blockquote>
 </details>
@@ -1589,12 +1589,12 @@ There are also a ton of english proper names that still need to be replaced (onc
 </details>
 
 <details>
-<summary>pc (27, 6)</summary>
+<summary>pc (27, 27)</summary>
 <blockquote>
 
 [pc.txt](../blob/master/text/data/text/pc.txt) (6, 6)
 
-[transfer.txt](../blob/master/text/data/text/pc_transfer.txt) (21, 0)
+[transfer.txt](../blob/master/text/data/text/pc_transfer.txt) (21, 21)
 
 </blockquote>
 </details>
@@ -1700,7 +1700,7 @@ There are also a ton of english proper names that still need to be replaced (onc
 </details>
 
 <details>
-<summary>src (13518, 518)</summary>
+<summary>src (13718, 519)</summary>
 <blockquote>
 
 [src](../blob/master/text/src)
@@ -1788,7 +1788,7 @@ There are also a ton of english proper names that still need to be replaced (onc
 [credits.txt](../blob/master/text/src/credits.txt) (1, 0)
 
 <details>
-<summary>data (10652, 26)</summary>
+<summary>data (10852, 27)</summary>
 <blockquote>
 
 [data](../blob/master/text/src/data)
@@ -1942,21 +1942,21 @@ There are also a ton of english proper names that still need to be replaced (onc
 </blockquote>
 </details>
 
-[items.txt](../blob/master/text/src/data/items.txt) (377, 0)
+[items.txt](../blob/master/text/src/data/items.txt) (383, 0)
 
 <details>
-<summary>pokemon (1938, 0)</summary>
+<summary>pokemon (2037, 0)</summary>
 <blockquote>
 
 [pokemon](../blob/master/text/src/data/pokemon)
 
 <details>
-<summary>pokedex (1938, 0)</summary>
+<summary>pokedex (2037, 0)</summary>
 <blockquote>
 
 [entries.txt](../blob/master/text/src/data/pokemon/pokedex_entries.txt) (387, 0)
 
-[text.txt](../blob/master/text/src/data/pokemon/pokedex_text.txt) (1551, 0)
+[text.txt](../blob/master/text/src/data/pokemon/pokedex_text.txt) (1650, 0)
 
 </blockquote>
 </details>
@@ -1997,7 +1997,7 @@ There are also a ton of english proper names that still need to be replaced (onc
 </details>
 
 <details>
-<summary>text (3017, 14)</summary>
+<summary>text (3112, 15)</summary>
 <blockquote>
 
 [text](../blob/master/text/src/data/text)
@@ -2021,10 +2021,10 @@ There are also a ton of english proper names that still need to be replaced (onc
 </details>
 
 <details>
-<summary>item (916, 0)</summary>
+<summary>item (1011, 0)</summary>
 <blockquote>
 
-[descriptions.txt](../blob/master/text/src/data/text/item_descriptions.txt) (916, 0)
+[descriptions.txt](../blob/master/text/src/data/text/item_descriptions.txt) (1011, 0)
 
 </blockquote>
 </details>
@@ -2046,12 +2046,12 @@ There are also a ton of english proper names that still need to be replaced (onc
 </details>
 
 <details>
-<summary>move (1064, 14)</summary>
+<summary>move (1064, 15)</summary>
 <blockquote>
 
 [descriptions.txt](../blob/master/text/src/data/text/move_descriptions.txt) (709, 0)
 
-[names.txt](../blob/master/text/src/data/text/move_names.txt) (355, 14)
+[names.txt](../blob/master/text/src/data/text/move_names.txt) (355, 15)
 
 </blockquote>
 </details>
