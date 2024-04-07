@@ -1,6 +1,11 @@
 As of now, not all the progress is being correctly calculated. Stuff in data/maps/ works, but rest is a bit wrong (more or less alright though)
 There are also a ton of english proper names that still need to be replaced (once I decide definitely on them), but the worst are names that were translated that I since then changed my mind on. 
  
+## Progress Map
+![ghguhgzu](https://github.com/krkpdf/pokemon-emerald-latin/assets/89665919/3051084a-3801-4a3c-b31b-a1e735f1ca9a)
+
+
+## File Progress
 ```(total number of lines, number of translated lines)```
 
 
