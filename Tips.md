@@ -7,7 +7,7 @@ Only lines in the form `[line number]: "..." ...` are considered, so you are fre
 
 ## Editor
 
-I use Obsidian (https://obsidian.md/) for organizing and finding the stuff. I can just open the progress.md file and jump to wherever really quickly. As for plugins, I am using Advanced Tables, Hover Editor (absolutely amazing), and Unitade (for reading txt and json files). I also made this style sheet to make the progress.md file a lot more legible and for adding guidelines to the text files. I just wish obsidian would allow me to have the sections be collapsible :/
+I use Obsidian (https://obsidian.md/) for organizing and finding the stuff. I can just open the progress.md file and jump to wherever really quickly. As for plugins, I am using Advanced Tables, Hover Editor (absolutely amazing), and Unitade (for reading txt and json files). I also made this style sheet to make the progress.md file a lot more legible and for adding guidelines to the text files.
 
 ``` css
 .markdown-source-view.mod-cm6 .cm-contentContainer::before {
