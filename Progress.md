@@ -1,5 +1,4 @@
-As of now, not all the progress is being correctly calculated. Stuff in data/maps/ works, but rest is a bit wrong (more or less alright though)
-There are also a ton of english proper names that still need to be replaced (once I decide definitely on them), but the worst are names that were translated that I since then changed my mind on. 
+As of now, not all the progress is being correctly calculated. Stuff in data/maps/ works, but rest is a bit wrong.
  
 ## Progress Map
 ![ghguhgzu](https://github.com/krkpdf/pokemon-emerald-latin/assets/89665919/04e2180a-1c67-476b-a356-ca39b6e9f343)
@@ -9,7 +8,7 @@ There are also a ton of english proper names that still need to be replaced (onc
 
 
 <details>
-<summary>data (28729, 1734)</summary>
+<summary>data (28729, 2063)</summary>
 <blockquote>
 
 [data](../blob/master/text/data)
@@ -24,7 +23,7 @@ There are also a ton of english proper names that still need to be replaced (onc
 </details>
 
 <details>
-<summary>maps (15848, 1591)</summary>
+<summary>maps (15848, 1920)</summary>
 <blockquote>
 
 [maps](../blob/master/text/data/maps)
@@ -934,7 +933,7 @@ There are also a ton of english proper names that still need to be replaced (onc
 [Route128.txt](../blob/master/text/data/maps/Route128.txt) (43, 0)
 
 <details>
-<summary>RustboroCity (789, 347)</summary>
+<summary>RustboroCity (789, 676)</summary>
 <blockquote>
 
 [RustboroCity.txt](../blob/master/text/data/maps/RustboroCity.txt) (181, 180)
@@ -942,14 +941,14 @@ There are also a ton of english proper names that still need to be replaced (onc
 [CuttersHouse.txt](../blob/master/text/data/maps/RustboroCity_CuttersHouse.txt) (23, 23)
 
 <details>
-<summary>DevonCorp (200, 0)</summary>
+<summary>DevonCorp (200, 200)</summary>
 <blockquote>
 
-[1F.txt](../blob/master/text/data/maps/RustboroCity_DevonCorp_1F.txt) (44, 0)
+[1F.txt](../blob/master/text/data/maps/RustboroCity_DevonCorp_1F.txt) (44, 44)
 
-[2F.txt](../blob/master/text/data/maps/RustboroCity_DevonCorp_2F.txt) (77, 0)
+[2F.txt](../blob/master/text/data/maps/RustboroCity_DevonCorp_2F.txt) (77, 77)
 
-[3F.txt](../blob/master/text/data/maps/RustboroCity_DevonCorp_3F.txt) (79, 0)
+[3F.txt](../blob/master/text/data/maps/RustboroCity_DevonCorp_3F.txt) (79, 79)
 
 </blockquote>
 </details>
@@ -978,7 +977,7 @@ There are also a ton of english proper names that still need to be replaced (onc
 </blockquote>
 </details>
 
-[Gym.txt](../blob/master/text/data/maps/RustboroCity_Gym.txt) (129, 0)
+[Gym.txt](../blob/master/text/data/maps/RustboroCity_Gym.txt) (129, 129)
 
 [House1.txt](../blob/master/text/data/maps/RustboroCity_House1.txt) (18, 18)
 
@@ -1704,7 +1703,7 @@ There are also a ton of english proper names that still need to be replaced (onc
 </details>
 
 <details>
-<summary>src (13718, 519)</summary>
+<summary>src (13733, 528)</summary>
 <blockquote>
 
 [src](../blob/master/text/src)
@@ -1792,7 +1791,7 @@ There are also a ton of english proper names that still need to be replaced (onc
 [credits.txt](../blob/master/text/src/credits.txt) (1, 0)
 
 <details>
-<summary>data (10852, 27)</summary>
+<summary>data (10867, 28)</summary>
 <blockquote>
 
 [data](../blob/master/text/src/data)
@@ -1946,7 +1945,7 @@ There are also a ton of english proper names that still need to be replaced (onc
 </blockquote>
 </details>
 
-[items.txt](../blob/master/text/src/data/items.txt) (383, 0)
+[items.txt](../blob/master/text/src/data/items.txt) (384, 0)
 
 <details>
 <summary>pokemon (2037, 0)</summary>
@@ -2001,7 +2000,7 @@ There are also a ton of english proper names that still need to be replaced (onc
 </details>
 
 <details>
-<summary>text (3112, 15)</summary>
+<summary>text (3126, 16)</summary>
 <blockquote>
 
 [text](../blob/master/text/src/data/text)
@@ -2025,10 +2024,10 @@ There are also a ton of english proper names that still need to be replaced (onc
 </details>
 
 <details>
-<summary>item (1011, 0)</summary>
+<summary>item (1025, 0)</summary>
 <blockquote>
 
-[descriptions.txt](../blob/master/text/src/data/text/item_descriptions.txt) (1011, 0)
+[descriptions.txt](../blob/master/text/src/data/text/item_descriptions.txt) (1025, 0)
 
 </blockquote>
 </details>
@@ -2050,12 +2049,12 @@ There are also a ton of english proper names that still need to be replaced (onc
 </details>
 
 <details>
-<summary>move (1064, 15)</summary>
+<summary>move (1064, 16)</summary>
 <blockquote>
 
 [descriptions.txt](../blob/master/text/src/data/text/move_descriptions.txt) (709, 0)
 
-[names.txt](../blob/master/text/src/data/text/move_names.txt) (355, 15)
+[names.txt](../blob/master/text/src/data/text/move_names.txt) (355, 16)
 
 </blockquote>
 </details>
@@ -2470,7 +2469,7 @@ There are also a ton of english proper names that still need to be replaced (onc
 
 [siirtc.txt](../blob/master/text/src/siirtc.txt) (2, 0)
 
-[strings.txt](../blob/master/text/src/strings.txt) (1762, 273)
+[strings.txt](../blob/master/text/src/strings.txt) (1762, 281)
 
 <details>
 <summary>text (54, 0)</summary>
