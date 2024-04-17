@@ -6,9 +6,8 @@ As of now, not all the progress is being correctly calculated. Stuff in data/map
 ## File Progress
 ```(total number of lines, number of translated lines)```
 
-
 <details>
-<summary>data (28729, 2063)</summary>
+<summary>data (28729, 2365)</summary>
 <blockquote>
 
 [data](../blob/master/text/data)
@@ -23,7 +22,7 @@ As of now, not all the progress is being correctly calculated. Stuff in data/map
 </details>
 
 <details>
-<summary>maps (15848, 1920)</summary>
+<summary>maps (15848, 2222)</summary>
 <blockquote>
 
 [maps](../blob/master/text/data/maps)
@@ -193,7 +192,7 @@ As of now, not all the progress is being correctly calculated. Stuff in data/map
 [DesertUnderpass.txt](../blob/master/text/data/maps/DesertUnderpass.txt) (2, 0)
 
 <details>
-<summary>DewfordTown (390, 0)</summary>
+<summary>DewfordTown (390, 37)</summary>
 <blockquote>
 
 [DewfordTown.txt](../blob/master/text/data/maps/DewfordTown.txt) (111, 0)
@@ -202,15 +201,15 @@ As of now, not all the progress is being correctly calculated. Stuff in data/map
 
 [Hall.txt](../blob/master/text/data/maps/DewfordTown_Hall.txt) (132, 0)
 
-[House1.txt](../blob/master/text/data/maps/DewfordTown_House1.txt) (9, 0)
+[House1.txt](../blob/master/text/data/maps/DewfordTown_House1.txt) (9, 9)
 
-[House2.txt](../blob/master/text/data/maps/DewfordTown_House2.txt) (21, 0)
+[House2.txt](../blob/master/text/data/maps/DewfordTown_House2.txt) (21, 21)
 
 <details>
-<summary>PokemonCenter (7, 0)</summary>
+<summary>PokemonCenter (7, 7)</summary>
 <blockquote>
 
-[1F.txt](../blob/master/text/data/maps/DewfordTown_PokemonCenter_1F.txt) (7, 0)
+[1F.txt](../blob/master/text/data/maps/DewfordTown_PokemonCenter_1F.txt) (7, 7)
 
 </blockquote>
 </details>
@@ -329,10 +328,10 @@ As of now, not all the progress is being correctly calculated. Stuff in data/map
 </details>
 
 <details>
-<summary>GraniteCave (42, 0)</summary>
+<summary>GraniteCave (42, 16)</summary>
 <blockquote>
 
-[1F.txt](../blob/master/text/data/maps/GraniteCave_1F.txt) (16, 0)
+[1F.txt](../blob/master/text/data/maps/GraniteCave_1F.txt) (16, 16)
 
 [StevensRoom.txt](../blob/master/text/data/maps/GraniteCave_StevensRoom.txt) (26, 0)
 
@@ -776,9 +775,9 @@ As of now, not all the progress is being correctly calculated. Stuff in data/map
 </blockquote>
 </details>
 
-[Route105.txt](../blob/master/text/data/maps/Route105.txt) (16, 0)
+[Route105.txt](../blob/master/text/data/maps/Route105.txt) (16, 16)
 
-[Route106.txt](../blob/master/text/data/maps/Route106.txt) (3, 0)
+[Route106.txt](../blob/master/text/data/maps/Route106.txt) (3, 3)
 
 <details>
 <summary>Route109 (100, 0)</summary>
@@ -874,15 +873,15 @@ As of now, not all the progress is being correctly calculated. Stuff in data/map
 </blockquote>
 </details>
 
-[Route115.txt](../blob/master/text/data/maps/Route115.txt) (8, 0)
+[Route115.txt](../blob/master/text/data/maps/Route115.txt) (8, 8)
 
 <details>
-<summary>Route116 (109, 0)</summary>
+<summary>Route116 (109, 109)</summary>
 <blockquote>
 
-[Route116.txt](../blob/master/text/data/maps/Route116.txt) (84, 0)
+[Route116.txt](../blob/master/text/data/maps/Route116.txt) (84, 84)
 
-[TunnelersRestHouse.txt](../blob/master/text/data/maps/Route116_TunnelersRestHouse.txt) (25, 0)
+[TunnelersRestHouse.txt](../blob/master/text/data/maps/Route116_TunnelersRestHouse.txt) (25, 25)
 
 </blockquote>
 </details>
@@ -933,10 +932,10 @@ As of now, not all the progress is being correctly calculated. Stuff in data/map
 [Route128.txt](../blob/master/text/data/maps/Route128.txt) (43, 0)
 
 <details>
-<summary>RustboroCity (789, 676)</summary>
+<summary>RustboroCity (789, 789)</summary>
 <blockquote>
 
-[RustboroCity.txt](../blob/master/text/data/maps/RustboroCity.txt) (181, 180)
+[RustboroCity.txt](../blob/master/text/data/maps/RustboroCity.txt) (181, 181)
 
 [CuttersHouse.txt](../blob/master/text/data/maps/RustboroCity_CuttersHouse.txt) (23, 23)
 
@@ -996,7 +995,7 @@ As of now, not all the progress is being correctly calculated. Stuff in data/map
 </blockquote>
 </details>
 
-[PokemonSchool.txt](../blob/master/text/data/maps/RustboroCity_PokemonSchool.txt) (112, 0)
+[PokemonSchool.txt](../blob/master/text/data/maps/RustboroCity_PokemonSchool.txt) (112, 112)
 
 </blockquote>
 </details>
@@ -1703,7 +1702,7 @@ As of now, not all the progress is being correctly calculated. Stuff in data/map
 </details>
 
 <details>
-<summary>src (13733, 528)</summary>
+<summary>src (13742, 608)</summary>
 <blockquote>
 
 [src](../blob/master/text/src)
@@ -1791,7 +1790,7 @@ As of now, not all the progress is being correctly calculated. Stuff in data/map
 [credits.txt](../blob/master/text/src/credits.txt) (1, 0)
 
 <details>
-<summary>data (10867, 28)</summary>
+<summary>data (10876, 108)</summary>
 <blockquote>
 
 [data](../blob/master/text/src/data)
@@ -1945,7 +1944,7 @@ As of now, not all the progress is being correctly calculated. Stuff in data/map
 </blockquote>
 </details>
 
-[items.txt](../blob/master/text/src/data/items.txt) (384, 0)
+[items.txt](../blob/master/text/src/data/items.txt) (381, 79)
 
 <details>
 <summary>pokemon (2037, 0)</summary>
@@ -2000,7 +1999,7 @@ As of now, not all the progress is being correctly calculated. Stuff in data/map
 </details>
 
 <details>
-<summary>text (3126, 16)</summary>
+<summary>text (3138, 17)</summary>
 <blockquote>
 
 [text](../blob/master/text/src/data/text)
@@ -2024,10 +2023,10 @@ As of now, not all the progress is being correctly calculated. Stuff in data/map
 </details>
 
 <details>
-<summary>item (1025, 0)</summary>
+<summary>item (1035, 0)</summary>
 <blockquote>
 
-[descriptions.txt](../blob/master/text/src/data/text/item_descriptions.txt) (1025, 0)
+[descriptions.txt](../blob/master/text/src/data/text/item_descriptions.txt) (1035, 0)
 
 </blockquote>
 </details>
@@ -2049,12 +2048,12 @@ As of now, not all the progress is being correctly calculated. Stuff in data/map
 </details>
 
 <details>
-<summary>move (1064, 16)</summary>
+<summary>move (1066, 17)</summary>
 <blockquote>
 
-[descriptions.txt](../blob/master/text/src/data/text/move_descriptions.txt) (709, 0)
+[descriptions.txt](../blob/master/text/src/data/text/move_descriptions.txt) (711, 0)
 
-[names.txt](../blob/master/text/src/data/text/move_names.txt) (355, 16)
+[names.txt](../blob/master/text/src/data/text/move_names.txt) (355, 17)
 
 </blockquote>
 </details>
