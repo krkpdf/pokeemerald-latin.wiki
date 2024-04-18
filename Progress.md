@@ -8,7 +8,7 @@ As of now, not all the progress is being correctly calculated. Stuff in data/map
 ```(total number of lines, number of translated lines)```
 
 <details>
-<summary>data (28729, 2365)</summary>
+<summary>data (28729, 2491)</summary>
 <blockquote>
 
 [data](../blob/master/text/data)
@@ -23,7 +23,7 @@ As of now, not all the progress is being correctly calculated. Stuff in data/map
 </details>
 
 <details>
-<summary>maps (15848, 2222)</summary>
+<summary>maps (15848, 2348)</summary>
 <blockquote>
 
 [maps](../blob/master/text/data/maps)
@@ -329,12 +329,12 @@ As of now, not all the progress is being correctly calculated. Stuff in data/map
 </details>
 
 <details>
-<summary>GraniteCave (42, 16)</summary>
+<summary>GraniteCave (42, 42)</summary>
 <blockquote>
 
 [1F.txt](../blob/master/text/data/maps/GraniteCave_1F.txt) (16, 16)
 
-[StevensRoom.txt](../blob/master/text/data/maps/GraniteCave_StevensRoom.txt) (26, 0)
+[StevensRoom.txt](../blob/master/text/data/maps/GraniteCave_StevensRoom.txt) (26, 26)
 
 </blockquote>
 </details>
@@ -781,12 +781,12 @@ As of now, not all the progress is being correctly calculated. Stuff in data/map
 [Route106.txt](../blob/master/text/data/maps/Route106.txt) (3, 3)
 
 <details>
-<summary>Route109 (100, 0)</summary>
+<summary>Route109 (100, 100)</summary>
 <blockquote>
 
-[Route109.txt](../blob/master/text/data/maps/Route109.txt) (55, 0)
+[Route109.txt](../blob/master/text/data/maps/Route109.txt) (55, 55)
 
-[SeashoreHouse.txt](../blob/master/text/data/maps/Route109_SeashoreHouse.txt) (45, 0)
+[SeashoreHouse.txt](../blob/master/text/data/maps/Route109_SeashoreHouse.txt) (45, 45)
 
 </blockquote>
 </details>
@@ -1703,7 +1703,7 @@ As of now, not all the progress is being correctly calculated. Stuff in data/map
 </details>
 
 <details>
-<summary>src (13742, 608)</summary>
+<summary>src (13744, 609)</summary>
 <blockquote>
 
 [src](../blob/master/text/src)
@@ -1791,7 +1791,7 @@ As of now, not all the progress is being correctly calculated. Stuff in data/map
 [credits.txt](../blob/master/text/src/credits.txt) (1, 0)
 
 <details>
-<summary>data (10876, 108)</summary>
+<summary>data (10878, 109)</summary>
 <blockquote>
 
 [data](../blob/master/text/src/data)
@@ -2000,7 +2000,7 @@ As of now, not all the progress is being correctly calculated. Stuff in data/map
 </details>
 
 <details>
-<summary>text (3138, 17)</summary>
+<summary>text (3140, 18)</summary>
 <blockquote>
 
 [text](../blob/master/text/src/data/text)
@@ -2049,12 +2049,12 @@ As of now, not all the progress is being correctly calculated. Stuff in data/map
 </details>
 
 <details>
-<summary>move (1066, 17)</summary>
+<summary>move (1068, 18)</summary>
 <blockquote>
 
-[descriptions.txt](../blob/master/text/src/data/text/move_descriptions.txt) (711, 0)
+[descriptions.txt](../blob/master/text/src/data/text/move_descriptions.txt) (713, 0)
 
-[names.txt](../blob/master/text/src/data/text/move_names.txt) (355, 17)
+[names.txt](../blob/master/text/src/data/text/move_names.txt) (355, 18)
 
 </blockquote>
 </details>
