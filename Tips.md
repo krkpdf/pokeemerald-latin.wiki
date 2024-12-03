@@ -1,8 +1,17 @@
 Just some tips on tools and stuff.
 
-## WSL1
+## Building the ROM
 
-WSL1 is the Windows Linux console environment I am using. To quickly open it up in the Windows mount (`/mnt/c`), run the command `wsl`. From there change directories (`cd`) into the project directory and run `./make.sh`
+To make the ROM file, you will need a c-compiler, python3, as well as other build-tools. The easiest way to set this up is using the guide from the [decompilation project](https://github.com/pret/pokeemerald/blob/master/INSTALL.md). Please follow those instructions, including installing the whole decompilation project. Then download this project using `git clone https://github.com/krkpdf/pokemon-emerald-latin`.
+
+My project looks like this:
+Project Folder
+   |_ pokemon-master-translated (renamed pokeemerald folder)
+   |_ text-translated (renamed pokemon-emerald-latin folder)
+
+You can change the folders around and their names, but then you will have to change the scripts too.
+
+To quickly open WSL1 up in the Windows mount (`/mnt/c`), run the command `wsl`. From there change directories (`cd`) into the project directory and run `./make.sh`.
 
 ## Syntax
 
