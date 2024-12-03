@@ -1,4 +1,4 @@
-As of now, not all the progress is being correctly calculated. Stuff in data/maps/ works, but rest is a bit wrong.
+As of now, not all the progress is being correctly calculated (rather conservative). Stuff in data/maps/ works, but rest is a bit wrong. 
  
 ## Progress Map
 ![ghgzu](https://github.com/krkpdf/pokemon-emerald-latin/assets/89665919/8224a83a-cc4e-49b1-a86f-2a1babbfbbda)
