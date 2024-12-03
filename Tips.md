@@ -6,7 +6,9 @@ To make the ROM file, you will need a c-compiler, python3, as well as other buil
 
 My project looks like this:
 Project Folder
+
    |_ pokemon-master-translated (renamed pokeemerald folder)
+
    |_ text-translated (renamed pokemon-emerald-latin folder)
 
 You can change the folders around and their names, but then you will have to change the scripts too.
