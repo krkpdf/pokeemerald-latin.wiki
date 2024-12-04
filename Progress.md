@@ -1,14 +1,10 @@
 As of now, not all the progress is being correctly calculated (rather conservative). Stuff in data/maps/ works, but rest is a bit wrong. 
  
 ## Progress Map
-![ghgzu](https://github.com/krkpdf/pokemon-emerald-latin/assets/89665919/8224a83a-cc4e-49b1-a86f-2a1babbfbbda)
-
-
-## File Progress
-```(total number of lines, number of translated lines)```
+![grafik](https://github.com/user-attachments/assets/3344d128-d388-46e5-aad7-6049eb6cb9f8)
 
 <details>
-<summary>data (28729, 2491)</summary>
+<summary>data (28729, 3766)</summary>
 <blockquote>
 
 [data](../blob/master/text/data)
@@ -23,7 +19,7 @@ As of now, not all the progress is being correctly calculated (rather conservati
 </details>
 
 <details>
-<summary>maps (15848, 2348)</summary>
+<summary>maps (15848, 3623)</summary>
 <blockquote>
 
 [maps](../blob/master/text/data/maps)
@@ -193,14 +189,14 @@ As of now, not all the progress is being correctly calculated (rather conservati
 [DesertUnderpass.txt](../blob/master/text/data/maps/DesertUnderpass.txt) (2, 0)
 
 <details>
-<summary>DewfordTown (390, 37)</summary>
+<summary>DewfordTown (390, 390)</summary>
 <blockquote>
 
-[DewfordTown.txt](../blob/master/text/data/maps/DewfordTown.txt) (111, 0)
+[DewfordTown.txt](../blob/master/text/data/maps/DewfordTown.txt) (111, 111)
 
-[Gym.txt](../blob/master/text/data/maps/DewfordTown_Gym.txt) (110, 0)
+[Gym.txt](../blob/master/text/data/maps/DewfordTown_Gym.txt) (110, 110)
 
-[Hall.txt](../blob/master/text/data/maps/DewfordTown_Hall.txt) (132, 0)
+[Hall.txt](../blob/master/text/data/maps/DewfordTown_Hall.txt) (132, 132)
 
 [House1.txt](../blob/master/text/data/maps/DewfordTown_House1.txt) (9, 9)
 
@@ -1047,52 +1043,52 @@ As of now, not all the progress is being correctly calculated (rather conservati
 </details>
 
 <details>
-<summary>SlateportCity (924, 0)</summary>
+<summary>SlateportCity (924, 922)</summary>
 <blockquote>
 
-[SlateportCity.txt](../blob/master/text/data/maps/SlateportCity.txt) (278, 0)
+[SlateportCity.txt](../blob/master/text/data/maps/SlateportCity.txt) (278, 278)
 
-[BattleTentCorridor.txt](../blob/master/text/data/maps/SlateportCity_BattleTentCorridor.txt) (76, 0)
+[BattleTentCorridor.txt](../blob/master/text/data/maps/SlateportCity_BattleTentCorridor.txt) (76, 74)
 
-[BattleTentLobby.txt](../blob/master/text/data/maps/SlateportCity_BattleTentLobby.txt) (23, 0)
+[BattleTentLobby.txt](../blob/master/text/data/maps/SlateportCity_BattleTentLobby.txt) (23, 23)
 
-[Harbor.txt](../blob/master/text/data/maps/SlateportCity_Harbor.txt) (107, 0)
+[Harbor.txt](../blob/master/text/data/maps/SlateportCity_Harbor.txt) (107, 107)
 
-[House.txt](../blob/master/text/data/maps/SlateportCity_House.txt) (8, 0)
+[House.txt](../blob/master/text/data/maps/SlateportCity_House.txt) (8, 8)
 
-[Mart.txt](../blob/master/text/data/maps/SlateportCity_Mart.txt) (8, 0)
+[Mart.txt](../blob/master/text/data/maps/SlateportCity_Mart.txt) (8, 8)
 
-[NameRatersHouse.txt](../blob/master/text/data/maps/SlateportCity_NameRatersHouse.txt) (30, 0)
+[NameRatersHouse.txt](../blob/master/text/data/maps/SlateportCity_NameRatersHouse.txt) (30, 30)
 
 <details>
-<summary>OceanicMuseum (216, 0)</summary>
+<summary>OceanicMuseum (216, 216)</summary>
 <blockquote>
 
-[1F.txt](../blob/master/text/data/maps/SlateportCity_OceanicMuseum_1F.txt) (102, 0)
+[1F.txt](../blob/master/text/data/maps/SlateportCity_OceanicMuseum_1F.txt) (102, 102)
 
-[2F.txt](../blob/master/text/data/maps/SlateportCity_OceanicMuseum_2F.txt) (114, 0)
+[2F.txt](../blob/master/text/data/maps/SlateportCity_OceanicMuseum_2F.txt) (114, 114)
 
 </blockquote>
 </details>
 
 <details>
-<summary>PokemonCenter (10, 0)</summary>
+<summary>PokemonCenter (10, 10)</summary>
 <blockquote>
 
-[1F.txt](../blob/master/text/data/maps/SlateportCity_PokemonCenter_1F.txt) (10, 0)
+[1F.txt](../blob/master/text/data/maps/SlateportCity_PokemonCenter_1F.txt) (10, 10)
 
 </blockquote>
 </details>
 
-[PokemonFanClub.txt](../blob/master/text/data/maps/SlateportCity_PokemonFanClub.txt) (102, 0)
+[PokemonFanClub.txt](../blob/master/text/data/maps/SlateportCity_PokemonFanClub.txt) (102, 102)
 
 <details>
-<summary>SternsShipyard (66, 0)</summary>
+<summary>SternsShipyard (66, 66)</summary>
 <blockquote>
 
-[1F.txt](../blob/master/text/data/maps/SlateportCity_SternsShipyard_1F.txt) (59, 0)
+[1F.txt](../blob/master/text/data/maps/SlateportCity_SternsShipyard_1F.txt) (59, 59)
 
-[2F.txt](../blob/master/text/data/maps/SlateportCity_SternsShipyard_2F.txt) (7, 0)
+[2F.txt](../blob/master/text/data/maps/SlateportCity_SternsShipyard_2F.txt) (7, 7)
 
 </blockquote>
 </details>
@@ -1703,7 +1699,7 @@ As of now, not all the progress is being correctly calculated (rather conservati
 </details>
 
 <details>
-<summary>src (13744, 609)</summary>
+<summary>src (13790, 627)</summary>
 <blockquote>
 
 [src](../blob/master/text/src)
@@ -1791,7 +1787,7 @@ As of now, not all the progress is being correctly calculated (rather conservati
 [credits.txt](../blob/master/text/src/credits.txt) (1, 0)
 
 <details>
-<summary>data (10878, 109)</summary>
+<summary>data (10924, 127)</summary>
 <blockquote>
 
 [data](../blob/master/text/src/data)
@@ -1945,7 +1941,7 @@ As of now, not all the progress is being correctly calculated (rather conservati
 </blockquote>
 </details>
 
-[items.txt](../blob/master/text/src/data/items.txt) (381, 79)
+[items.txt](../blob/master/text/src/data/items.txt) (385, 91)
 
 <details>
 <summary>pokemon (2037, 0)</summary>
@@ -2000,7 +1996,7 @@ As of now, not all the progress is being correctly calculated (rather conservati
 </details>
 
 <details>
-<summary>text (3140, 18)</summary>
+<summary>text (3182, 24)</summary>
 <blockquote>
 
 [text](../blob/master/text/src/data/text)
@@ -2024,10 +2020,10 @@ As of now, not all the progress is being correctly calculated (rather conservati
 </details>
 
 <details>
-<summary>item (1035, 0)</summary>
+<summary>item (1064, 0)</summary>
 <blockquote>
 
-[descriptions.txt](../blob/master/text/src/data/text/item_descriptions.txt) (1035, 0)
+[descriptions.txt](../blob/master/text/src/data/text/item_descriptions.txt) (1064, 0)
 
 </blockquote>
 </details>
@@ -2049,12 +2045,12 @@ As of now, not all the progress is being correctly calculated (rather conservati
 </details>
 
 <details>
-<summary>move (1068, 18)</summary>
+<summary>move (1081, 24)</summary>
 <blockquote>
 
-[descriptions.txt](../blob/master/text/src/data/text/move_descriptions.txt) (713, 0)
+[descriptions.txt](../blob/master/text/src/data/text/move_descriptions.txt) (726, 0)
 
-[names.txt](../blob/master/text/src/data/text/move_names.txt) (355, 18)
+[names.txt](../blob/master/text/src/data/text/move_names.txt) (355, 24)
 
 </blockquote>
 </details>
