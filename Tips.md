@@ -12,7 +12,7 @@ Project Folder
 
 |___ text-translated (renamed pokemon-emerald-latin folder)
 
-You can change the folders around and their names, but then you will have to change some of the scripts too.
+You can change the folders around and their names, but then you will have to change some of the scripts too (make.sh and insert_text.py).
 
 To quickly open WSL1 up in the Windows mount (`/mnt/c`), run the command `wsl`. From there change directories (`cd`) into the project directory and run `./make.sh`.
 
