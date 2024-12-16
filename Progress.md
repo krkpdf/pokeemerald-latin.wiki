@@ -1,10 +1,9 @@
-As of now, not all the progress is being correctly calculated (rather conservative). Stuff in data/maps/ works, but rest is a bit wrong. 
- 
 ## Progress Map
-![grafik](https://github.com/user-attachments/assets/3344d128-d388-46e5-aad7-6049eb6cb9f8)
+![image](https://github.com/user-attachments/assets/1dbf7a16-514c-4702-97de-2bf791c27590)
+
 
 <details>
-<summary>data (28729, 3766)</summary>
+<summary>data (28729, 4781)</summary>
 <blockquote>
 
 [data](../blob/master/text/data)
@@ -19,7 +18,7 @@ As of now, not all the progress is being correctly calculated (rather conservati
 </details>
 
 <details>
-<summary>maps (15848, 3623)</summary>
+<summary>maps (15848, 4561)</summary>
 <blockquote>
 
 [maps](../blob/master/text/data/maps)
@@ -788,34 +787,34 @@ As of now, not all the progress is being correctly calculated (rather conservati
 </details>
 
 <details>
-<summary>Route110 (570, 0)</summary>
+<summary>Route110 (570, 570)</summary>
 <blockquote>
 
-[Route110.txt](../blob/master/text/data/maps/Route110.txt) (163, 0)
+[Route110.txt](../blob/master/text/data/maps/Route110.txt) (163, 163)
 
-[SeasideCyclingRoadNorthEntrance.txt](../blob/master/text/data/maps/Route110_SeasideCyclingRoadNorthEntrance.txt) (7, 0)
+[SeasideCyclingRoadNorthEntrance.txt](../blob/master/text/data/maps/Route110_SeasideCyclingRoadNorthEntrance.txt) (7, 7)
 
-[SeasideCyclingRoadSouthEntrance.txt](../blob/master/text/data/maps/Route110_SeasideCyclingRoadSouthEntrance.txt) (7, 0)
+[SeasideCyclingRoadSouthEntrance.txt](../blob/master/text/data/maps/Route110_SeasideCyclingRoadSouthEntrance.txt) (7, 7)
 
-[TrickHouseEnd.txt](../blob/master/text/data/maps/Route110_TrickHouseEnd.txt) (73, 0)
+[TrickHouseEnd.txt](../blob/master/text/data/maps/Route110_TrickHouseEnd.txt) (73, 73)
 
-[TrickHouseEntrance.txt](../blob/master/text/data/maps/Route110_TrickHouseEntrance.txt) (79, 0)
+[TrickHouseEntrance.txt](../blob/master/text/data/maps/Route110_TrickHouseEntrance.txt) (79, 79)
 
-[TrickHousePuzzle1.txt](../blob/master/text/data/maps/Route110_TrickHousePuzzle1.txt) (19, 0)
+[TrickHousePuzzle1.txt](../blob/master/text/data/maps/Route110_TrickHousePuzzle1.txt) (19, 19)
 
-[TrickHousePuzzle2.txt](../blob/master/text/data/maps/Route110_TrickHousePuzzle2.txt) (20, 0)
+[TrickHousePuzzle2.txt](../blob/master/text/data/maps/Route110_TrickHousePuzzle2.txt) (20, 20)
 
-[TrickHousePuzzle3.txt](../blob/master/text/data/maps/Route110_TrickHousePuzzle3.txt) (22, 0)
+[TrickHousePuzzle3.txt](../blob/master/text/data/maps/Route110_TrickHousePuzzle3.txt) (22, 22)
 
-[TrickHousePuzzle4.txt](../blob/master/text/data/maps/Route110_TrickHousePuzzle4.txt) (21, 0)
+[TrickHousePuzzle4.txt](../blob/master/text/data/maps/Route110_TrickHousePuzzle4.txt) (21, 21)
 
-[TrickHousePuzzle5.txt](../blob/master/text/data/maps/Route110_TrickHousePuzzle5.txt) (76, 0)
+[TrickHousePuzzle5.txt](../blob/master/text/data/maps/Route110_TrickHousePuzzle5.txt) (76, 76)
 
-[TrickHousePuzzle6.txt](../blob/master/text/data/maps/Route110_TrickHousePuzzle6.txt) (23, 0)
+[TrickHousePuzzle6.txt](../blob/master/text/data/maps/Route110_TrickHousePuzzle6.txt) (23, 23)
 
-[TrickHousePuzzle7.txt](../blob/master/text/data/maps/Route110_TrickHousePuzzle7.txt) (38, 0)
+[TrickHousePuzzle7.txt](../blob/master/text/data/maps/Route110_TrickHousePuzzle7.txt) (38, 38)
 
-[TrickHousePuzzle8.txt](../blob/master/text/data/maps/Route110_TrickHousePuzzle8.txt) (22, 0)
+[TrickHousePuzzle8.txt](../blob/master/text/data/maps/Route110_TrickHousePuzzle8.txt) (22, 22)
 
 </blockquote>
 </details>
@@ -834,12 +833,12 @@ As of now, not all the progress is being correctly calculated (rather conservati
 </details>
 
 <details>
-<summary>Route112 (22, 0)</summary>
+<summary>Route112 (22, 22)</summary>
 <blockquote>
 
-[Route112.txt](../blob/master/text/data/maps/Route112.txt) (18, 0)
+[Route112.txt](../blob/master/text/data/maps/Route112.txt) (18, 18)
 
-[CableCarStation.txt](../blob/master/text/data/maps/Route112_CableCarStation.txt) (4, 0)
+[CableCarStation.txt](../blob/master/text/data/maps/Route112_CableCarStation.txt) (4, 4)
 
 </blockquote>
 </details>
@@ -883,9 +882,9 @@ As of now, not all the progress is being correctly calculated (rather conservati
 </blockquote>
 </details>
 
-[Route117.txt](../blob/master/text/data/maps/Route117.txt) (14, 0)
+[Route117.txt](../blob/master/text/data/maps/Route117.txt) (14, 14)
 
-[Route118.txt](../blob/master/text/data/maps/Route118.txt) (37, 0)
+[Route118.txt](../blob/master/text/data/maps/Route118.txt) (37, 37)
 
 <details>
 <summary>Route119 (218, 0)</summary>
@@ -997,7 +996,7 @@ As of now, not all the progress is being correctly calculated (rather conservati
 </blockquote>
 </details>
 
-[RusturfTunnel.txt](../blob/master/text/data/maps/RusturfTunnel.txt) (75, 0)
+[RusturfTunnel.txt](../blob/master/text/data/maps/RusturfTunnel.txt) (75, 75)
 
 [SSTidalCorridor.txt](../blob/master/text/data/maps/SSTidalCorridor.txt) (54, 0)
 
@@ -1043,12 +1042,12 @@ As of now, not all the progress is being correctly calculated (rather conservati
 </details>
 
 <details>
-<summary>SlateportCity (924, 922)</summary>
+<summary>SlateportCity (924, 924)</summary>
 <blockquote>
 
 [SlateportCity.txt](../blob/master/text/data/maps/SlateportCity.txt) (278, 278)
 
-[BattleTentCorridor.txt](../blob/master/text/data/maps/SlateportCity_BattleTentCorridor.txt) (76, 74)
+[BattleTentCorridor.txt](../blob/master/text/data/maps/SlateportCity_BattleTentCorridor.txt) (76, 76)
 
 [BattleTentLobby.txt](../blob/master/text/data/maps/SlateportCity_BattleTentLobby.txt) (23, 23)
 
@@ -1171,31 +1170,31 @@ As of now, not all the progress is being correctly calculated (rather conservati
 </details>
 
 <details>
-<summary>VerdanturfTown (218, 0)</summary>
+<summary>VerdanturfTown (218, 218)</summary>
 <blockquote>
 
-[VerdanturfTown.txt](../blob/master/text/data/maps/VerdanturfTown.txt) (42, 0)
+[VerdanturfTown.txt](../blob/master/text/data/maps/VerdanturfTown.txt) (42, 42)
 
-[BattleTentCorridor.txt](../blob/master/text/data/maps/VerdanturfTown_BattleTentCorridor.txt) (19, 0)
+[BattleTentCorridor.txt](../blob/master/text/data/maps/VerdanturfTown_BattleTentCorridor.txt) (19, 19)
 
-[BattleTentLobby.txt](../blob/master/text/data/maps/VerdanturfTown_BattleTentLobby.txt) (41, 0)
+[BattleTentLobby.txt](../blob/master/text/data/maps/VerdanturfTown_BattleTentLobby.txt) (41, 41)
 
-[FriendshipRatersHouse.txt](../blob/master/text/data/maps/VerdanturfTown_FriendshipRatersHouse.txt) (22, 0)
+[FriendshipRatersHouse.txt](../blob/master/text/data/maps/VerdanturfTown_FriendshipRatersHouse.txt) (22, 22)
 
-[House.txt](../blob/master/text/data/maps/VerdanturfTown_House.txt) (10, 0)
+[House.txt](../blob/master/text/data/maps/VerdanturfTown_House.txt) (10, 10)
 
-[Mart.txt](../blob/master/text/data/maps/VerdanturfTown_Mart.txt) (12, 0)
+[Mart.txt](../blob/master/text/data/maps/VerdanturfTown_Mart.txt) (12, 12)
 
 <details>
-<summary>PokemonCenter (12, 0)</summary>
+<summary>PokemonCenter (12, 12)</summary>
 <blockquote>
 
-[1F.txt](../blob/master/text/data/maps/VerdanturfTown_PokemonCenter_1F.txt) (12, 0)
+[1F.txt](../blob/master/text/data/maps/VerdanturfTown_PokemonCenter_1F.txt) (12, 12)
 
 </blockquote>
 </details>
 
-[WandasHouse.txt](../blob/master/text/data/maps/VerdanturfTown_WandasHouse.txt) (60, 0)
+[WandasHouse.txt](../blob/master/text/data/maps/VerdanturfTown_WandasHouse.txt) (60, 60)
 
 </blockquote>
 </details>
@@ -1217,7 +1216,7 @@ As of now, not all the progress is being correctly calculated (rather conservati
 </details>
 
 <details>
-<summary>scripts (1481, 0)</summary>
+<summary>scripts (1481, 77)</summary>
 <blockquote>
 
 [scripts](../blob/master/text/data/scripts)
@@ -1243,10 +1242,10 @@ As of now, not all the progress is being correctly calculated (rather conservati
 </details>
 
 <details>
-<summary>day (77, 0)</summary>
+<summary>day (77, 77)</summary>
 <blockquote>
 
-[care.txt](../blob/master/text/data/scripts/day_care.txt) (77, 0)
+[care.txt](../blob/master/text/data/scripts/day_care.txt) (77, 77)
 
 </blockquote>
 </details>
@@ -1699,7 +1698,7 @@ As of now, not all the progress is being correctly calculated (rather conservati
 </details>
 
 <details>
-<summary>src (13790, 627)</summary>
+<summary>src (13807, 643)</summary>
 <blockquote>
 
 [src](../blob/master/text/src)
@@ -1787,7 +1786,7 @@ As of now, not all the progress is being correctly calculated (rather conservati
 [credits.txt](../blob/master/text/src/credits.txt) (1, 0)
 
 <details>
-<summary>data (10924, 127)</summary>
+<summary>data (10941, 143)</summary>
 <blockquote>
 
 [data](../blob/master/text/src/data)
@@ -1941,7 +1940,7 @@ As of now, not all the progress is being correctly calculated (rather conservati
 </blockquote>
 </details>
 
-[items.txt](../blob/master/text/src/data/items.txt) (385, 91)
+[items.txt](../blob/master/text/src/data/items.txt) (388, 104)
 
 <details>
 <summary>pokemon (2037, 0)</summary>
@@ -1996,7 +1995,7 @@ As of now, not all the progress is being correctly calculated (rather conservati
 </details>
 
 <details>
-<summary>text (3182, 24)</summary>
+<summary>text (3196, 27)</summary>
 <blockquote>
 
 [text](../blob/master/text/src/data/text)
@@ -2020,10 +2019,10 @@ As of now, not all the progress is being correctly calculated (rather conservati
 </details>
 
 <details>
-<summary>item (1064, 0)</summary>
+<summary>item (1065, 0)</summary>
 <blockquote>
 
-[descriptions.txt](../blob/master/text/src/data/text/item_descriptions.txt) (1064, 0)
+[descriptions.txt](../blob/master/text/src/data/text/item_descriptions.txt) (1065, 0)
 
 </blockquote>
 </details>
@@ -2045,12 +2044,12 @@ As of now, not all the progress is being correctly calculated (rather conservati
 </details>
 
 <details>
-<summary>move (1081, 24)</summary>
+<summary>move (1094, 27)</summary>
 <blockquote>
 
-[descriptions.txt](../blob/master/text/src/data/text/move_descriptions.txt) (726, 0)
+[descriptions.txt](../blob/master/text/src/data/text/move_descriptions.txt) (739, 0)
 
-[names.txt](../blob/master/text/src/data/text/move_names.txt) (355, 24)
+[names.txt](../blob/master/text/src/data/text/move_names.txt) (355, 27)
 
 </blockquote>
 </details>
