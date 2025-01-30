@@ -1,0 +1,70 @@
+
+## FOR VERSION 0.2.0
+* [ ] Whole left part of map except trainer hill & new mauville
+	* [x]  Fallarbor Town - 164
+	* [ ] Petalburg City - 210 (460)
+	* [ ] Abandoned Ship - 132
+	* [ ] Meteor Falls - 153
+* [ ] Check line lengths
+* [ ] All items that can be acquired until then
+* [ ] All HMs & TMs that can be gotten until then
+* [ ] All trainers that can be fought until then
+* [ ] All abilities
+* [ ] All natures
+* [ ] Redo mart, center, saving text
+* [ ] Redo options
+* [ ] All contest descriptions of translated moves
+* [ ] Rename towns & places
+
+## FOR VERSION 0.2.1
+* [ ] Custom battle string code
+* [ ] Battle effects
+* [ ] Translate UI
+* [ ] Pokémon Menu UI
+	* [ ] Pokémon Summary UI
+	* [ ] Battle UI
+	* [ ] Pokédex UI
+	* [ ] Trainer Card
+	* [ ] PokéNav
+
+## FOR VERSION 0.2.2
+* [ ] Contests
+
+## FOR VERSION 0.2.3
+* [ ] Read and correct all previous map text
+
+## FOR VERSION 0.2.4
+* [ ] All Pokédex entries until this point
+
+## FOR VERSION 0.3.0
+* [ ] "Perfected" first half
+
+## FOR VERSION 0.4.0
+* [ ] Route 119
+* [ ] Fortree City
+* [ ] Route 120
+* [ ] Route 121
+* [ ] Route 123
+* [ ] Route 122
+* [ ] Mt Pyre
+* [ ] Lilycove City
+
+## FOR VERSION 0.5.0
+* [ ] Route 124
+* [ ] Route 125
+* [ ] Route 126
+* [ ] Sootopolis
+* [ ] Mossdeep City
+* [ ] Route 127
+* [ ] Route 128
+* [ ] Route 129
+* [ ] Route 130
+* [ ] Route 131
+* [ ] Pacifidlog Town
+* [ ] Route 132
+* [ ] Route 133
+* [ ] Route 134
+
+## FOR VERSION 0.6.0
+* [ ] Victory Road
+* [ ] EverGrande City
