@@ -16,7 +16,7 @@
 * [ ] All contest descriptions of translated moves
 * [ ] Rename towns & places
 
-## FOR VERSION 0.2.1
+### FOR VERSION 0.2.1
 * [ ] Custom battle string code
 * [ ] Battle effects
 * [ ] Translate UI
@@ -27,13 +27,13 @@
 	* [ ] Trainer Card
 	* [ ] PokéNav
 
-## FOR VERSION 0.2.2
+### FOR VERSION 0.2.2
 * [ ] Contests
 
-## FOR VERSION 0.2.3
+### FOR VERSION 0.2.3
 * [ ] Read and correct all previous map text
 
-## FOR VERSION 0.2.4
+### FOR VERSION 0.2.4
 * [ ] All Pokédex entries until this point
 
 ## FOR VERSION 0.3.0
