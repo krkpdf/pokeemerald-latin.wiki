@@ -1,6 +1,6 @@
 
 ## FOR VERSION 0.2.0
-* [ ] Whole left part of map except trainer hill & new mauville
+* [ ] Whole left part of map except Trainer Hill & New Mauville
 	* [x]  Fallarbor Town - 164
 	* [ ] Petalburg City - 210 (460)
 	* [ ] Abandoned Ship - 132
