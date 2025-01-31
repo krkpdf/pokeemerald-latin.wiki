@@ -3,7 +3,7 @@
 * [ ] Whole left part of map except Trainer Hill & New Mauville
 	* [x]  Fallarbor Town - 164
 	* [ ] Petalburg City - 210 (460)
-	* [ ] Abandoned Ship - 132
+	* [x] Abandoned Ship - 132
 	* [ ] Meteor Falls - 153
 	* [ ] Magma Hideout - 176
 * [ ] Check line lengths
@@ -12,7 +12,7 @@
 * [ ] All trainers that can be fought until then
 * [ ] All abilities
 * [ ] All natures
-* [ ] Redo mart, center, saving text
+* [ ] Redo mart, pokémon center, saving text
 * [ ] Redo options
 * [ ] All contest descriptions of translated moves
 * [ ] Rename towns & places
