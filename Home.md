@@ -26,3 +26,5 @@ Several unresolved issues remain in the project:
 
 * Decompilation Project Updates – The decompilation project may introduce updates that alter text line numbers, potentially breaking the translation. While a more robust solution is desirable, the current approach is based on the version from [March 2024](https://github.com/pret/pokeemerald/tree/927f098cf5ea42fb67ed045cd00d13e772eb7a33). Future solutions may involve leveraging Git to track line changes across versions.
 
+* Name declension - The names of people, locations, items, moves, and other entities should ideally be declined according to their grammatical context in Latin. However, implementing this would likely require a significant rewrite of both the text files and the string construction code. While it may be feasible to address this for battle-related strings (due to their limited scope), applying this system universally across all contexts will present a considerable challenge.
+
