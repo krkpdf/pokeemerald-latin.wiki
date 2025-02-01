@@ -1,7 +1,9 @@
 ## Welcome to the Pokémon Emerald Latin Wiki!
 
 This project aims to provide a Latin translation of Pokémon Emerald, both as a personal language-learning exercise and as a resource for others studying Latin. While I am still in the process of learning the language, I believe that an imperfect translation is better than none at all. Contributions—whether through translations or corrections—are welcome.
-Philosophy
+
+
+### Philosophy
 
 Video games offer an engaging and effective environment for language acquisition due to factors such as:
 
@@ -11,10 +13,12 @@ Video games offer an engaging and effective environment for language acquisition
     Active engagement – Understanding instructions is necessary for gameplay.
 
 While I do not expect to fully complete this project, I also have no plans to abandon it.
-Translation Conventions
+
+### Translation Conventions
 
 This translation follows a Vulgate Latin style—positioned between Classical and Medieval Latin.
-Challenges
+
+### Challenges
 
 Several unresolved issues remain in the project:
 
