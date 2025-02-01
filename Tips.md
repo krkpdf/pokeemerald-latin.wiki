@@ -45,7 +45,9 @@ sudo chattr +i /etc/resolv.conf
 Only lines formatted as [line number]: "..." are considered valid. Comments can be added freely outside the quotation marks. However, the calc_progress script only processes the quoted text.
 
 The line numbers correspond to those in the original decompilation project. At this time, translated text must maintain the same number of lines as the original.
-Line Length
+
+
+## Line Length
 
 Pokémon Emerald uses a custom font with varying character widths:
 
