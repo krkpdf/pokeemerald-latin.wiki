@@ -4,7 +4,7 @@
 	* [x]  Fallarbor Town - 164
 	* [ ] Petalburg City - 210 (460)
 	* [x] Abandoned Ship - 132
-	* [ ] Meteor Falls - 153
+	* [x] Meteor Falls - 153
 	* [ ] Magma Hideout - 176
 * [ ] Check line lengths
 * [ ] All items that can be acquired until then
