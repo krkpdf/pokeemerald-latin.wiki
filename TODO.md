@@ -20,7 +20,6 @@
 ### FOR VERSION 0.2.1
 * [ ] Custom battle string code
 * [ ] Battle effects
-* [ ] Translate UI
 * [ ] Pokémon Menu UI
 	* [ ] Pokémon Summary UI
 	* [ ] Battle UI
