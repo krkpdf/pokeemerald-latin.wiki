@@ -1,10 +1,23 @@
-Welcome to the pokemon-emerald-latin wiki!
+## Welcome to the Pokémon Emerald Latin Wiki!
 
+This project aims to provide a Latin translation of Pokémon Emerald, both as a personal language-learning exercise and as a resource for others studying Latin. While I am still in the process of learning the language, I believe that an imperfect translation is better than none at all. Contributions—whether through translations or corrections—are welcome.
+Philosophy
 
-I am doing this project to practice my Latin (I am still learning, so expect mistakes) and to create something for Latin learners. My philosophy is better something meh now, than nothing. I believe games make for great language learning (intrinsic motivation, language immersion, simple language and short sentences, union of language with outcomes, you have to extract instructions, etc.). I don't realistically expect to finish this, but I am also not planning on stopping. Feel free to translate parts and correct mistakes.
+Video games offer an engaging and effective environment for language acquisition due to factors such as:
 
-As for conventions, I prefer Vulgate Latin, not quite medieval but also not quite classical.
+    Intrinsic motivation – Players are naturally motivated to progress.
+    Language immersion – The game world reinforces language exposure.
+    Simple, contextualized language – Short sentences and clear objectives aid comprehension.
+    Active engagement – Understanding instructions is necessary for gameplay.
 
-One problem that is still to be solved is changing the text gender based on player & Pokémon gender. For now male is assumed, but I have probably places where Pokémon is neuter.
-Another is that the decompilation project might update such that the line numbers for the text change. Preferably I would want my code to be robust to such changes, but I still haven't figured that out and it would be hard to retro-fit my translated text to that, so for now I am using the version from [March 2024](https://github.com/pret/pokeemerald/tree/927f098cf5ea42fb67ed045cd00d13e772eb7a33). Maybe I can wrangle it out of git since git knows exactly which lines changed between two versions...
+While I do not expect to fully complete this project, I also have no plans to abandon it.
+Translation Conventions
+
+This translation follows a Vulgate Latin style—positioned between Classical and Medieval Latin.
+Challenges
+
+Several unresolved issues remain in the project:
+
+    Gendered Text Adaptation – Ideally, text should adjust based on the gender of the player character and Pokémon. Currently, the translation defaults to masculine, though some instances may use neuter.
+    Decompilation Project Updates – The decompilation project may introduce updates that alter text line numbers, potentially breaking the translation. While a more robust solution is desirable, the current approach is based on the version from [March 2024](https://github.com/pret/pokeemerald/tree/927f098cf5ea42fb67ed045cd00d13e772eb7a33). Future solutions may involve leveraging Git to track line changes across versions.
 
