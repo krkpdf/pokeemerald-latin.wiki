@@ -18,6 +18,7 @@ Challenges
 
 Several unresolved issues remain in the project:
 
-    Gendered Text Adaptation – Ideally, text should adjust based on the gender of the player character and Pokémon. Currently, the translation defaults to masculine, though some instances may use neuter.
-    Decompilation Project Updates – The decompilation project may introduce updates that alter text line numbers, potentially breaking the translation. While a more robust solution is desirable, the current approach is based on the version from [March 2024](https://github.com/pret/pokeemerald/tree/927f098cf5ea42fb67ed045cd00d13e772eb7a33). Future solutions may involve leveraging Git to track line changes across versions.
+* Gendered Text Adaptation – Ideally, text should adjust based on the gender of the player character and Pokémon. Currently, the translation defaults to masculine, though some instances may use neuter.
+
+* Decompilation Project Updates – The decompilation project may introduce updates that alter text line numbers, potentially breaking the translation. While a more robust solution is desirable, the current approach is based on the version from [March 2024](https://github.com/pret/pokeemerald/tree/927f098cf5ea42fb67ed045cd00d13e772eb7a33). Future solutions may involve leveraging Git to track line changes across versions.
 
