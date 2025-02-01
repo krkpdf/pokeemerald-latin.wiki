@@ -56,6 +56,8 @@ Pokémon Emerald uses a custom font with varying character widths:
 
 To ensure text fits within the speech box margins, use an editor with a font that closely matches this profile.
 
+Keep in mind that each line should be less than ~208 pixels long. To use the Obsidian editor guidelines, implemented below, each string must begin at the 32nd pixel position. This is equivalent to a 4-digit number + ":" + " ".
+
 ## Editor
 
 For project organization and navigation, Obsidian is recommended. The progress.md file can be used for quick reference and jumping to relevant sections.
