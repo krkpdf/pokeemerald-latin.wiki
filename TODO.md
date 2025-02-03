@@ -5,7 +5,7 @@
 	* [ ] Petalburg City - 210 (460)
 	* [x] Abandoned Ship - 132
 	* [x] Meteor Falls - 153
-	* [ ] Magma Hideout - 176
+	* [x] Magma Hideout - 176
 * [ ] Check line lengths
 * [ ] All items that can be acquired until then
 * [ ] All HMs & TMs that can be gotten until then
