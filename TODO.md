@@ -1,8 +1,8 @@
 
 ## FOR VERSION 0.2.0
-* [ ] Whole left part of map except Trainer Hill & New Mauville
+* [x] Whole left part of map except Trainer Hill & New Mauville
 	* [x]  Fallarbor Town - 164
-	* [ ] Petalburg City - 210 (460)
+	* [x] Petalburg City - 210 (460)
 	* [x] Abandoned Ship - 132
 	* [x] Meteor Falls - 153
 	* [x] Magma Hideout - 176
