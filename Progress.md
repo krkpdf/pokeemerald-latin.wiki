@@ -1,9 +1,11 @@
 ## Progress Map
-![image](https://github.com/user-attachments/assets/1dbf7a16-514c-4702-97de-2bf791c27590)
+In black, completed sections.
+
+![image](https://github.com/user-attachments/assets/3354888c-984a-40d4-96f4-668dc7a962f8)
 
 
 <details>
-<summary>data (28729, 4781)</summary>
+<summary>data (28725, 6897)</summary>
 <blockquote>
 
 [data](../blob/master/text/data)
@@ -18,50 +20,50 @@
 </details>
 
 <details>
-<summary>maps (15848, 4561)</summary>
+<summary>maps (15844, 6667)</summary>
 <blockquote>
 
 [maps](../blob/master/text/data/maps)
 
 <details>
-<summary>AbandonedShip (132, 0)</summary>
+<summary>AbandonedShip (132, 132)</summary>
 <blockquote>
 
-[CaptainsOffice.txt](../blob/master/text/data/maps/AbandonedShip_CaptainsOffice.txt) (11, 0)
+[CaptainsOffice.txt](../blob/master/text/data/maps/AbandonedShip_CaptainsOffice.txt) (11, 11)
 
 <details>
-<summary>Corridors (24, 0)</summary>
+<summary>Corridors (24, 24)</summary>
 <blockquote>
 
-[1F.txt](../blob/master/text/data/maps/AbandonedShip_Corridors_1F.txt) (7, 0)
+[1F.txt](../blob/master/text/data/maps/AbandonedShip_Corridors_1F.txt) (7, 7)
 
-[B1F.txt](../blob/master/text/data/maps/AbandonedShip_Corridors_B1F.txt) (17, 0)
+[B1F.txt](../blob/master/text/data/maps/AbandonedShip_Corridors_B1F.txt) (17, 17)
 
 </blockquote>
 </details>
 
-[HiddenFloorCorridors.txt](../blob/master/text/data/maps/AbandonedShip_HiddenFloorCorridors.txt) (12, 0)
+[HiddenFloorCorridors.txt](../blob/master/text/data/maps/AbandonedShip_HiddenFloorCorridors.txt) (12, 12)
 
-[HiddenFloorRooms.txt](../blob/master/text/data/maps/AbandonedShip_HiddenFloorRooms.txt) (2, 0)
+[HiddenFloorRooms.txt](../blob/master/text/data/maps/AbandonedShip_HiddenFloorRooms.txt) (2, 2)
 
 <details>
-<summary>Rooms (26, 0)</summary>
+<summary>Rooms (26, 26)</summary>
 <blockquote>
 
-[1F.txt](../blob/master/text/data/maps/AbandonedShip_Rooms_1F.txt) (22, 0)
+[1F.txt](../blob/master/text/data/maps/AbandonedShip_Rooms_1F.txt) (22, 22)
 
-[B1F.txt](../blob/master/text/data/maps/AbandonedShip_Rooms_B1F.txt) (4, 0)
+[B1F.txt](../blob/master/text/data/maps/AbandonedShip_Rooms_B1F.txt) (4, 4)
 
 </blockquote>
 </details>
 
 <details>
-<summary>Rooms2 (57, 0)</summary>
+<summary>Rooms2 (57, 57)</summary>
 <blockquote>
 
-[1F.txt](../blob/master/text/data/maps/AbandonedShip_Rooms2_1F.txt) (53, 0)
+[1F.txt](../blob/master/text/data/maps/AbandonedShip_Rooms2_1F.txt) (53, 53)
 
-[B1F.txt](../blob/master/text/data/maps/AbandonedShip_Rooms2_B1F.txt) (4, 0)
+[B1F.txt](../blob/master/text/data/maps/AbandonedShip_Rooms2_B1F.txt) (4, 4)
 
 </blockquote>
 </details>
@@ -253,26 +255,26 @@
 </details>
 
 <details>
-<summary>FallarborTown (164, 0)</summary>
+<summary>FallarborTown (164, 164)</summary>
 <blockquote>
 
-[FallarborTown.txt](../blob/master/text/data/maps/FallarborTown.txt) (26, 0)
+[FallarborTown.txt](../blob/master/text/data/maps/FallarborTown.txt) (26, 26)
 
-[BattleTentCorridor.txt](../blob/master/text/data/maps/FallarborTown_BattleTentCorridor.txt) (14, 0)
+[BattleTentCorridor.txt](../blob/master/text/data/maps/FallarborTown_BattleTentCorridor.txt) (14, 14)
 
-[BattleTentLobby.txt](../blob/master/text/data/maps/FallarborTown_BattleTentLobby.txt) (34, 0)
+[BattleTentLobby.txt](../blob/master/text/data/maps/FallarborTown_BattleTentLobby.txt) (34, 34)
 
-[CozmosHouse.txt](../blob/master/text/data/maps/FallarborTown_CozmosHouse.txt) (34, 0)
+[CozmosHouse.txt](../blob/master/text/data/maps/FallarborTown_CozmosHouse.txt) (34, 34)
 
-[Mart.txt](../blob/master/text/data/maps/FallarborTown_Mart.txt) (11, 0)
+[Mart.txt](../blob/master/text/data/maps/FallarborTown_Mart.txt) (11, 11)
 
-[MoveRelearnersHouse.txt](../blob/master/text/data/maps/FallarborTown_MoveRelearnersHouse.txt) (23, 0)
+[MoveRelearnersHouse.txt](../blob/master/text/data/maps/FallarborTown_MoveRelearnersHouse.txt) (23, 23)
 
 <details>
-<summary>PokemonCenter (22, 0)</summary>
+<summary>PokemonCenter (22, 22)</summary>
 <blockquote>
 
-[1F.txt](../blob/master/text/data/maps/FallarborTown_PokemonCenter_1F.txt) (22, 0)
+[1F.txt](../blob/master/text/data/maps/FallarborTown_PokemonCenter_1F.txt) (22, 22)
 
 </blockquote>
 </details>
@@ -339,31 +341,31 @@
 [JaggedPass.txt](../blob/master/text/data/maps/JaggedPass.txt) (63, 0)
 
 <details>
-<summary>LavaridgeTown (272, 0)</summary>
+<summary>LavaridgeTown (272, 272)</summary>
 <blockquote>
 
-[LavaridgeTown.txt](../blob/master/text/data/maps/LavaridgeTown.txt) (93, 0)
+[LavaridgeTown.txt](../blob/master/text/data/maps/LavaridgeTown.txt) (93, 93)
 
 <details>
-<summary>Gym (140, 0)</summary>
+<summary>Gym (140, 140)</summary>
 <blockquote>
 
-[1F.txt](../blob/master/text/data/maps/LavaridgeTown_Gym_1F.txt) (140, 0)
+[1F.txt](../blob/master/text/data/maps/LavaridgeTown_Gym_1F.txt) (140, 140)
 
 </blockquote>
 </details>
 
-[HerbShop.txt](../blob/master/text/data/maps/LavaridgeTown_HerbShop.txt) (15, 0)
+[HerbShop.txt](../blob/master/text/data/maps/LavaridgeTown_HerbShop.txt) (15, 15)
 
-[House.txt](../blob/master/text/data/maps/LavaridgeTown_House.txt) (5, 0)
+[House.txt](../blob/master/text/data/maps/LavaridgeTown_House.txt) (5, 5)
 
-[Mart.txt](../blob/master/text/data/maps/LavaridgeTown_Mart.txt) (7, 0)
+[Mart.txt](../blob/master/text/data/maps/LavaridgeTown_Mart.txt) (7, 7)
 
 <details>
-<summary>PokemonCenter (12, 0)</summary>
+<summary>PokemonCenter (12, 12)</summary>
 <blockquote>
 
-[1F.txt](../blob/master/text/data/maps/LavaridgeTown_PokemonCenter_1F.txt) (12, 0)
+[1F.txt](../blob/master/text/data/maps/LavaridgeTown_PokemonCenter_1F.txt) (12, 12)
 
 </blockquote>
 </details>
@@ -482,95 +484,95 @@
 </details>
 
 <details>
-<summary>MagmaHideout (176, 0)</summary>
+<summary>MagmaHideout (176, 176)</summary>
 <blockquote>
 
-[1F.txt](../blob/master/text/data/maps/MagmaHideout_1F.txt) (23, 0)
+[1F.txt](../blob/master/text/data/maps/MagmaHideout_1F.txt) (23, 23)
 
 <details>
-<summary>2F (59, 0)</summary>
+<summary>2F (59, 59)</summary>
 <blockquote>
 
-[1R.txt](../blob/master/text/data/maps/MagmaHideout_2F_1R.txt) (28, 0)
+[1R.txt](../blob/master/text/data/maps/MagmaHideout_2F_1R.txt) (28, 28)
 
-[2R.txt](../blob/master/text/data/maps/MagmaHideout_2F_2R.txt) (31, 0)
+[2R.txt](../blob/master/text/data/maps/MagmaHideout_2F_2R.txt) (31, 31)
 
 </blockquote>
 </details>
 
 <details>
-<summary>3F (30, 0)</summary>
+<summary>3F (30, 30)</summary>
 <blockquote>
 
-[1R.txt](../blob/master/text/data/maps/MagmaHideout_3F_1R.txt) (18, 0)
+[1R.txt](../blob/master/text/data/maps/MagmaHideout_3F_1R.txt) (18, 18)
 
-[2R.txt](../blob/master/text/data/maps/MagmaHideout_3F_2R.txt) (12, 0)
+[2R.txt](../blob/master/text/data/maps/MagmaHideout_3F_2R.txt) (12, 12)
 
 </blockquote>
 </details>
 
-[4F.txt](../blob/master/text/data/maps/MagmaHideout_4F.txt) (64, 0)
-
-</blockquote>
-</details>
-
-<details>
-<summary>MauvilleCity (486, 0)</summary>
-<blockquote>
-
-[MauvilleCity.txt](../blob/master/text/data/maps/MauvilleCity.txt) (141, 0)
-
-[BikeShop.txt](../blob/master/text/data/maps/MauvilleCity_BikeShop.txt) (100, 0)
-
-[GameCorner.txt](../blob/master/text/data/maps/MauvilleCity_GameCorner.txt) (82, 0)
-
-[Gym.txt](../blob/master/text/data/maps/MauvilleCity_Gym.txt) (101, 0)
-
-[House1.txt](../blob/master/text/data/maps/MauvilleCity_House1.txt) (20, 0)
-
-[House2.txt](../blob/master/text/data/maps/MauvilleCity_House2.txt) (13, 0)
-
-[Mart.txt](../blob/master/text/data/maps/MauvilleCity_Mart.txt) (10, 0)
-
-<details>
-<summary>PokemonCenter (19, 0)</summary>
-<blockquote>
-
-[1F.txt](../blob/master/text/data/maps/MauvilleCity_PokemonCenter_1F.txt) (13, 0)
-
-[2F.txt](../blob/master/text/data/maps/MauvilleCity_PokemonCenter_2F.txt) (6, 0)
-
-</blockquote>
-</details>
+[4F.txt](../blob/master/text/data/maps/MagmaHideout_4F.txt) (64, 64)
 
 </blockquote>
 </details>
 
 <details>
-<summary>MeteorFalls (153, 0)</summary>
+<summary>MauvilleCity (486, 486)</summary>
 <blockquote>
+
+[MauvilleCity.txt](../blob/master/text/data/maps/MauvilleCity.txt) (141, 141)
+
+[BikeShop.txt](../blob/master/text/data/maps/MauvilleCity_BikeShop.txt) (100, 100)
+
+[GameCorner.txt](../blob/master/text/data/maps/MauvilleCity_GameCorner.txt) (82, 82)
+
+[Gym.txt](../blob/master/text/data/maps/MauvilleCity_Gym.txt) (101, 101)
+
+[House1.txt](../blob/master/text/data/maps/MauvilleCity_House1.txt) (20, 20)
+
+[House2.txt](../blob/master/text/data/maps/MauvilleCity_House2.txt) (13, 13)
+
+[Mart.txt](../blob/master/text/data/maps/MauvilleCity_Mart.txt) (10, 10)
 
 <details>
-<summary>1F (130, 0)</summary>
+<summary>PokemonCenter (19, 19)</summary>
 <blockquote>
 
-[1R.txt](../blob/master/text/data/maps/MeteorFalls_1F_1R.txt) (57, 0)
+[1F.txt](../blob/master/text/data/maps/MauvilleCity_PokemonCenter_1F.txt) (13, 13)
 
-[2R.txt](../blob/master/text/data/maps/MeteorFalls_1F_2R.txt) (73, 0)
+[2F.txt](../blob/master/text/data/maps/MauvilleCity_PokemonCenter_2F.txt) (6, 6)
 
 </blockquote>
 </details>
 
-[StevensCave.txt](../blob/master/text/data/maps/MeteorFalls_StevensCave.txt) (23, 0)
+</blockquote>
+</details>
+
+<details>
+<summary>MeteorFalls (153, 153)</summary>
+<blockquote>
+
+<details>
+<summary>1F (130, 130)</summary>
+<blockquote>
+
+[1R.txt](../blob/master/text/data/maps/MeteorFalls_1F_1R.txt) (57, 57)
+
+[2R.txt](../blob/master/text/data/maps/MeteorFalls_1F_2R.txt) (73, 73)
+
+</blockquote>
+</details>
+
+[StevensCave.txt](../blob/master/text/data/maps/MeteorFalls_StevensCave.txt) (23, 23)
 
 </blockquote>
 </details>
 
 <details>
-<summary>MirageTower (10, 0)</summary>
+<summary>MirageTower (10, 10)</summary>
 <blockquote>
 
-[4F.txt](../blob/master/text/data/maps/MirageTower_4F.txt) (10, 0)
+[4F.txt](../blob/master/text/data/maps/MirageTower_4F.txt) (10, 10)
 
 </blockquote>
 </details>
@@ -630,12 +632,12 @@
 </details>
 
 <details>
-<summary>MtChimney (195, 0)</summary>
+<summary>MtChimney (195, 195)</summary>
 <blockquote>
 
-[MtChimney.txt](../blob/master/text/data/maps/MtChimney.txt) (191, 0)
+[MtChimney.txt](../blob/master/text/data/maps/MtChimney.txt) (191, 191)
 
-[CableCarStation.txt](../blob/master/text/data/maps/MtChimney_CableCarStation.txt) (4, 0)
+[CableCarStation.txt](../blob/master/text/data/maps/MtChimney_CableCarStation.txt) (4, 4)
 
 </blockquote>
 </details>
@@ -725,12 +727,12 @@
 </details>
 
 <details>
-<summary>PetalburgCity (463, 252)</summary>
+<summary>PetalburgCity (459, 459)</summary>
 <blockquote>
 
 [PetalburgCity.txt](../blob/master/text/data/maps/PetalburgCity.txt) (38, 38)
 
-[Gym.txt](../blob/master/text/data/maps/PetalburgCity_Gym.txt) (311, 100)
+[Gym.txt](../blob/master/text/data/maps/PetalburgCity_Gym.txt) (307, 307)
 
 [House1.txt](../blob/master/text/data/maps/PetalburgCity_House1.txt) (13, 13)
 
@@ -820,14 +822,14 @@
 </details>
 
 <details>
-<summary>Route111 (138, 0)</summary>
+<summary>Route111 (138, 138)</summary>
 <blockquote>
 
-[Route111.txt](../blob/master/text/data/maps/Route111.txt) (94, 0)
+[Route111.txt](../blob/master/text/data/maps/Route111.txt) (94, 94)
 
-[OldLadysRestStop.txt](../blob/master/text/data/maps/Route111_OldLadysRestStop.txt) (12, 0)
+[OldLadysRestStop.txt](../blob/master/text/data/maps/Route111_OldLadysRestStop.txt) (12, 12)
 
-[WinstrateFamilysHouse.txt](../blob/master/text/data/maps/Route111_WinstrateFamilysHouse.txt) (32, 0)
+[WinstrateFamilysHouse.txt](../blob/master/text/data/maps/Route111_WinstrateFamilysHouse.txt) (32, 32)
 
 </blockquote>
 </details>
@@ -844,27 +846,27 @@
 </details>
 
 <details>
-<summary>Route113 (76, 0)</summary>
+<summary>Route113 (76, 76)</summary>
 <blockquote>
 
-[Route113.txt](../blob/master/text/data/maps/Route113.txt) (19, 0)
+[Route113.txt](../blob/master/text/data/maps/Route113.txt) (19, 19)
 
-[GlassWorkshop.txt](../blob/master/text/data/maps/Route113_GlassWorkshop.txt) (57, 0)
+[GlassWorkshop.txt](../blob/master/text/data/maps/Route113_GlassWorkshop.txt) (57, 57)
 
 </blockquote>
 </details>
 
 <details>
-<summary>Route114 (97, 0)</summary>
+<summary>Route114 (97, 97)</summary>
 <blockquote>
 
-[Route114.txt](../blob/master/text/data/maps/Route114.txt) (12, 0)
+[Route114.txt](../blob/master/text/data/maps/Route114.txt) (12, 12)
 
-[FossilManiacsHouse.txt](../blob/master/text/data/maps/Route114_FossilManiacsHouse.txt) (14, 0)
+[FossilManiacsHouse.txt](../blob/master/text/data/maps/Route114_FossilManiacsHouse.txt) (14, 14)
 
-[FossilManiacsTunnel.txt](../blob/master/text/data/maps/Route114_FossilManiacsTunnel.txt) (28, 0)
+[FossilManiacsTunnel.txt](../blob/master/text/data/maps/Route114_FossilManiacsTunnel.txt) (28, 28)
 
-[LanettesHouse.txt](../blob/master/text/data/maps/Route114_LanettesHouse.txt) (43, 0)
+[LanettesHouse.txt](../blob/master/text/data/maps/Route114_LanettesHouse.txt) (43, 43)
 
 </blockquote>
 </details>
@@ -1425,7 +1427,7 @@
 </details>
 
 <details>
-<summary>text (11336, 141)</summary>
+<summary>text (11336, 151)</summary>
 <blockquote>
 
 [text](../blob/master/text/data/text)
@@ -1493,14 +1495,14 @@
 </details>
 
 <details>
-<summary>contest (416, 0)</summary>
+<summary>contest (416, 10)</summary>
 <blockquote>
 
 [link.txt](../blob/master/text/data/text/contest_link.txt) (15, 0)
 
 [painting.txt](../blob/master/text/data/text/contest_painting.txt) (42, 0)
 
-[strings.txt](../blob/master/text/data/text/contest_strings.txt) (359, 0)
+[strings.txt](../blob/master/text/data/text/contest_strings.txt) (359, 10)
 
 </blockquote>
 </details>
@@ -1698,7 +1700,7 @@
 </details>
 
 <details>
-<summary>src (13807, 643)</summary>
+<summary>src (12899, 783)</summary>
 <blockquote>
 
 [src](../blob/master/text/src)
@@ -1786,7 +1788,7 @@
 [credits.txt](../blob/master/text/src/credits.txt) (1, 0)
 
 <details>
-<summary>data (10941, 143)</summary>
+<summary>data (10033, 269)</summary>
 <blockquote>
 
 [data](../blob/master/text/src/data)
@@ -1940,7 +1942,7 @@
 </blockquote>
 </details>
 
-[items.txt](../blob/master/text/src/data/items.txt) (388, 104)
+[items.txt](../blob/master/text/src/data/items.txt) (388, 124)
 
 <details>
 <summary>pokemon (2037, 0)</summary>
@@ -1963,24 +1965,24 @@
 </details>
 
 <details>
-<summary>region (1715, 0)</summary>
+<summary>region (211, 0)</summary>
 <blockquote>
 
 <details>
-<summary>map (1715, 0)</summary>
+<summary>map (211, 0)</summary>
 <blockquote>
 
 [map](../blob/master/text/src/data/region_map)
 
 <details>
-<summary>region (1715, 0)</summary>
+<summary>region (211, 0)</summary>
 <blockquote>
 
 <details>
-<summary>map (1715, 0)</summary>
+<summary>map (211, 0)</summary>
 <blockquote>
 
-[sections.json](../blob/master/text/src/data/region_map/region_map_sections.json) (1715, 0)
+[sections.json](../blob/master/text/src/data/region_map/region_map_sections.json) (211, 0)
 
 </blockquote>
 </details>
@@ -1995,7 +1997,7 @@
 </details>
 
 <details>
-<summary>text (3196, 27)</summary>
+<summary>text (3792, 133)</summary>
 <blockquote>
 
 [text](../blob/master/text/src/data/text)
@@ -2019,10 +2021,10 @@
 </details>
 
 <details>
-<summary>item (1065, 0)</summary>
+<summary>item (1103, 0)</summary>
 <blockquote>
 
-[descriptions.txt](../blob/master/text/src/data/text/item_descriptions.txt) (1065, 0)
+[descriptions.txt](../blob/master/text/src/data/text/item_descriptions.txt) (1103, 0)
 
 </blockquote>
 </details>
@@ -2044,12 +2046,12 @@
 </details>
 
 <details>
-<summary>move (1094, 27)</summary>
+<summary>move (1652, 133)</summary>
 <blockquote>
 
-[descriptions.txt](../blob/master/text/src/data/text/move_descriptions.txt) (739, 0)
+[descriptions.txt](../blob/master/text/src/data/text/move_descriptions.txt) (1296, 0)
 
-[names.txt](../blob/master/text/src/data/text/move_names.txt) (355, 27)
+[names.txt](../blob/master/text/src/data/text/move_names.txt) (356, 133)
 
 </blockquote>
 </details>
@@ -2464,7 +2466,7 @@
 
 [siirtc.txt](../blob/master/text/src/siirtc.txt) (2, 0)
 
-[strings.txt](../blob/master/text/src/strings.txt) (1762, 281)
+[strings.txt](../blob/master/text/src/strings.txt) (1762, 295)
 
 <details>
 <summary>text (54, 0)</summary>
