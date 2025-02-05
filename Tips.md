@@ -55,7 +55,7 @@ Pokémon Emerald uses a custom font with varying character widths:
 * , and .: 3 pixels
 * !, (space), i, l: 4 pixels
 * j, r: 5 pixels
-* \l and \p: 8 pixels
+* \l and \p (down arrow): 8 pixels
 
 To ensure text fits within the speech box margins, use an editor with a font that closely matches this profile.
 
