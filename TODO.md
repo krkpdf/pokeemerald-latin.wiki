@@ -8,16 +8,16 @@
 	* [x] Magma Hideout - 176
 * [ ] Check beginning of game
 	* [ ] Intro
-	* [ ] Littleroot
-	* [ ] Route 101
-	* [ ] Oldale Town
-	* [ ] Route 103
-	* [ ] Route 102
-	* [ ] Route 104
-	* [ ] Rustboro City
-	* [ ] Route 115
-	* [ ] Route 116
-	* [ ] Rusturf Tunnel
+	* [ ] Littleroot - 565
+	* [ ] Route 101 - 26
+	* [ ] Oldale Town - 70
+	* [ ] Route 103 - 43
+	* [ ] Route 102 - 21
+	* [ ] Route 104 - 153
+	* [ ] Rustboro City - 789
+	* [ ] Route 115 - 8
+	* [ ] Route 116 - 109
+	* [ ] Rusturf Tunnel - 75
 
 * [ ] Check line lengths
 * [ ] All items that can be acquired until then
