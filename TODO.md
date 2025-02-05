@@ -1,11 +1,24 @@
 
 ## FOR VERSION 0.2.0
 * [x] Whole left part of map except Trainer Hill & New Mauville
-	* [x]  Fallarbor Town - 164
+	* [x] Fallarbor Town - 164
 	* [x] Petalburg City - 210 (460)
 	* [x] Abandoned Ship - 132
 	* [x] Meteor Falls - 153
 	* [x] Magma Hideout - 176
+* [ ] Check beginning of game
+	* [ ] Intro
+	* [ ] Littleroot
+	* [ ] Route 101
+	* [ ] Oldale Town
+	* [ ] Route 103
+	* [ ] Route 102
+	* [ ] Route 104
+	* [ ] Rustboro City
+	* [ ] Route 115
+	* [ ] Route 116
+	* [ ] Rusturf Tunnel
+
 * [ ] Check line lengths
 * [ ] All items that can be acquired until then
 * [ ] All HMs & TMs that can be gotten until then
