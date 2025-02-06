@@ -7,8 +7,8 @@
 	* [x] Meteor Falls - 153
 	* [x] Magma Hideout - 176
 * [ ] Check beginning of game
-	* [ ] Intro
-	* [ ] Littleroot - 565
+	* [x] Intro
+	* [x] Littleroot - 565
 	* [ ] Route 101 - 26
 	* [ ] Oldale Town - 70
 	* [ ] Route 103 - 43
