@@ -9,11 +9,11 @@
 * [ ] Check beginning of game
 	* [x] Intro
 	* [x] Littleroot - 565
-	* [ ] Route 101 - 26
-	* [ ] Oldale Town - 70
-	* [ ] Route 103 - 43
-	* [ ] Route 102 - 21
-	* [ ] Route 104 - 153
+	* [x] Route 101 - 26
+	* [x] Oldale Town - 70
+	* [x] Route 103 - 43
+	* [x] Route 102 - 21
+	* [x] Route 104 - 153
 	* [ ] Rustboro City - 789
 	* [ ] Route 115 - 8
 	* [ ] Route 116 - 109
