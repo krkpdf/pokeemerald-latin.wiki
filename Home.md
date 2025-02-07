@@ -9,7 +9,8 @@ Video games offer an engaging and effective environment for language acquisition
 
     Intrinsic motivation – Players are naturally motivated to progress.
     Language immersion – The game world reinforces language exposure.
-    Simple, contextualized language – Short sentences and clear objectives aid comprehension.
+    Simple language – Short sentences reduce the barrier to entry.
+    Clear feedback - Visuals, action results, and game context aid comprehension.
     Active engagement – Understanding instructions is necessary for gameplay.
 
 While I do not expect to fully complete this project, I also have no plans to abandon it.
