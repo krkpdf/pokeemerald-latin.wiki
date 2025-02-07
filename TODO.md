@@ -28,7 +28,8 @@
 * [ ] Redo mart, pokémon center, saving text
 * [ ] Redo options
 * [ ] All contest descriptions of translated moves
-* [ ] Rename towns & places
+* [ ] Rename towns, places, and characters
+* [ ] Fix usages of PokéNAV and PokéDEX
 
 ### FOR VERSION 0.2.1
 * [ ] Custom battle string code
