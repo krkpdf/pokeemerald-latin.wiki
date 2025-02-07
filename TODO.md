@@ -15,9 +15,9 @@
 	* [x] Route 102 - 21
 	* [x] Route 104 - 153
 	* [ ] Rustboro City - 789
-	* [ ] Route 115 - 8
-	* [ ] Route 116 - 109
-	* [ ] Rusturf Tunnel - 75
+	* [x] Route 115 - 8
+	* [x] Route 116 - 109
+	* [x] Rusturf Tunnel - 75
 
 * [ ] Check line lengths
 * [ ] All items that can be acquired until then
