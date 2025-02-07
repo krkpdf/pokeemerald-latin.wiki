@@ -78,8 +78,8 @@ Additionally, the following CSS snippet improves readability in progress.md by a
     position: fixed;
     top: 0;
     bottom: 0;
-    left: 360px; /* Adjust as needed */
-    width: 28px;
+    left: 45px; /* Adjust as needed */
+    width: 315px; /* Adjust as needed */
     border-left: 1px dashed gray;
     border-right: 1px dotted gray;
 }
