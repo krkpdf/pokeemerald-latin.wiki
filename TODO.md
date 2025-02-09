@@ -6,7 +6,8 @@
 	* [x] Abandoned Ship - 132
 	* [x] Meteor Falls - 153
 	* [x] Magma Hideout - 176
-* [ ] Check beginning of game
+
+* [x] Check beginning of game
 	* [x] Intro
 	* [x] Littleroot - 565
 	* [x] Route 101 - 26
@@ -14,7 +15,7 @@
 	* [x] Route 103 - 43
 	* [x] Route 102 - 21
 	* [x] Route 104 - 153
-	* [ ] Rustboro City - 789
+	* [x] Rustboro City - 789
 	* [x] Route 115 - 8
 	* [x] Route 116 - 109
 	* [x] Rusturf Tunnel - 75
