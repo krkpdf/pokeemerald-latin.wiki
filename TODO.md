@@ -25,7 +25,7 @@
 * [ ] All HMs & TMs that can be gotten until then
 * [ ] All trainers that can be fought until then
 * [ ] All abilities
-* [ ] All natures
+* [x] All natures
 * [ ] Redo mart, pokémon center, saving text
 * [ ] Redo options
 * [ ] All contest descriptions of translated moves
