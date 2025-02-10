@@ -24,7 +24,7 @@
 * [ ] All items that can be acquired until then
 * [ ] All HMs & TMs that can be gotten until then
 * [ ] All trainers that can be fought until then
-* [ ] All abilities
+* [x] All abilities
 * [x] All natures
 * [ ] Redo mart, pokémon center, saving text
 * [ ] Redo options
