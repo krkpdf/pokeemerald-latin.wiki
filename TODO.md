@@ -8,7 +8,7 @@
 	* [x] Magma Hideout - 176
 
 * [x] Check beginning of game
-	* [x] Intro
+	* [x] Intro - 44
 	* [x] Littleroot - 565
 	* [x] Route 101 - 26
 	* [x] Oldale Town - 70
@@ -19,14 +19,12 @@
 	* [x] Route 115 - 8
 	* [x] Route 116 - 109
 	* [x] Rusturf Tunnel - 75
-	* [ ] Route 105
-	* [ ] Route 106
-	* [ ] Granite Cave
-	* [ ] Dewford Town
-	* [ ] Route 107
-	* [ ] Route 108
-	* [ ] Route 109
-	* [ ] Slateport City
+	* [ ] Route 105 - 16
+	* [ ] Route 106 - 3
+	* [ ] Granite Cave - 42
+	* [ ] Dewford Town - 390
+	* [ ] Route 109 - 100
+	* [ ] Slateport City - 924
 
 * [ ] Check line lengths
 * [ ] All items that can be acquired until then
