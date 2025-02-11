@@ -19,6 +19,14 @@
 	* [x] Route 115 - 8
 	* [x] Route 116 - 109
 	* [x] Rusturf Tunnel - 75
+	* [ ] Route 105
+	* [ ] Route 106
+	* [ ] Granite Cave
+	* [ ] Dewford Town
+	* [ ] Route 107
+	* [ ] Route 108
+	* [ ] Route 109
+	* [ ] Slateport City
 
 * [ ] Check line lengths
 * [ ] All items that can be acquired until then
