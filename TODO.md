@@ -29,7 +29,7 @@
 * [ ] Check line lengths
 * [ ] All items except berries
 * [x] All HMs & TMs
-* [ ] All trainers that can be fought until then - 2498
+* [ ] All trainers that can be fought until then - ?/2498
 * [x] All abilities
 * [x] All natures
 * [ ] Redo mart, pokémon center, saving text
