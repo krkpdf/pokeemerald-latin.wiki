@@ -28,7 +28,7 @@
 
 * [ ] Check line lengths
 * [ ] All items that can be acquired until then
-* [ ] All HMs & TMs that can be gotten until then
+* [x] All HMs & TMs
 * [ ] All trainers that can be fought until then - 2498
 * [x] All abilities
 * [x] All natures
