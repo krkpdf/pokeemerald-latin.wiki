@@ -27,8 +27,8 @@
 	* [ ] Slateport City - 924
 
 * [ ] Check line lengths
-* [ ] All items except berries
-* [x] All HMs & TMs
+* [x] All items except berries
+* [x] All moves that can be learnt until then
 * [ ] All trainers that can be fought until then - ?/2498
 * [x] All abilities
 * [x] All natures
