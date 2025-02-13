@@ -32,11 +32,12 @@
 * [ ] All trainers that can be fought until then - ?/2498
 * [x] All abilities
 * [x] All natures
-* [ ] Redo mart, pokémon center, saving text
-* [ ] Redo options
+* [x] Redo mart, pokémon center, saving text
+* [x] Redo options
+* [x] HM use text
 * [ ] All contest descriptions of translated moves
 * [ ] Rename towns, places, and characters
-* [ ] Fix usages of PokéNAV and PokéDEX
+* [x] Fix usages of PokéNAV and PokéDEX
 
 ### FOR VERSION 0.2.1
 * [ ] Custom battle string code
