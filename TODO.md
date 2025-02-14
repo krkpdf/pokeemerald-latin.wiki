@@ -19,11 +19,11 @@
 	* [x] Route 115 - 8
 	* [x] Route 116 - 109
 	* [x] Rusturf Tunnel - 75
-	* [ ] Route 105 - 16
-	* [ ] Route 106 - 3
-	* [ ] Granite Cave - 42
-	* [ ] Dewford Town - 390
-	* [ ] Route 109 - 100
+	* [x] Route 105 - 16
+	* [x] Route 106 - 3
+	* [x] Granite Cave - 42
+	* [x] Dewford Town - 390
+	* [x] Route 109 - 100
 	* [ ] Slateport City - 924
 
 * [ ] Check line lengths
