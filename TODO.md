@@ -24,7 +24,7 @@
 	* [x] Granite Cave - 42
 	* [x] Dewford Town - 390
 	* [x] Route 109 - 100
-	* [ ] Slateport City - 924
+	* [x] Slateport City - 924
 
 * [ ] Check line lengths
 * [x] All items except berries
