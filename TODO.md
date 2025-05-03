@@ -35,7 +35,7 @@
 * [x] Redo mart, pokémon center, saving text
 * [x] Redo options
 * [x] HM use text
-* [ ] All contest descriptions of translated moves
+* [x] All contest descriptions of translated moves
 * [ ] Rename towns, places, and characters
 * [x] Fix usages of PokéNAV and PokéDEX
 
