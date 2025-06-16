@@ -36,7 +36,7 @@
 * [x] Redo options
 * [x] HM use text
 * [x] All contest descriptions of translated moves
-* [ ] Rename towns, places, and characters
+* [x] Rename towns, places, and characters
 * [x] Fix usages of PokéNAV and PokéDEX
 
 ### FOR VERSION 0.2.1
