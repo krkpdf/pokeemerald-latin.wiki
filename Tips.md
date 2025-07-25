@@ -30,6 +30,12 @@ Then, navigate to the project directory and execute:
 ./make.sh
 ```
 
+If you get the error `Failed to take /etc/passwd lock: Invalid argument` try the following command (source: [Stack Overflow](https://superuser.com/questions/1803992/getting-this-error-failed-to-take-etc-passwd-lock-invalid-argument)):
+
+``` sh
+sudo sed -i -e '/systemd-sysusers/s/\.conf$/.conf || true/' /var/lib/dpkg/info/*.postinst
+```
+
 If you encounter internet connectivity issues in WSL1, the following steps may help (source: [Stack Overflow](https://stackoverflow.com/questions/62314789/no-internet-connection-on-wsl-ubuntu-windows-subsystem-for-linux)):
 
 ``` sh
