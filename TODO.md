@@ -26,7 +26,7 @@
 	* [x] Route 109 - 100
 	* [x] Slateport City - 924
 
-* [ ] Check line lengths
+* [x] Check line lengths
 * [x] All items except berries
 * [x] All moves that can be learnt until then
 * [x] More or less all trainers that can be fought until then - ?/2498
