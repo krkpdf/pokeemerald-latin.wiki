@@ -146,4 +146,5 @@ Findstr Flags
     /m – Displays only file names containing a match
     /s – Searches in all subdirectories
     /i – Ignores case sensitivity
+    /n – Prints the line number of each line that matches.
     /c:<string> – Treats the specified text as a literal search string
