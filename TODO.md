@@ -40,7 +40,7 @@
 * [x] Fix usages of PokéNAV and PokéDEX
 
 ### FOR VERSION 0.2.1
-* [ ] Custom battle string code
+<del> Custom battle string code <del>
 * [x] Battle effects
 * [ ] Pokémon Menu UI
 	* [ ] Pokémon Summary UI
