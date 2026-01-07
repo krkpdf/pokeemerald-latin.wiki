@@ -42,12 +42,12 @@
 ### FOR VERSION 0.2.1
 <del> Custom battle string code <del>
 * [x] Battle effects
-* [ ] Pokémon Menu UI
-	* [ ] Pokémon Summary UI
-	* [ ] Battle UI
-	* [ ] Pokédex UI
-	* [ ] Trainer Card
-	* [ ] PokéNav
+* [x] Pokémon Menu UI
+	* [x] Pokémon Summary UI
+	* [x] Battle UI
+	* [x] Pokédex UI
+	* [x] Trainer Card
+	* [x] PokéNav
 
 ### FOR VERSION 0.2.2
 * [ ] Contests
