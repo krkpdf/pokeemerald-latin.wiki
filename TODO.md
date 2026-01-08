@@ -39,7 +39,7 @@
 * [x] Rename towns, places, and characters
 * [x] Fix usages of PokéNAV and PokéDEX
 
-### FOR VERSION 0.2.1
+### FOR VERSION 0.2.2
 <del> Custom battle string code <del>
 * [x] Battle effects
 * [x] Pokémon Menu UI
@@ -49,13 +49,14 @@
 	* [x] Trainer Card
 	* [x] PokéNav
 
-### FOR VERSION 0.2.2
-* [ ] Contests
-
 ### FOR VERSION 0.2.3
-* [ ] Read and correct all previous map text
+* [ ] Contests
+* [ ] Berries
 
 ### FOR VERSION 0.2.4
+* [ ] Read and correct all previous map text
+
+### FOR VERSION 0.2.5
 * [ ] All Pokédex entries until this point
 
 ## FOR VERSION 0.3.0
