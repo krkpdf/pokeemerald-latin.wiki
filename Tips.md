@@ -138,7 +138,7 @@ p, .markdown-rendered p {
 The following command is useful for locating in-game text within files:
 
 ``` sh
-findstr /s /i /c:"[text to be searched]" *.*
+findstr /s /i /n /c:"[text to be searched]" *.*
 ```
 
 Findstr Flags
