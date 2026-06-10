@@ -13,6 +13,7 @@ The recommended project structure is as follows:
 ```
 Project Folder 
 │___ pokemon-master-translated (renamed pokeemerald folder, will contain the translated product)
+│___ pokemon-master-translated-marked (optional copy of pokemon-master-translated, will contain macronized variant)
 │___ pokeemerald-latin
 ```
 
@@ -148,3 +149,8 @@ Findstr Flags
     /i – Ignores case sensitivity
     /n – Prints the line number of each line that matches.
     /c:<string> – Treats the specified text as a literal search string
+
+
+## Macronizer Installation
+
+TBD
