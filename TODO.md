@@ -50,14 +50,14 @@
 	* [x] PokéNav
 
 ### FOR VERSION 0.2.3
-* [ ] Contests
-* [ ] Berries
+* [x] Contests
+* [x] Berries
 
 ### FOR VERSION 0.2.4
 * [ ] Read and correct all previous map text
 
 ### FOR VERSION 0.2.5
-* [ ] All Pokédex entries until this point
+* [x] All Pokédex entries until this point
 
 ## FOR VERSION 0.3.0
 * [ ] "Perfected" first half
